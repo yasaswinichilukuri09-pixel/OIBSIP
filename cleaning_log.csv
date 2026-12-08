@@ -1,0 +1,37 @@
+step,issue,action,affected
+2 Standardise,Leading/trailing/double whitespace in text cells,strip + collapse spaces,1084
+2 Standardise,"Placeholder strings ('unknown', '-', 'not available'...)",converted to real nulls,44
+2 Standardise,customer_id mixed case / padded,upper-case + strip; pattern C#### enforced,1093
+2 Standardise,Names in lower/UPPER/odd case,Title Case,1093
+2 Standardise,"Gender had 10 spellings (M, male, FEMALE...)",mapped to Male / Female; others -> null,10
+2 Standardise,"City aliases/case (NYC, new york, LA...)",alias map + Title Case,1037
+2 Standardise,Membership tier case differences,Title Case; only Basic/Silver/Gold/Platinum allowed,1040
+2 Standardise,Malformed e-mail addresses,lower-case; regex-invalid -> null,26
+2 Dtype,age stored as text/object or mixed,"stripped $ , and converted to float",1012
+2 Dtype,age: 3 un-parseable text values (e.g. 'thirty-two'),set to null (not guessed),3
+2 Dtype,income stored as text/object or mixed,"stripped $ , and converted to float",979
+2 Dtype,purchase_amount stored as text/object or mixed,"stripped $ , and converted to float",1033
+2 Dtype,rating stored as text/object or mixed,"stripped $ , and converted to float",1006
+2 Dtype,signup_date: 5 different text formats,parsed to datetime64 (slash dates = dd/mm/yyyy),1055
+2 Dtype,signup_date: impossible dates (31/02/2022) / unparseable,set to NaT,4
+2 Dtype,signup_date after extraction date 2024-12-31,set to NaT,5
+3 Duplicates,Exact duplicates (incl. near-duplicates exposed by standardisation),drop_duplicates(keep='first'),70
+3 Duplicates,"Same customer_id, less-complete older copy",kept most complete row per ID,15
+4 Invalid values,"age outside allowed range [18, 100]","set to null (error, not outlier)",12
+4 Invalid values,"income outside allowed range [0.01, inf]","set to null (error, not outlier)",2
+4 Invalid values,"purchase_amount outside allowed range [0.01, inf]","set to null (error, not outlier)",4
+4 Invalid values,"rating outside allowed range [1, 5]","set to null (error, not outlier)",8
+5 Missing,Rows with no customer_id,row deletion,6
+5 Missing,Rows with >50% of fields missing,row deletion,8
+5 Missing,age missing values,median + was_missing flag,66
+5 Missing,income missing values,median by membership tier (fallback overall median) + was_missing flag,88
+5 Missing,purchase_amount missing values,median + was_missing flag,54
+5 Missing,rating missing values,"median, rounded to integer + was_missing flag",68
+5 Missing,membership missing,mode imputation,48
+5 Missing,gender / city missing,constant 'Unknown',114
+5 Missing,signup_date / email missing,intentionally left null,118
+6 Outliers,age: outliers within normal spread,retained,0
+6 Outliers,income: extreme values beyond 3xIQR (raw scale),capped (winsorised) at fence,2
+6 Outliers,purchase_amount: extreme values beyond 3xIQR (log scale),capped (winsorised) at fence,5
+6 Outliers,rating: outliers within normal spread,retained,0
+7 Dtype,Final schema enforcement,string / category / Int64 / float64 / datetime64,11

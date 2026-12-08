@@ -1,0 +1,1094 @@
+customer_id,full_name,gender,age,signup_date,city,membership,income,purchase_amount,rating,email
+C9001,,,,2022-05-01,,,,,,
+C0611,Thomas Moore,,34,"April 30, 2021",houston, Platinum,97184,62.36,5.0,thomas.moore0611@example.com
+C0271,JENNIFER DAVIS,m,37,06/07/2021,Los Angeles,SILVER,"68,316",,1.0,jennifer.davis0271@example.com
+C0511,Karen Miller,m,35,"June 18, 2023",LOS ANGELES,Gold,"71,203",56.28,4.0,karen.miller0511@example.com
+C0588,Mary  Johnson, Male ,44,2023-03-16,new york,Silver,"61,441",206.32,4.0,mary.johnson0588@example.com
+C0700,mary walker,MALE,29,25-Apr-2021,Chicago ,Basic,"$43,652.74",40.26,2.0,mary.walker0700@example.com
+C0408,Robert  Martin,f,46,2023/12/26,New York City,gold,"$73,343.01",55.24,2.0,robert.martin0408@example.com
+C0854,John  Brown,MALE,39,"December 22, 2023",LOS ANGELES, Silver,"59,386",42.36,5.0,john.brown0854@example.com
+C0327,John Wilson,MALE,51,13/05/2023,HOUSTON,Silver,"48,556",91.52,2.0,john.wilson0327@example.com
+C0386,ROBERT JONES,f,18,2023/09/09, New York ,BASIC,,87.74,,
+C0973,elizabeth wilson,Female,26,"November 13, 2022",PHOENIX,GOLD,"$67,478.39",110.99,5.0,elizabeth.wilson0973@example.com
+C0275,David  Moore, Male ,32,15-Jul-2021, New York ,BASIC,"$36,105.26",33.26,5.0,david.moore0275@example.com
+C0055,elizabeth johnson,FEMALE,18,2021/01/01,L.A.,GOLD,"86,094",33.69,5.0,elizabeth.johnson0055@example.com
+C0035,  Sarah Johnson ,f,34,"November 10, 2022",LA,Basic,,150.39,3.0,sarah.johnson0035@example.com
+c0979,LINDA JOHNSON,Male,50,2021-11-05,Houston, Platinum,94645,45.8,2.0,linda.johnson0979@example.com
+C0797,karen walker,FEMALE,42,2022/07/23,Chicago,silver,"$42,875.26",179.03,5.0,karen.walker0797@example.com
+C0124,  Elizabeth Jones ,Female,30,2022/11/13,PHOENIX,Basic,31007,74.93,1.0,
+C0363,John  Davis,female,,2021-07-17,HOUSTON,,,64.2,2.0,john.davis0363@example.com
+C0741,thomas rodriguez,MALE,32,01/06/2022,Chicago ,Gold,"$93,306.35",42.56,4.0,thomas.rodriguez0741@example.com
+C0514,thomas miller,Female ,58,27-Jun-2021,Phoenix,silver,"$44,150.80",28.7,4.0,thomas.miller0514@example.com
+C0665,Barbara  Hernandez,,38,2023/09/02,phoenix, Silver,"65,221",70.5,5.0,barbara.hernandez0665@example.com
+  C0853 ,Karen Martinez,m,54,21-Jun-2021,L.A., Silver,59101,53.23,1.0,karen.martinez0853@example.com
+C0389,SARAH MARTIN,FEMALE,33,2022-01-23,L.A.,gold,69966,38.75,2.0,sarah.martin0389@example.com
+  C0494 ,RICHARD MILLER,Female,0,20-Dec-2022,NEW YORK, Basic,,73.32,5.0,richard.miller0494@example.com
+C0320,Jessica  Davis,unknown,,2022-06-04,Phoenix ,Silver,"52,305",26.18,1.0,jessica.davis0320@example.com
+C0997,William Lopez,male,50,2022-06-22, New York , Silver,41922,49.18,2.0,william.lopez0997@example.com
+C0229,  William Brown ,m,36,07/03/2021, Houston,gold,"$69,691.58",,3.0,
+C0704,PATRICIA BROWN,Female ,46,17-May-2021,L.A., Basic,"$44,772.13",40.82,2.0,patricia.brown0704@example.com
+C0110,JOSEPH SMITH,male,19,2022-12-22,HOUSTON, Gold,"$55,438.33",33.41,4.0,joseph.smith0110@example.com
+C0524,Thomas  Brown,m,35,2022-01-26,Phoenix,GOLD,81033,65.75,1.0,thomas.brown0524@example.com
+C0743,  Richard Martinez ,FEMALE,39,2021/12/31,chicago, Basic,"$40,279.76",29.2,5.0,richard.martinez0743@example.com
+C0958,RICHARD HERNANDEZ,male,30,2021/12/07,PHOENIX, Basic,"$50,888.05",33.02,99.0,richard.hernandez0958@example.com
+C0114,Elizabeth Garcia,f,38,"January 18, 2021",new york, Silver,"55,618",120.81,1.0,elizabeth.garcia0114@example.com
+C0197,Michael  Anderson,male,43,2022/08/04,LA, Gold,63099,57.32,3.0,michael.anderson0197@example.com
+C0545,thomas jones,FEMALE,,2021/09/20, New York ,basic,"$46,738.61",57.7,1.0,thomas.jones0545@example.com
+C0359,Mary  Williams,FEMALE,44,2021-09-16,chicago, Basic,"31,011",61.96,3.0,mary.williams0359@example.com
+C0526,MICHAEL SMITH,M,35,15-Dec-2022,Chicago , Gold,"$67,481.96",29.58,4.0,michael.smith0526@example.com
+C0768,elizabeth martinez,Female,45,13-Aug-2021, New York ,Basic,48361,68.3,2.0,elizabeth.martinez0768@example.com
+C0351,William  Johnson,f,18,2022-06-19,Chicago,Platinum,112956,360.64,1.0,william.johnson0351@example.com
+C0447,michael lee,f,38,04/03/2021,L.A.,Basic,31205,115.09,1.0,bob@@example.com
+C0054,ELIZABETH WALKER,female,18,2022-07-12,LOS ANGELES, Silver,"49,910",60.46,1.0,elizabeth.walker0054@example.com
+C0375,Sarah  Martin,Female ,45,2023-01-11,LA,Platinum,"111,122",64.13,3.0,sarah.martin0375@example.com
+C0100,Robert  Rodriguez,male,36,23-Jul-2022,phoenix,GOLD,"$81,812.16",89.84,,
+C0808,Robert  Martinez,M,35,29/07/2023,HOUSTON,silver,64871,41.97,4.0,
+C0882,sarah garcia,m,36,24/07/2022,Phoenix ,Silver,"47,596",188.73,5.0,sarah.garcia0882@example.com
+C0098,SUSAN MOORE,Female ,47,02/04/2023,L.A.,Basic,"$33,951.71",28.28,3.0,susan.moore0098@example.com
+  C0692 ,jessica martin,Female,47,"May 19, 2022",Houston,GOLD,93070,40.61,4.0,jessica.martin0692@example.com
+C0463,JOSEPH SMITH,Male,,06/06/2022,phoenix,basic,"31,889",75.51,4.0,joseph.smith0463@example.com
+C0348,CHARLES ANDERSON,FEMALE,38,2023/01/09,Phoenix,BASIC,"$45,126.31",58.45,3.0,charles.anderson0348@example.com
+C0493,  Jessica Smith ,FEMALE,18,"April 26, 2022", New York ,SILVER,,59.53,5.0,jessica.smith0493@example.com
+C0802,  Michael Martinez ,m,29,2022/05/17,L.A.,silver,"61,107",155.9,,michael.martinez0802@example.com
+C0047,David Jones,Male,18,07-Jun-2021,Phoenix ,Gold,68004,18.19,3.0,david.jones0047@example.com
+c0640,CHARLES GARCIA,Female ,57,29-Jun-2023,los angeles,silver,"$63,410.93",59.69,1.0,charles.garcia0640@example.com
+C0552,LINDA MARTIN,Male,59,28-Feb-2022,chicago,GOLD,82049,24.98,5.0,linda.martin0552@example.com
+C0627,Michael Lopez,F,37,"September 27, 2021", New York ,basic,"44,278",53.94,4.0,michael.lopez0627@example.com
+c0427,  Sarah Wilson ,male,25,2021/12/05,CHICAGO,basic,27912,127.54,4.0,sarah.wilson0427@example.com
+  C0821 ,JAMES MILLER,Female,53,2022-10-27,Los Angeles,gold,84764,67.17,5.0,james.miller0821@example.com
+C0686,THOMAS HERNANDEZ, Male ,30,28/12/2022,chicago,basic,38483,135.9,4.0,thomas.hernandez0686@example.com
+C0010,MARY HERNANDEZ,Female ,18,"August 27, 2022",los angeles,BASIC,48149,28.57,5.0,mary.hernandez0010@example.com
+C0566,  John Martinez ,Male,20,21/11/2022,HOUSTON,SILVER,"49,883",66.86,2.0,john.martinez0566@example.com
+C0474,  Elizabeth Jones ,male,,2021/09/05,Phoenix , Silver,52703,63.95,2.0,elizabeth.jones0474@example.com
+C0703,PATRICIA WILSON,MALE,54,2023/07/08, Houston,Silver,55087,73.86,2.0,patricia.wilson0703@example.com
+C0484,Jessica Williams, Male ,18,"May 28, 2023",Phoenix, Silver,"$48,122.83",153.06,4.0,jessica.williams0484@example.com
+C0165,david hernandez,Female ,40,30-Jun-2022,,basic,46267,146.55,4.0,david.hernandez0165@example.com
+C0467,PATRICIA GONZALEZ,MALE,31,2023-05-02,LOS ANGELES,basic,"$45,621.81",46.92,4.0,patricia.gonzalez0467@example.com
+C0180,  William Smith , Male ,36,2023-04-09,HOUSTON,silver,51218,45000.0,2.0,william.smith0180@example.com
+C0172,Mary  Gonzalez,f,28,"November 12, 2023",NYC,basic,"44,807",94.0,2.0,mary.gonzalez0172@example.com
+C0024,charles jackson,FEMALE,-1,16/06/2021,new york,silver,"58,118",136.07,1.0,charles.jackson0024@example.com
+C0409,  Charles Smith ,M,34,21-Mar-2022,Phoenix ,Basic,43484,90.64,3.0,charles.smith0409@example.com
+C0223,joseph walker, Male ,32,14-Jun-2021, Houston,basic,34621,9.58,1.0,joseph.walker0223@example.com
+C0142,  John Miller ,FEMALE,52,05-Jan-2021, Houston,Basic,"$35,934.76",59.7,1.0,john.miller0142@example.com
+C0529,Charles Smith,MALE,28,"April 22, 2021",new york,basic,44198,,5.0,charles.smith0529@example.com
+C0464,  David Johnson ,Female,52,2023/05/12,chicago, Basic,"$32,805.94",67.74,3.0,david.johnson0464@example.com
+C0837,  Thomas Lee ,Female,69,02-Oct-2023,Phoenix ,basic,"59,448",36.7,2.0,thomas.lee0837@example.com
+C0568,  John Gonzalez ,female,18,24-Jan-2022,-,BASIC,43370,44.92,2.0,john.gonzalez0568@example.com
+C0832,John Walker,Female ,52,07/02/2023,phoenix, Platinum,"$98,470.40",65.16,1.0,john.walker0832@example.com
+C0126,BARBARA JACKSON,male,19,2023-02-06,los angeles,Silver,"$58,022.28",29.72,4.0,barbara.jackson0126@example.com
+C0880,richard williams,,48,02/10/2023,New York,silver,69609,36.58,2.0,richard.williams0880@example.com
+C0109,  Elizabeth Lee ,M,47,"May 20, 2022", New York ,silver,"52,617",117.74,2.0,elizabeth.lee0109@example.com
+C0685,  Patricia Davis ,Female,29,2022/05/25,CHICAGO,Basic,"43,055",92.31,1.0,patricia.davis0685@example.com
+C0499,Charles Martinez,MALE,35,09/10/2022,NYC,,"$101,535.59",110.13,99.0,charles.martinez0499@example.com
+C0769,ROBERT JOHNSON,M,64,14/08/2023,new york,silver,"40,638",10.75,2.0,robert.johnson0769@example.com
+C0485,elizabeth rodriguez,Male,33,2023-09-24,new york,basic,34871,67.9,3.0,elizabeth.rodriguez0485@example.com
+C0423,jessica lopez,M,33,,houston,Basic,"33,475",76.83,1.0,jessica.lopez0423@example.com
+C0141,karen martin,f,37,2022/01/24,phoenix,BASIC,"45,970",110.28,1.0,karen.martin0141@example.com
+C0645,jessica williams,m,35,2023/11/15,LOS ANGELES,SILVER,"55,257",62.34,3.0,jessica.williams0645@example.com
+C0652,susan smith,f,44,20-Feb-2021,Chicago , Basic,44811,36.26,2.0,susan.smith0652@example.com
+C0041,patricia anderson,Male,,"February 08, 2021",NYC, Basic,"$35,388.14",57.99,4.0,patricia.anderson0041@example.com
+C0884,Patricia  Jackson, Male ,36,2022/01/06,houston, Gold,102309,45.09,2.0,PATRICIA.JACKSON0884@EXAMPLE.COM
+C0527,CHARLES MILLER,Male,40,2022/09/03,CHICAGO,SILVER,"57,118",30.41,2.0,charles.miller0527@example.com
+C0542,Mary Jones,f,30,2021-08-27, New York ,,,108.5,1.0,mary.jones0542@example.com
+C0263,jennifer rodriguez,m,30,01/07/2023,Chicago,GOLD,"81,280",68.02,3.0,jennifer.rodriguez0263@example.com
+C0887,Mary Wilson,Female ,36,31-Jul-2022,New York, Gold,"66,671",27.77,3.0,mary.wilson0887@example.com
+C0390,patricia lee,F,46,,,,,88.88,2.0,patricia.lee0390@example.com
+C0573,Jennifer Anderson,FEMALE,46,"January 06, 2022", New York ,silver,,57.71,,jennifer.anderson0573@example.com
+C0819,SUSAN WILLIAMS,M,31,13-May-2021,new york,BASIC,42203,41.93,5.0,susan.williams0819@example.com
+C0926,Charles Williams,MALE,31,2022/12/21,Phoenix,BASIC,"$33,639.08",18.45,4.0,charles.williams0926@example.com
+C0505,jennifer lopez,unknown,29,11-Jul-2022,Chicago,BASIC,"$47,180.90",96.51,4.0,jennifer.lopez0505@example.com
+C0632,  Michael Martin ,female,46,21/03/2023,los angeles,BASIC,"35,054",63.86,4.0,michael.martin0632@example.com
+C0548,barbara jackson,female,25,17-Aug-2022,Chicago, Gold,"51,094",115.17,2.0,barbara.jackson0548@example.com
+C0129,  Barbara Lopez ,MALE,26,2023-10-19,New York City,gold,"$62,550.95",99.02,1.0,barbara.lopez0129@example.com
+C9006,,,,2022-05-01,,,,,,
+C0563,  Elizabeth Jones ,FEMALE,40,2021/03/31,new york,Silver,"63,160",57.98,4.0,elizabeth.jones0563@example.com
+c0072,PATRICIA  JONES,Female ,42,2021-11-20,LA, Gold,"$74,528.40",45.93,4.0,patricia.jones0072@example.com
+C0315,JOHN LEE,MALE,51,2022/09/16,HOUSTON, Platinum,114077,74.14,-1.0,john.lee0315@example.com
+C0433,THOMAS BROWN,male,24,16/09/2023,NYC, Basic,"$30,783.49",66.16,4.0,thomas.brown0433@example.com
+C0434,ROBERT LOPEZ,male,18,"January 03, 2021",CHICAGO,Basic,"$33,165.06",93.3,2.0,robert.lopez0434@example.com
+C0410,james garcia,MALE,41,14-Jan-2021,LOS ANGELES,platinum,"$87,261.33",84.71,4.0,james.garcia0410@example.com
+C0633,David Johnson,,40,"May 23, 2021", New York ,basic,42256,26.02,3.0,david.johnson0633@example.com
+  C0653 ,John  Johnson,F,49,29-Jul-2021, New York ,Basic,"34,142",74.35,4.0,john.johnson0653@example.com
+C0014,Jessica Miller,Female ,18,2021/06/29,,,,64.84,4.0,jessica.miller0014@example.com
+c0659,MARY JACKSON,female,41,2023-04-15,new york, Platinum,,29.75,1.0,mary.jackson0659@example.com
+C0969,CHARLES JACKSON,female,38,2023/07/29,Los Angeles,GOLD,"$72,178.70",83.63,2.0,charles.jackson0969@example.com
+C0698,BARBARA WILLIAMS,M,28,2021/12/16,Chicago,basic,37721,369.51,3.0,barbara.williams0698@example.com
+C0285,David  Davis,Female ,46,2021-08-18,NYC,Silver,"$54,001.52",105.77,3.0,david.davis0285@example.com
+c0516,ROBERT  LEE,F,47,2023-05-30,CHICAGO,platinum,"$128,522.24",34.12,2.0,ROBERT.LEE0516@EXAMPLE.COM
+C0254,MICHAEL MOORE,F,37,2023-02-28,los angeles,BASIC,35832,81.48,4.0,michael.moore0254@example.com
+C0173,Jessica Davis,F,40,25-Apr-2022,Phoenix , Basic,40892,190.85,4.0,
+C0205,elizabeth wilson, Male ,52,2021/11/26,new york,PLATINUM,"$100,911.52",114.4,-1.0,elizabeth.wilson0205@example.com
+C0863,ROBERT JACKSON,F,52,30-Mar-2023,new york, Gold,"68,033",97.1,5.0,robert.jackson0863@example.com
+c0286,CHARLES SMITH,FEMALE,29,31/02/2022,NEW YORK,Basic,"$42,166.01",311.3,5.0,charles.smith0286@example.com
+C0415,James  Lopez,MALE,25,12-Oct-2023,chicago,basic,"44,548",17.76,3.0,james.lopez0415@example.com
+C0857,John Davis,F,35,24-May-2021,NEW YORK,Basic,30957,90.03,1.0,
+C0171,robert gonzalez, Male ,23,2022/09/18,New York, Basic,"37,881",87.47,3.0,robert.gonzalez0171@example.com
+C0398,PATRICIA WILSON,unknown,51,2021/10/02,-,Silver,50012,60.04,,patricia.wilson0398@example.com
+C0061,charles moore,F,23,2021/06/01,LOS ANGELES,Basic,"$41,787.60",54.16,1.0,charles.moore0061@example.com
+C0460,ROBERT HERNANDEZ,m,20,2023-04-22,los angeles, Basic,40574,273.82,5.0,robert.hernandez0460@example.com
+C0748,Michael Davis,F,43,2023-11-02,PHOENIX,GOLD,"$80,567.98",52.03,4.0,michael.davis0748@example.com
+C0005,David Williams,F,50,2022/02/01,houston,Silver,"$53,640.03",172.89,5.0,david.williams0005@example.com
+C0218,mary anderson,F,42,"September 09, 2021",LA,platinum,"$122,986.89",3.09,5.0,mary.anderson0218@example.com
+C0306,Robert Wilson,male,36,2023/09/12, New York ,Gold,0,56.32,2.0,robert.wilson0306@example.com
+C0245,Richard Martin,F,41,2021/09/23,CHICAGO,platinum,,45.44,3.0,richard.martin0245@example.com
+C0531,  Barbara Johnson ,Female,43,04-Aug-2022,,silver,58058,18.4,4.0,barbara.johnson0531@example.com
+C0888,PATRICIA RODRIGUEZ,M,30,13/01/2021,Phoenix , Gold,74527,72.12,1.0,patricia.rodriguez0888@example.com
+C0095,sarah miller,male,21,"November 08, 2022",PHOENIX,basic,"35,794",70.24,2.0,
+C0918,  Jessica Martinez ,,30,"May 22, 2021",chicago,PLATINUM,,49.17,1.0,JESSICA.MARTINEZ0918@EXAMPLE.COM
+C0951,Mary  Lee,male,27,2021/08/15,houston,Basic,"$36,990.23",141.59,5.0,
+C0217,  Mary Hernandez ,M,50,22-Jan-2022,, Platinum,"101,093",88.38,1.0,mary.hernandez0217@example.com
+C0147,james hernandez,M,44,"August 14, 2021",Chicago ,basic,42158,79.23,5.0,james.hernandez0147@example.com
+C0752,Robert Martin,male,50,20-May-2021,L.A.,silver,"$42,788.25",42.71,3.0,robert.martin0752@example.com
+C0977,  Mary Lee ,Male,26,30-May-2022,LOS ANGELES,silver,"$44,672.22",188.64,1.0,mary.lee0977@example.com
+C0059,Joseph Rodriguez,MALE,34,2023-07-03,CHICAGO,BASIC,54560,86.51,5.0,joseph.rodriguez0059@example.com
+C0206,  Jennifer Lee ,Female ,30,2021/08/06,New York, Silver,"68,686",50.73,5.0,JENNIFER.LEE0206@EXAMPLE.COM
+C0187,patricia williams,M,37,2023-06-04,houston,Gold,70954,58.45,1.0,patricia.williams0187@example.com
+C0025,jessica jackson,male,47,2023/11/25,L.A.,BASIC,"$51,447.69",34.57,1.0,jessica.jackson0025@example.com
+C0615,susan johnson,m,39,13/01/2023,PHOENIX,Gold,70204,26.17,3.0,susan.johnson0615@example.com
+C0846,james gonzalez,m,32,20/12/2021,LA,Gold,60874,127.56,2.0,
+C0960,David  Brown,MALE,18,"August 27, 2022", Houston, Basic,"$50,691.38",205.95,1.0,david.brown0960@example.com
+C0026,  Richard Johnson ,,28,2023-10-02,L.A.,Basic,45087,41.59,5.0,richard.johnson0026@example.com
+C9007,,,,2022-05-01,,,,,,
+C0791,Mary Lopez,F,26,09/03/2022,HOUSTON,Basic,,189.3,4.0,mary.lopez0791@example.com
+C0468,Barbara Davis,Female,26,25/07/2021,Phoenix ,silver,59772,42.4,,barbara.davis0468@example.com
+C0844,James Jackson,male,33,03-Jun-2022,CHICAGO,basic,"48,870",44.7,4.0,james.jackson0844@example.com
+C0131,Barbara Rodriguez,f,21,01/06/2021,houston,BASIC,"46,347",,4.0,barbara.rodriguez0131@example.com
+C0154,  Jennifer Lee ,FEMALE,39,2023/04/25,Phoenix,Basic,,26.4,5.0,jennifer.lee0154@example.com
+C0702,Richard Brown,female,27,2022/04/02,L.A.,basic,38590,,1.0,richard.brown0702@example.com
+C0475,Richard  Walker,Male,22,08-Feb-2021,Chicago ,Platinum,,115.33,1.0,john.doe@
+C0782,Richard Miller,Female,28,22-Feb-2022,phoenix,silver,"$59,219.04",121.32,3.0,richard.miller0782@example.com
+C0587,  Susan Jackson ,M,,21/09/2022,Los Angeles, Basic,,78.0,,susan.jackson0587@example.com
+C0099,RICHARD SMITH,female,48,2021-09-30,New York City,,47434,75.17,4.0,richard.smith0099@example.com
+  C0541 ,joseph martinez,MALE,33,2021/12/12,NYC, Gold,,13.58,,joseph.martinez0541@example.com
+C0076,  Elizabeth Brown ,MALE,26,"July 04, 2022",NYC, Basic,36154,116.41,3.0,elizabeth.brown0076@example.com
+C0683,  Karen Smith ,M,,"October 29, 2021",los angeles,Basic,"$31,958.75",52.75,5.0,karen.smith0683@example.com
+C0903,John Anderson,f,34,17/10/2023,NEW YORK, Silver,"$59,058.42",70.44,2.0,john.anderson0903@example.com
+C0792,Elizabeth  Martin,,37,"September 17, 2022", New York , Basic,"37,130",37.26,4.0,elizabeth.martin0792@example.com
+C0190,michael smith,Female,30,03-Jan-2023,New York,silver,"$70,596.29",52.82,5.0,michael.smith0190@example.com
+C0717,William  Gonzalez,m,44,2021-01-19,phoenix,Platinum,"117,917",115.26,2.0,william.gonzalez0717@example.com
+C0416,  Susan Moore ,Male,18,08-Jun-2023,Phoenix ,platinum,"$99,268.06",95.14,4.0,susan.moore0416@example.com
+C0944,Elizabeth Smith,unknown,30,2021-09-23,Houston,Silver,48178,44.45,2.0,elizabeth.smith0944@example.com
+C0135,jessica gonzalez,male,43,,,Basic,43388,63.71,3.0,jessica.gonzalez0135@example.com
+C0987,richard jackson,Female,33,2022/08/11,Chicago ,Basic,42625,151.05,2.0,richard.jackson0987@example.com
+C0695,  Mary Brown ,Female,,23-Jan-2023,NEW YORK, Silver,55302,82.7,3.0,mary.brown0695@example.com
+C0361,Thomas Johnson,f,18,2022/06/30,LA,platinum,"$113,300.09",154.88,,thomas.johnson0361@example.com
+C0004,David Martin,male,44,"July 10, 2023",, Basic,35488,127.62,3.0,david.martin0004@example.com
+C0455,Barbara Lopez,Female,52,2021/11/29,Phoenix ,Silver,47819,43.59,2.0,barbara.lopez0455@example.com
+C0169,Michael Walker,Female,43,28-Oct-2023,houston,silver,"51,064",36.89,2.0,michael.walker0169@example.com
+C0378,joseph moore,Male,35,03-Mar-2022,Phoenix ,SILVER,"$55,098.27",35.22,4.0,JOSEPH.MOORE0378@EXAMPLE.COM
+C0018,Robert  Martinez,,21,2022/02/09,CHICAGO,Basic,"$31,656.93",71.47,1.0,robert.martinez0018@example.com
+C0221,  Robert Gonzalez ,Female,20,2023/09/18,New York,Basic,"$29,440.55",16.49,2.0,robert.gonzalez0221@example.com
+C0027,  David Johnson ,Female,49,2021-02-24,Phoenix, Gold,"70,242",44.15,5.0,david.johnson0027@example.com
+C0794,Thomas Garcia,FEMALE,18,14-Feb-2023,Houston,BASIC,"$32,870.81",58.25,2.0,thomas.garcia0794@example.com
+C0939,elizabeth walker,F,30,01/03/2023,PHOENIX,SILVER,,,1.0,ELIZABETH.WALKER0939@EXAMPLE.COM
+C0326,JOHN BROWN,f,53,"June 04, 2022",Phoenix ,basic,-1,18.16,3.0,
+C0369,JAMES WALKER,,999,05/11/2023,Chicago,Gold,"74,196",166.88,,james.walker0369@example.com
+C0667,William  Moore, Male ,64,2099-01-01,New York, Gold,"$79,673.46",281.13,5.0,WILLIAM.MOORE0667@EXAMPLE.COM
+C0875,Susan  Rodriguez,male,32,2021-04-14,phoenix,Gold,"$78,357.35",81.23,3.0,susan.rodriguez0875@example.com
+C0062,Joseph Wilson,Female,18,04/08/2022,houston,basic,"35,499",47.71,,joseph.wilson0062@example.com
+C0643,  Sarah Rodriguez ,M,,"January 24, 2022", New York ,,,28.85,,@example.com
+C0512,Joseph  Jones,female,34,2023-12-27,New York City,Platinum,123661,,3.0,joseph.jones0512@example.com
+C0084,  Thomas Lopez ,F,37,2023/02/02,Chicago ,GOLD,"64,090",45.55,3.0,thomas.lopez0084@example.com
+C0921,Sarah  Davis,MALE,35,26/10/2023,LA,Silver,"58,198",182.64,3.0,sarah.davis0921@example.com
+C0762,Barbara  Rodriguez,m,29,"December 22, 2023",houston,Basic,39448,,3.0,
+C0499,Charles Martinez,MALE,,09/10/2022,NYC,,,110.13,,charles.martinez0499@example.com
+c0519,Elizabeth Martinez,m,57,19/06/2021,houston,SILVER,"67,340",100.87,2.0,elizabeth.martinez0519@example.com
+C0490,RICHARD HERNANDEZ,male,62,"January 12, 2023",Chicago,basic,"37,326",,,richard.hernandez0490@example.com
+C0758,linda gonzalez,f,37,2022/11/11,phoenix,Silver,"45,929",10.31,4.0,linda.gonzalez0758@example.com
+C0751,  Karen Lee ,m,47,"February 17, 2023",new york,Silver,"$54,560.76",81.5,5.0,karen.lee0751@example.com
+C0756,DAVID MILLER,F,,16/12/2023,HOUSTON,Gold,,97.79,,david.miller0756@example.com
+C0838,Patricia  Miller,Female,29,"September 12, 2022",Phoenix,Basic,46327,47.15,3.0,patricia.miller0838@example.com
+C0801,James  Johnson,F,18,2021-05-10,CHICAGO,BASIC,"42,279",43.04,5.0,james.johnson0801@example.com
+C0936,  Charles Brown ,m,24,03-Nov-2021,HOUSTON, Basic,"$35,990.50",153.22,1.0,charles.brown0936@example.com
+C0861,  Karen Anderson ,m,43,2023-01-01,New York,Silver,"$62,198.11",86.61,4.0,karen.anderson0861@example.com
+C0260,BARBARA JACKSON,f,22,2023-08-08,NYC,GOLD,66146,96.16,3.0,barbara.jackson0260@example.com
+C0307,Michael  Garcia, Male ,23,31/10/2022, New York ,gold,"84,772",66.32,1.0,MICHAEL.GARCIA0307@EXAMPLE.COM
+C0318,  Joseph Lopez ,M,thirty-two,2022-03-15, Houston,silver,"$46,274.35",45.59,4.0,joseph.lopez0318@example.com
+C0075,Susan  Martinez,FEMALE,62,"September 24, 2021",Chicago,GOLD,"75,665",117.36,3.0,susan.martinez0075@example.com
+C0882,sarah garcia,m,,24/07/2022,Phoenix ,Silver,,188.73,,sarah.garcia0882@example.com
+C0436,ROBERT WILLIAMS,FEMALE,31,2021/11/25, New York ,BASIC,"45,209",111.37,4.0,robert.williams0436@example.com
+C0421,Charles Lee,male,47,"April 17, 2022",new york,SILVER,,30.67,1.0,charles.lee0421@example.com
+C0834,  Robert Johnson ,Female ,33,2022/10/16,Chicago ,GOLD,unknown,157.37,2.0,robert.johnson0834@example.com
+C0829,  Sarah Gonzalez ,Female,50,2022/06/07,houston,Silver,48926,32.27,3.0,sarah.gonzalez0829@example.com
+C0672,Richard  Lopez,FEMALE,,2022-02-19,, Gold,"67,816",14.27,4.0,richard.lopez0672@example.com
+c0232,SARAH ANDERSON,m,19,23-Sep-2021,Phoenix ,Gold,68098,18.12,3.0,sarah.anderson0232@example.com
+C0709,Elizabeth Jones,Female ,29,26/11/2021,LOS ANGELES,BASIC,"$35,753.21",47.55,1.0,elizabeth.jones0709@example.com
+C0488,William Smith,M,27,08-Feb-2023,L.A., Basic,"$47,530.95",215.25,1.0,william.smith0488@example.com
+C0937,Patricia Davis,female,33,2023/03/30,NEW YORK,gold,"$61,652.46",85.48,3.0,patricia.davis0937@example.com
+C0733,Charles Wilson,FEMALE,26,18/05/2021,New York City,GOLD,69547,263.33,5.0,charles.wilson0733@example.com
+C0578,  William Moore ,MALE,50,09-Mar-2021,L.A.,Gold,"$78,100.91",47.61,2.0,william.moore0578@example.com
+C0570,Barbara  Walker,f,32,18-Jan-2023,CHICAGO,BASIC,"$35,725.57",24.99,1.0,barbara.walker0570@example.com
+C9003,,,,2022-05-01,,,,,,
+C0329,robert wilson,M,42,, Houston,SILVER,61709,19.16,,robert.wilson0329@example.com
+C0419,Jennifer Martin,Male,55,2023/01/05,LA, Silver,,50.71,3.0,jennifer.martin0419@example.com
+C0740,Sarah  Jones,Male,28,28/12/2021,CHICAGO,silver,"$44,241.87",164.18,2.0,sarah.jones0740@example.com
+C0397,James  Gonzalez,Female ,36,2021/11/27,Phoenix ,Silver,,34.02,5.0,james.gonzalez0397@example.com
+C0922,BARBARA HERNANDEZ,Female ,47,11/07/2022,Chicago,,58292,74.83,,barbara.hernandez0922@example.com
+C0432,Joseph  Brown,F,29,10-Sep-2023,CHICAGO,GOLD,"$63,718.74",54.83,2.0,joseph.brown0432@example.com
+C0850,Richard Brown,Male,,2021/09/27,New York,Platinum,"113,946",33.5,4.0,richard.brown0850@example.com
+C0111,Jennifer Gonzalez, Male ,unknown,30/03/2021,New York,Silver,46286,107.22,4.0,jennifer.gonzalez0111@example.com
+C0571,Charles Johnson,f,54,2099-01-01,NEW YORK,SILVER,"$59,839.30",39.44,2.0,charles.johnson0571@example.com
+C0586,CHARLES MILLER,FEMALE,26,28/12/2021,New York,Platinum,127778,23.83,1.0,charles.miller0586@example.com
+C0058,  Patricia Moore ,Female,54,"January 09, 2022",houston, Basic,,187.5,1.0,patricia.moore0058@example.com
+C0706,BARBARA MARTIN,Male,53,"March 28, 2022",houston,Silver,"59,830",,5.0,barbara.martin0706@example.com
+C0557,joseph martin,,38,2022-05-21,houston,BASIC,37543,38.14,3.0,joseph.martin0557@example.com
+C0007,Mary  Martin,M,23,2021-01-24,Los Angeles,SILVER,65197,102.37,3.0,mary.martin0007@example.com
+C0999,  Karen Garcia ,Male,18,09-May-2022,L.A.,Gold,62791,30.24,2.0,karen.garcia0999@example.com
+C0345,Charles Brown,Female,39,01-Feb-2022,Phoenix,gold,95081,36.21,1.0,charles.brown0345@example.com
+C0986,Susan  Moore,f,69,"October 11, 2022",Chicago ,gold,"81,983",55.85,5.0,susan.moore0986@example.com
+  C0139 ,  Michael Anderson ,FEMALE,57,2023/03/06,LA,basic,"40,820",84.46,4.0,michael.anderson0139@example.com
+C0164,david hernandez,Female ,52,,NYC, Silver,,103.01,3.0,david.hernandez0164@example.com
+C0916,Elizabeth  Hernandez,M,18,17/12/2022,chicago,basic,,401.48,2.0,elizabeth.hernandez0916@example.com
+c0744,jennifer smith,f,45,02-Sep-2021,HOUSTON, Silver,66173,57.8,4.0,jennifer.smith0744@example.com
+C0813,susan wilson,male,46,06/05/2023,,basic,48123,67.65,1.0,susan.wilson0813@example.com
+C0911,  Jessica Johnson ,MALE,25,2023/12/28,Houston,Silver,60731,25.53,5.0,
+C0044,linda davis,F,42,07-Oct-2022,Houston, Platinum,116701,32.44,2.0,linda.davis0044@example.com
+C0610,Sarah  Williams,F,36,24-Apr-2022,NYC,Basic,"$45,300.47",59.4,,sarah.williams0610@example.com
+C0295,William Walker,Female,51,29/01/2023,New York, Platinum,121968,33.23,2.0,william.walker0295@example.com
+C0064,  Karen Anderson ,f,36,17-Feb-2022,PHOENIX,basic,"$45,320.96",50.88,5.0,karen.anderson0064@example.com
+C0855,JENNIFER WILLIAMS,f,44,06-Jul-2023,houston,,"34,092",69.14,3.0,jennifer.williams0855@example.com
+C0643,  Sarah Rodriguez ,M,29,"January 24, 2022", New York ,,,28.85,5.0,@example.com
+C0298,DAVID WILSON,Male,65,10-Mar-2022,New York,basic,37908,90.15,1.0,david.wilson0298@example.com
+C0039,  Jennifer Rodriguez ,,47,03/08/2022,LA, Basic,"48,402",165.2,5.0,jennifer.rodriguez0039@example.com
+C0532,PATRICIA SMITH,f,45,2021-05-29,NYC, Basic,"$36,870.28",23.61,4.0,patricia.smith0532@example.com
+C0225,Joseph Rodriguez,m,30,"February 25, 2023",LA,Gold,"78,524",66.28,5.0,joseph.rodriguez0225@example.com
+C0657,jessica jackson,MALE,39,2022/08/22,LA, Platinum,"$75,034.78",104.67,5.0,jessica.jackson0657@example.com
+C0719,  John Rodriguez ,Female ,45,2022-04-22,NYC,Gold,"$77,963.53",164.05,4.0,john.rodriguez0719@example.com
+C0443,Robert  Lee,m,45,2022-10-15,New York, Platinum,"143,613",105.0,3.0,robert.lee0443@example.com
+C0020,Elizabeth  Williams,m,58,"November 20, 2022",Chicago,basic,31035,330.7,3.0,elizabeth.williams0020@example.com
+C0913,Linda  Smith,MALE,37,08/10/2021,phoenix,basic,36071,71.66,4.0,linda.smith0913@example.com
+C0957,  David Hernandez ,m,29,04-Jun-2021,PHOENIX,platinum,"$100,924.74",220.96,5.0,david.hernandez0957@example.com
+,  Richard Moore ,,47,02-May-2023,chicago, Silver,"48,164",66.22,4.0,richard.moore0984@example.com
+  C0569 ,Richard  Lee,male,40,2022/08/11,PHOENIX,Gold,"$87,676.10",45.26,2.0,richard.lee0569@example.com
+C0883,  David Brown ,Female,18,, Houston,BASIC,42034,71.69,3.0,david.brown0883@example.com
+C0448,Karen Walker,Female ,40,2022-08-06,los angeles,basic,"$36,137.52",65.7,3.0,karen.walker0448@example.com
+C0309,michael rodriguez,MALE,27,25/03/2023,chicago, Silver,,137.75,1.0,michael.rodriguez0309@example.com
+C0138,James  Davis,,41,2021-03-26,Houston,basic,"$47,456.98",133.1,2.0,james.davis0138@example.com
+C0358,SARAH WILLIAMS,m,49,2023-08-22,chicago, Basic,46359,211.96,5.0,sarah.williams0358@example.com
+c0186,David Miller,male,39,2022/11/07,LA,SILVER,62167,83.45,3.0,david.miller0186@example.com
+C0780,sarah wilson, Male ,34,02/01/2024,phoenix,Silver,"$46,380.33",56.76,1.0,sarah.wilson0780@example.com
+c0273,PATRICIA LEE, Male ,35,15/03/2021,los angeles,platinum,"$99,716.72",51.12,4.0,patricia.lee0273@example.com
+C0947,Karen Brown,female,41,2023/11/26,LOS ANGELES,Silver,"39,028",117.33,,
+C0796,JENNIFER JONES,F,24,2021-06-14,new york,SILVER,"$53,061.66",21.3,2.0,
+C0680,Charles  Hernandez,unknown,53,19-Dec-2021,los angeles,,"97,842",41.26,4.0,charles.hernandez0680@example.com
+C0866,Susan Rodriguez, Male ,44,"December 23, 2021", Houston,basic,"$28,924.73",61.35,1.0,john.doe@
+  C0453 ,Elizabeth Johnson,MALE,45,25/12/2023, Houston,Silver,"$60,496.87",32.27,2.0,elizabeth.johnson0453@example.com
+C0592,Charles  Miller,,23,02/07/2021,New York,Basic,"$38,203.08",64.24,4.0,charles.miller0592@example.com
+C0992,  William Rodriguez ,f,33,31/02/2022,L.A.,Basic,44389,34.12,4.0,william.rodriguez0992@example.com
+  C0636 ,Susan Hernandez,male,47,2022-05-12,los angeles,silver,"$66,322.20",63.95,1.0,
+C0149,Thomas  Wilson,female,35,"August 09, 2021", Houston,Gold,83904,44.46,1.0,thomas.wilson0149@example.com
+C0963,Thomas  Williams,Female,,"February 24, 2021",CHICAGO,SILVER,"$54,458.55",48.65,2.0,thomas.williams0963@example.com
+C0620,Robert Walker,,27,2023/11/18,Phoenix, Silver,"39,438",14.27,5.0,ROBERT.WALKER0620@EXAMPLE.COM
+C0795,David  Martinez,M,50,2023/08/18,Phoenix, Platinum,"$82,755.57",63.81,,david.martinez0795@example.com
+C0317,Joseph  Anderson,m,22,10-Nov-2021,New York City,silver,52347,20.14,2.0,joseph.anderson0317@example.com
+C0972,david lee, Male ,,2021/04/18,PHOENIX,Basic,35997,35.65,1.0,david.lee0972@example.com
+C0805,  Joseph Williams ,M,44,"June 24, 2023",chicago, Gold,81046,113.61,5.0,joseph.williams0805@example.com
+C0766,Jessica  Lee,FEMALE,41,08-Dec-2023,NEW YORK,Gold,"$72,876.58",79.12,3.0,
+  C0340 ,  Karen Rodriguez ,M,33,03/10/2022,New York City,BASIC,29509,60.89,11.0,karen.rodriguez0340@example.com
+C0233,James Walker,F,21,2023/12/29,NEW YORK, Basic,"$45,285.54",108.24,4.0,james.walker0233@example.com
+c0601,Richard Miller,f,21,"May 04, 2022",Chicago , Gold,83785,21.15,3.0,richard.miller0601@example.com
+C0319,CHARLES RODRIGUEZ,FEMALE,25,2022/07/02,Chicago ,silver,"57,680",148.88,3.0,CHARLES.RODRIGUEZ0319@EXAMPLE.COM
+C0159,William Davis,Female ,42,"August 08, 2023",L.A.,basic,"43,853",61.13,2.0,william.davis0159@example.com
+C0257,susan jones,f,31,"December 28, 2023",chicago,Platinum,"$131,521.45",83.29,1.0,susan.jones0257@example.com
+C0619,MARY WILLIAMS,f,18,2023-08-25,New York City,silver,61804,121.3,4.0,mary.williams0619@example.com
+c0097,John Jackson,f,29,2021/05/07,NEW YORK, Silver,"$61,183.79",46.55,1.0,john.jackson0097@example.com
+c0214,DAVID MARTIN,M,43,2023-08-24,New York City,Basic,"45,077",20.48,5.0,david.martin0214@example.com
+C0535,  Barbara Jackson ,f,39,16/05/2023,chicago,Basic,"$39,032.62",157.16,1.0,barbara.jackson0535@example.com
+C0373,david rodriguez,M,0,2099-01-01,chicago,Platinum,"95,972",29.12,2.0,david.rodriguez0373@example.com
+C0368,MICHAEL MARTINEZ,MALE,57,05/02/2021,NYC,Platinum,"$88,451.29",75.15,3.0,michael.martinez0368@example.com
+C0400,Michael  Garcia,FEMALE,21,03-Jun-2021,Chicago,basic,"$39,605.18",32.86,3.0,michael.garcia0400@example.com
+C0572,david davis,F,32,2023/04/28,New York,Platinum,"$113,231.00",,2.0,david.davis0572@example.com
+C0661,Patricia  Gonzalez,MALE,45,15-Apr-2023,HOUSTON,GOLD,,31.23,4.0,patricia.gonzalez0661@example.com
+C0250,James Walker,MALE,,2023-06-25,houston,basic,,75.05,3.0,james.walker0250@example.com
+C0456,BARBARA JOHNSON, Male ,18,18/07/2023,Chicago,basic,"$40,519.06",21.02,3.0,barbara.johnson0456@example.com
+C0016,JESSICA JACKSON,MALE,36,"September 12, 2022", Houston,SILVER,"61,002",43.01,4.0,jessica.jackson0016@example.com
+C0160,jessica miller,MALE,29,"May 17, 2021",Phoenix,BASIC,,76.49,3.0,jessica.miller0160@example.com
+c0861,  KAREN ANDERSON ,m,43,2023-01-01,New York,Silver,"$62,198.11",86.61,4.0,karen.anderson0861@example.com
+C0787,James  Brown, Male ,19,"October 15, 2022",Los Angeles,SILVER,55588,,3.0,james.brown0787@example.com
+C0049,SUSAN WILSON,FEMALE,62,29/12/2021,LOS ANGELES,PLATINUM,"100,500",103.23,1.0,susan.wilson0049@example.com
+C0450,Jennifer  Williams,m,43,"February 17, 2023",LA, Basic,38660,167.45,1.0,jennifer.williams0450@example.com
+C0337,karen gonzalez,unknown,34,28-Oct-2021,phoenix,SILVER,"$61,214.00",-12.5,4.0,karen.gonzalez0337@example.com
+C0983,William Johnson,Female ,26,13-Mar-2022,New York City,Silver,"41,644",-999.0,5.0,william.johnson0983@example.com
+C0651,Elizabeth Brown,Female ,43,04/11/2022,PHOENIX,silver,"46,350",46.32,3.0,elizabeth.brown0651@example.com
+C0457,  Robert Walker ,Female ,,2022-08-10,Houston,PLATINUM,,54.53,,robert.walker0457@example.com
+C0583,Robert Hernandez, Male ,61,"November 02, 2021",los angeles,SILVER,"$50,348.03",79.05,,robert.hernandez0583@example.com
+C0859,Susan  Hernandez,Female ,65,2023-12-26,phoenix,SILVER,"$61,110.30",63.09,1.0,susan.hernandez0859@example.com
+c0954,David  Martinez,MALE,21,20/05/2023,-,silver,52328,68.33,2.0,bob@@example.com
+C0446,Susan Smith,Female,24,2021-07-19,PHOENIX, Basic,"$47,270.49",55.01,1.0,susan.smith0446@example.com
+C0418,Robert  Rodriguez,Male,60,2022-01-26,Houston, Silver,"$52,974.21",391.45,1.0,robert.rodriguez0418@example.com
+C0128,Jessica  Gonzalez,FEMALE,49,2023/08/03, Houston,,"$41,804.29",14.2,4.0,jessica.gonzalez0128@example.com
+C0380,jennifer hernandez,f,27,2023-06-13, Houston,SILVER,"59,779",174.57,2.0,jennifer.hernandez0380@example.com
+C0897,william lopez,Female ,40,30/09/2023,Los Angeles,Basic,40808,19.43,5.0,william.lopez0897@example.com
+C0558,SARAH MOORE,f,30,25-Mar-2023,Chicago,,45849,62.83,3.0,bob@@example.com
+C0238,david williams,M,66,"September 04, 2023",NYC,silver,"$48,687.96",36.89,5.0,david.williams0238@example.com
+C0168,Patricia  Davis,female,57,2022/03/24,LA, Basic,25370,47.84,4.0,
+C0515,  Karen Jones ,M,22,2021/11/26,LOS ANGELES,Silver,"$43,324.87",27.62,1.0,karen.jones0515@example.com
+C0870,james moore,m,50,2023-11-20,Los Angeles,Silver,"71,297",14.75,3.0,james.moore0870@example.com
+C0081,CHARLES LEE,f,35,2021/12/25,Houston,Basic,"50,557",55.8,4.0,charles.lee0081@example.com
+  C0669 ,charles hernandez,m,43,2021-03-24,phoenix,Silver,"61,995",280.41,4.0,charles.hernandez0669@example.com
+C0301,LINDA MOORE,MALE,24,21-Jul-2021,NYC,SILVER,"58,518",122.37,1.0,linda.moore0301@example.com
+C0523,patricia brown,male,38,"October 25, 2022",CHICAGO,basic,"50,389",56.21,2.0,
+C0325,karen martin,f,46,2021/05/14, New York ,gold,"70,631",52.71,,karen.martin0325@example.com
+C0376,MARY WALKER,f,39,"August 10, 2022",PHOENIX, Basic,30660,230.06,5.0,mary.walker0376@example.com
+c0216,  Jennifer Williams ,MALE,19,2023-11-22,Los Angeles,gold,79371,157.62,3.0,jennifer.williams0216@example.com
+C0079,  Barbara Rodriguez ,MALE,27,,NYC,GOLD,"79,811",33.44,1.0,barbara.rodriguez0079@example.com
+C0031,  Elizabeth Martinez ,F,,2021/10/08,Houston,Basic,41999,66.42,4.0,elizabeth.martinez0031@example.com
+C0243,Mary  Walker,m,40,"July 23, 2021",chicago,basic,"42,561",,4.0,mary.walker0243@example.com
+C0591,Thomas Anderson,M,47,2023-09-21,-,Platinum,"105,744",78.07,3.0,thomas.anderson0591@example.com
+C0734,  Jessica Martin ,MALE,38,28-Jun-2021,L.A.,basic,,64.71,3.0,
+C0806,jessica smith,female,47,2021-09-26,houston,BASIC,"35,716",54.49,1.0,jessica.smith0806@example.com
+C0424,barbara wilson,FEMALE,39,26-Mar-2023,Phoenix ,Silver,"48,304",37.79,3.0,barbara.wilson0424@example.com
+C0604,  Robert Miller ,Female,43,2022/09/07,NYC,GOLD,"93,837",68.92,1.0,robert.miller0604@example.com
+C0628,LINDA LOPEZ,Male,32,2021/08/30,Phoenix ,SILVER,"48,638",97.58,4.0,linda.lopez0628@example.com
+C0771,susan miller,f,44,"September 11, 2022",, Gold,"$67,473.24",68.41,2.0,susan.miller0771@example.com
+C0028,THOMAS GARCIA,,22,31/02/2022,PHOENIX,Silver,61749,63.22,5.0,thomas.garcia0028@example.com
+C0681,Joseph Lee,M,37,13-Aug-2022,LA,Basic,"41,828",77.72,5.0,joseph.lee0681@example.com
+C0123,  Susan Garcia ,f,45,"June 24, 2021",NEW YORK,Gold,95185,64.69,3.0,susan.garcia0123@example.com
+C0873,Robert Gonzalez,FEMALE,41,21/10/2023,NYC, Basic,34031,103.1,5.0,robert.gonzalez0873@example.com
+C0599,  Richard Jackson ,female,31,06-Apr-2022,HOUSTON,GOLD,,58.44,1.0,richard.jackson0599@example.com
+C0554,Michael  Gonzalez,Male,,"July 09, 2023",LOS ANGELES,silver,50973,63.62,2.0,michael.gonzalez0554@example.com
+C0789,william martinez,male,37,25-Mar-2022,Phoenix,Platinum,100100,25000.0,5.0,william.martinez0789@example.com
+C0621,  David Garcia ,female,43,2023-12-08,chicago,silver,"$64,585.40",85.0,,david.garcia0621@example.com
+C0612,elizabeth williams,F,21,13-Oct-2023,L.A.,BASIC,"$46,561.21",20.17,1.0,elizabeth.williams0612@example.com
+C0203,elizabeth walker,M,37,2021-05-29,,Gold,70245,41.34,2.0,elizabeth.walker0203@example.com
+C0417,karen gonzalez,FEMALE,,2021-10-04,NYC,Silver,,131.07,,
+C0272,james williams,m,38,2023/07/20,NYC,platinum,"$111,664.88",251.33,1.0,james.williams0272@example.com
+C0413,JENNIFER GARCIA,Female,31,2022-07-23,Phoenix ,Silver,67125,73.87,1.0,jennifer.garcia0413@example.com
+C0908,patricia brown,F,33,08-Nov-2021,Los Angeles,basic,"47,979",45.94,4.0,patricia.brown0908@example.com
+C0278,jessica moore,m,36,15/06/2023,Los Angeles,basic,"30,997",174.12,4.0,jessica.moore0278@example.com
+C0923,DAVID JACKSON,m,20,17-Mar-2022,HOUSTON,Gold,"$78,417.10",56.04,1.0,david.jackson0923@example.com
+C0993,PATRICIA GARCIA,Male,44,11-Oct-2021,CHICAGO,SILVER,"$44,081.74",67.82,4.0,patricia.garcia0993@example.com
+C0510,  John Wilson ,M,48,15/07/2023,Phoenix,platinum,"126,051",54.28,4.0,john.wilson0510@example.com
+C0917,WILLIAM GARCIA,FEMALE,44,"October 06, 2021",houston,basic,52136,61.24,3.0,william.garcia0917@example.com
+C0807,WILLIAM SMITH,M,45,2021/10/08,New York,GOLD,"66,194",66.3,4.0,william.smith0807@example.com
+C0148,  John Moore ,FEMALE,40,02/07/2021,chicago,PLATINUM,117629,94.22,5.0,john.moore0148@example.com
+C0300,  James Smith ,f,39,"September 28, 2021",HOUSTON, Basic,"43,310",38.17,3.0,james.smith0300@example.com
+C0991,  Michael Hernandez ,Male,32,"April 14, 2023",CHICAGO,Basic,38127,142.4,1.0,michael.hernandez0991@example.com
+C0892,  Joseph Jones ,Female,45,03-Oct-2023,houston,silver,"$48,321.48",40.36,5.0,joseph.jones0892@example.com
+C0849,  Thomas Hernandez ,M,53,2023/10/03,Chicago,Silver,"$42,728.36",30.57,3.0,thomas.hernandez0849@example.com
+C0178,Patricia Brown,MALE,50,"May 18, 2022",Phoenix,Silver,67388,115.38,5.0,patricia.brown0178@example.com
+  C0431 ,mary martinez,male,50,24-Jul-2022,LA, Basic,41125,44.36,2.0,mary.martinez0431@example.com
+C0052,patricia davis,M,45,2022/07/15,Houston,gold,"$74,399.53",59.57,1.0,patricia.davis0052@example.com
+C9005,,,,2022-05-01,,,,,,
+C0961,  Patricia Jackson ,Female ,18,12/08/2023,LOS ANGELES,silver,"61,189",103.25,1.0,
+c0601,Richard Miller,f,21,"May 04, 2022",Chicago , Gold,83785,21.15,3.0,richard.miller0601@example.com
+C0023,Patricia Martin,female,39,23/04/2022,CHICAGO, Basic,,31.17,3.0,patricia.martin0023@example.com
+C0458,Richard  Martinez,F,50,"July 12, 2021",phoenix,BASIC,9999999,168.56,2.0,richard.martinez0458@example.com
+c0683,  KAREN SMITH ,M,,"October 29, 2021",los angeles,Basic,"$31,958.75",52.75,5.0,karen.smith0683@example.com
+c0856,  Thomas Martin ,male,42,2021/09/02,new york, Silver,unknown,29.88,3.0,thomas.martin0856@example.com
+C0404,KAREN MILLER,F,50,07-Sep-2021,HOUSTON,Silver,"$54,671.96",123.76,2.0,karen.miller0404@example.com
+  C0707 ,James Walker,female,72,2022-12-18,Los Angeles,Basic,"44,820",26.59,,james.walker0707@example.com
+C0907,david garcia,FEMALE,51,11/07/2023,, Basic,44554,63.86,4.0,david.garcia0907@example.com
+C0210,jessica walker,male,30,25/06/2023,LOS ANGELES,silver,"59,875",92.84,3.0,jessica.walker0210@example.com
+C0659,MARY JACKSON,female,41,2023-04-15,new york, Platinum,,29.75,1.0,mary.jackson0659@example.com
+C0143,jennifer lee,Female,53,25/10/2022,Chicago, Basic,35869,98.73,1.0,jennifer.lee0143@example.com
+C0051,jessica hernandez, Male ,39,07-Jun-2023,chicago,platinum,"116,298",98.56,3.0,jessica.hernandez0051@example.com
+C0352,James Davis,f,18,17-Jul-2022,LOS ANGELES,Basic,"57,145",99.14,1.0,james.davis0352@example.com
+C0167,  Michael Smith ,M,18,"February 12, 2022",L.A.,Gold,,88.56,3.0,michael.smith0167@example.com
+C0725,Jessica  Hernandez,F,18,12/05/2021,HOUSTON,SILVER,"$50,548.90",111.64,,jessica.hernandez0725@example.com
+C0616,  Richard Brown ,Female ,23,18-Jan-2023,CHICAGO,platinum,"66,701",,2.0,
+C0082,DAVID WALKER, Male ,48,10-Nov-2021,houston,,"$95,092.54",12.83,1.0,david.walker0082@example.com
+C0473,David  Rodriguez,m,,2023-11-07,NYC,Basic,36230,64.35,4.0,david.rodriguez0473@example.com
+C0322,Robert  Garcia,MALE,39,"October 03, 2022",Houston,silver,52593,68.21,5.0,robert.garcia0322@example.com
+c0413,JENNIFER GARCIA,Female,31,2022-07-23,Phoenix ,Silver,67125,73.87,1.0,jennifer.garcia0413@example.com
+c0847,  PATRICIA RODRIGUEZ ,f,61,"February 22, 2023",Chicago,basic,"$42,922.97",29.6,5.0,patricia.rodriguez0847@example.com
+C0504,sarah miller, Male ,35,06-Nov-2023,LOS ANGELES,Silver,"$46,021.46",59.89,1.0,sarah.miller0504@example.com
+C0067,Charles  Lee,Female,52,"May 04, 2022",L.A., Gold,77899,35.98,3.0,charles.lee0067@example.com
+C0335,Elizabeth  Hernandez,F,18,04-Oct-2022,HOUSTON, Basic,"$38,872.01",96.02,2.0,elizabeth.hernandez0335@example.com
+C0596,Thomas  Brown,m,,"August 19, 2023",Phoenix , Silver,"$41,877.14",97.68,3.0,thomas.brown0596@example.com
+C0770,Linda Brown,f,41,2022-11-17,HOUSTON, Basic,"36,004",31.2,5.0,linda.brown0770@example.com
+C0290,ELIZABETH GONZALEZ,male,49,27/04/2021,PHOENIX, Basic,,18.3,3.0,elizabeth.gonzalez0290@example.com
+C0658,  Richard Martin ,m,39,, New York ,GOLD,"85,023",110.33,2.0,richard.martin0658@example.com
+C0396,SARAH LOPEZ,Female,30,29/09/2021,houston, Gold,"$60,055.55",,3.0,sarah.lopez0396@example.com
+  C0962 ,DAVID WALKER, Male ,35,, New York ,Silver,"57,534",294.2,2.0,david.walker0962@example.com
+C0284,elizabeth jackson,FEMALE,22,,LA,gold,"66,640",182.38,,
+C0955,jessica walker,MALE,51,18-Oct-2023,phoenix,PLATINUM,"114,813",46.23,3.0,jessica.walker0955@example.com
+C0814,jennifer martinez,Female ,49,2024/01/05,,GOLD,79411,113.42,5.0,jennifer.martinez0814@example.com
+C0362,Sarah  Johnson,Female,47,, Houston, Silver,"$33,135.66",100.44,1.0,sarah.johnson0362@example.com
+C0971,Jennifer  Jackson,Female ,20,"April 09, 2023",Chicago,Gold,"88,783",50.74,3.0,jennifer.jackson0971@example.com
+C0065,David Moore,Female ,33,"February 21, 2021",New York City, Gold,67369,80.51,1.0,david.moore0065@example.com
+C0759,ROBERT LOPEZ,MALE,30,12/12/2022, Houston,GOLD,"86,434",63.64,3.0,robert.lopez0759@example.com
+C0753,MARY GONZALEZ,f,54,2021/08/02,Phoenix, Silver,"$68,334.32",70.16,4.0,
+C0265,Karen Jones,Male,52,"January 09, 2022",NEW YORK,gold,"$78,099.07",53.0,3.0,karen.jones0265@example.com
+C0852,  Thomas Garcia ,m,41,2021/01/13,chicago,BASIC,45420,93.13,4.0,thomas.garcia0852@example.com
+C0930,  Barbara Walker ,female,37,27-Feb-2023,PHOENIX, Platinum,128668,68.11,5.0,barbara.walker0930@example.com
+C0755,Barbara  Gonzalez,female,28,2023/08/31,,gold,"64,817",206.43,2.0,barbara.gonzalez0755@example.com
+C0021,William  Johnson,MALE,43,17/11/2021,NYC,Gold,"$74,401.99",23.21,4.0,william.johnson0021@example.com
+C0066,michael davis,f,51,03/12/2023,Chicago ,BASIC,"$43,075.57",31.73,2.0,michael.davis0066@example.com
+C0894,Karen  Anderson,F,,2023-05-27,Chicago,basic,47149,31.32,5.0,karen.anderson0894@example.com
+C0757,Joseph  Miller,Female,38,2022/09/19,, Platinum,"78,825",106.58,5.0,joseph.miller0757@example.com
+C0940,  William Jones ,m,45,"October 29, 2022",Chicago,silver,"$54,753.89",67.1,5.0,
+C0297,Thomas Garcia,MALE,59,2023/10/01,phoenix,SILVER,"58,483",135.5,1.0,bob@@example.com
+  C0747 ,william walker,m,33,,Phoenix , Platinum,"99,320",20.85,5.0,william.walker0747@example.com
+C0420,WILLIAM MARTINEZ, Male ,,"March 28, 2022",Houston,BASIC,"$28,660.88",45.74,4.0,william.martinez0420@example.com
+C0622,  Elizabeth Smith ,MALE,43,15/12/2023,HOUSTON,basic,"44,924",207.18,5.0,elizabeth.smith0622@example.com
+C0784,Robert Walker,female,49,2022-12-15,phoenix,Silver,,57.13,3.0,robert.walker0784@example.com
+C0262,Patricia  Lee,F,21,2021/11/17,PHOENIX,silver,51319,87.38,3.0,patricia.lee0262@example.com
+C0308,barbara jones,male,48,2021-03-19,New York City, Silver,"$52,046.42",48.24,4.0,barbara.jones0308@example.com
+c0831,JOHN DAVIS,female,43,12/01/2022,, Gold,"84,550",147.68,5.0,john.davis0831@example.com
+C0587,  Susan Jackson ,M,46,21/09/2022,Los Angeles, Basic,,78.0,3.0,susan.jackson0587@example.com
+C0624,david smith,f,40,2023-03-24,PHOENIX,GOLD,"$74,406.88",87.61,6.0,david.smith0624@example.com
+C0663,JAMES BROWN,Male,28,"February 12, 2022",CHICAGO,Silver,70789,116.38,2.0,james.brown0663@example.com
+C0842,  Susan Johnson ,unknown,27,2023-01-04,NEW YORK, Silver,"$66,767.20",110.26,5.0,susan.johnson0842@example.com
+C0860,THOMAS ANDERSON,m,35,05-Jul-2021,L.A.,Basic,,57.87,5.0,thomas.anderson0860@example.com
+C0965,  Charles Jackson ,f,39,2023-06-27,Los Angeles, Gold,75853,41.99,5.0,charles.jackson0965@example.com
+C0189,John  Lopez,M,36,16-May-2023,chicago,Silver,"$64,739.35",81.63,5.0,john.lopez0189@example.com
+C0749,  Michael Jackson ,M,45,2099-01-01,Chicago,basic,"$36,255.27",32.33,5.0,michael.jackson0749@example.com
+C0252,elizabeth rodriguez,,18,07-Aug-2021,-,gold,"$70,965.67",79.12,2.0,elizabeth.rodriguez0252@example.com
+C0072,Patricia  Jones,Female ,42,2021-11-20,LA, Gold,"$74,528.40",45.93,4.0,patricia.jones0072@example.com
+C0102,Patricia Martinez,Female ,40,27-Oct-2022,,,"53,603",67.27,5.0,patricia.martinez0102@example.com
+C0200,Karen Gonzalez,M,40,01/05/2023,HOUSTON,Gold,,92.64,4.0,karen.gonzalez0200@example.com
+C0105,  Jessica Miller ,FEMALE,27,2022-06-09,Phoenix ,,,50.14,,jessica.miller0105@example.com
+C0472,  Thomas Wilson ,M,33,06/02/2021,Chicago,BASIC,"41,632",51.75,1.0,thomas.wilson0472@example.com
+C0730,Susan  Williams, Male ,45,"August 05, 2022",Chicago,silver,"58,868",183.72,2.0,susan.williams0730@example.com
+C0143,jennifer lee,Female,53,25/10/2022,Chicago, Basic,35869,98.73,1.0,jennifer.lee0143@example.com
+C0726,robert moore,F,38,2021-10-30,-,SILVER,52333,65.74,3.0,robert.moore0726@example.com
+C0152,JENNIFER HERNANDEZ,m,35,19/03/2022,PHOENIX,silver,"$48,943.89",380.88,4.0,jennifer.hernandez0152@example.com
+C0492,Sarah  Martinez,Male,41,01/08/2022, New York ,basic,"$40,423.54",53.01,4.0,sarah.martinez0492@example.com
+  C0331 ,William Rodriguez, Male ,18,14-Mar-2021,New York,PLATINUM,,113.98,2.0,william.rodriguez0331@example.com
+C0274,Karen  Wilson,MALE,21,29/12/2023,New York,BASIC,"36,272",36.14,5.0,karen.wilson0274@example.com
+C0650,thomas jackson,MALE,41,2022/02/13,L.A.,basic,"$40,206.44",144.15,5.0,thomas.jackson0650@example.com
+C0385,JAMES DAVIS,male,22,2022/07/13,NEW YORK,basic,46848,33.27,2.0,james.davis0385@example.com
+C0800,david hernandez,unknown,45,2023/01/11,NEW YORK,GOLD,"59,971",43.17,3.0,
+C0452,  Charles Smith ,F,44,2022-09-25,LOS ANGELES, Basic,"$43,571.72",155.07,3.0,charles.smith0452@example.com
+C0366,William  Smith, Male ,46,21/06/2023,Chicago , Silver,"$60,898.80",83.28,5.0,william.smith0366@example.com
+C0282,Elizabeth  Anderson,Male,56,"May 14, 2022", New York ,SILVER,57418,,5.0,elizabeth.anderson0282@example.com
+c0377,JOSEPH WALKER,female,41,"January 28, 2021",Phoenix ,BASIC,32086,,5.0,joseph.walker0377@example.com
+C0948,  Robert Lee ,Male,34,2022/08/27,Houston, Silver,"$54,525.05",111.49,3.0,robert.lee0948@example.com
+C0412,John Lopez,MALE,31,"September 05, 2022",Los Angeles, Silver,"49,453",26.3,2.0,john.lopez0412@example.com
+C0998,linda walker,M,31,19-Apr-2023,PHOENIX,silver,"55,254",56.02,3.0,linda.walker0998@example.com
+c0779,jennifer miller,m,27,2022-04-16,Chicago,basic,"40,661",221.42,4.0,@example.com
+C0564,Patricia  Lee,MALE,37,2022/09/30,PHOENIX,,"$32,404.81",64.37,2.0,patricia.lee0564@example.com
+C0793,Joseph  Miller,Female ,46,05/11/2022,Houston,silver,"47,280",73.82,5.0,joseph.miller0793@example.com
+C0150,Mary Martin,f,33,12-May-2022,Chicago,Silver,"44,630",,2.0,mary.martin0150@example.com
+C0670,robert anderson,female,150,"April 25, 2023",HOUSTON, Silver,49344,24.18,,robert.anderson0670@example.com
+C0208,Karen Anderson,Female ,38,2023/08/05,Houston,Silver,,,1.0,karen.anderson0208@example.com
+C0975,robert lopez,Male,35,2022-12-06,PHOENIX,Basic,"$49,165.19",95.42,1.0,
+C0219,David  Jackson,,29,2022/10/05,HOUSTON, Silver,49239,106.89,3.0,david.jackson0219@example.com
+C0240,  Richard Smith ,FEMALE,40,25/11/2022, New York ,Gold,,68.78,3.0,richard.smith0240@example.com
+C0735,JOHN MARTIN, Male ,40,2021-08-03, New York ,Basic,29909,129.97,3.0,john.martin0735@example.com
+C0356,KAREN MARTINEZ,,32,24/02/2022, New York ,silver,"58,036",73.17,4.0,KAREN.MARTINEZ0356@EXAMPLE.COM
+C0614,  Linda Wilson ,F,35,"November 13, 2021",New York City,silver,"46,392",102.46,4.0,linda.wilson0614@example.com
+  C0193 ,richard brown,male,44,2021-11-29,los angeles,BASIC,"39,676",103.85,2.0,richard.brown0193@example.com
+C0281,  Jennifer Anderson ,Female ,33,"March 15, 2021",Los Angeles, Silver,"$64,134.06",236.96,2.0,jennifer.anderson0281@example.com
+c0192,RICHARD GARCIA,m,53,22/01/2022,,Basic,"40,265",18000.0,2.0,richard.garcia0192@example.com
+C0483,JENNIFER GARCIA, Male ,23,"March 23, 2022",L.A.,BASIC,"$33,387.18",270.1,4.0,jennifer.garcia0483@example.com
+C0509,JENNIFER MARTIN,m,33,"March 03, 2021",LOS ANGELES,Basic,"41,687",91.5,1.0,jennifer.martin0509@example.com
+C0595,  Michael Anderson , Male ,42,10-Aug-2021,Phoenix ,PLATINUM,"$113,871.66",8.25,2.0,michael.anderson0595@example.com
+C0790,JAMES MOORE,f,52,"October 13, 2023",chicago, Basic,"$38,682.21",73.38,3.0,james.moore0790@example.com
+C0133,Mary Moore,F,36,23-Feb-2022,los angeles,basic,"28,883",101.66,4.0,mary.moore0133@example.com
+C0597,Barbara  Wilson,Female,32,2021-08-17,Chicago ,Basic,30091,33.03,1.0,barbara.wilson0597@example.com
+  C0508 ,John  Martinez,female,37,13/01/2023,Houston,BASIC,,73.44,4.0,john.martinez0508@example.com
+C0253,PATRICIA JOHNSON,M,46,"February 24, 2023",new york,SILVER,"$59,677.51",55.42,2.0,patricia.johnson0253@example.com
+C0786,BARBARA JONES,male,31,01-Dec-2023,,silver,"$62,729.97",60.51,,barbara.jones0786@example.com
+C0599,  Richard Jackson ,female,31,06-Apr-2022,HOUSTON,GOLD,,58.44,1.0,richard.jackson0599@example.com
+C0264,Charles  Jackson,f,61,2023/08/28, Houston,BASIC,40909,53.91,1.0,charles.jackson0264@example.com
+C0071,  Jessica Wilson , Male ,45,29/10/2023,Houston,PLATINUM,"113,559",106.64,3.0,jessica.wilson0071@example.com
+  C0273 ,PATRICIA LEE, Male ,35,15/03/2021,los angeles,platinum,"$99,716.72",51.12,4.0,patricia.lee0273@example.com
+C0113,Barbara Brown,F,42,"February 19, 2022",LOS ANGELES,GOLD,73449,37.93,4.0,
+C0328,  James Johnson ,M,19,2023-06-19,L.A., Silver,62424,105.94,4.0,james.johnson0328@example.com
+C0116,BARBARA MARTINEZ,Male,23,06/09/2022,phoenix,BASIC,32876,24.85,5.0,barbara.martinez0116@example.com
+C0324,charles martin,unknown,26,2022/07/06,New York City,BASIC,26556,68.69,1.0,charles.martin0324@example.com
+C0763,  Charles Smith ,m,,2023/03/18,PHOENIX,silver,,53.55,,charles.smith0763@example.com
+C0777,David  Miller,f,38,2021/12/04,chicago,BASIC,"$43,699.05",78.29,3.0,david.miller0777@example.com
+C0501,Robert Hernandez,f,40,2021-01-30,Phoenix, Silver,"$48,602.89",207.92,2.0,robert.hernandez0501@example.com
+C0723,THOMAS WILSON, Male ,18,"August 27, 2023",Houston,basic,,124.5,1.0,thomas.wilson0723@example.com
+C0729,Elizabeth  Rodriguez,F,62,"December 30, 2021",chicago,SILVER,,60.61,5.0,elizabeth.rodriguez0729@example.com
+C0899,Mary Anderson,female,,2023/03/29,LA,GOLD,"90,199",161.64,3.0,mary.anderson0899@example.com
+C0559,jessica walker,Male,45,"September 04, 2021",Chicago,Silver,"52,256",72.58,2.0,jessica.walker0559@example.com
+C0579,Sarah  Williams,F,26,12/05/2022,PHOENIX, Gold,69436,75.69,3.0,sarah.williams0579@example.com
+C0934,  Richard Walker ,M,42,06/11/2022,Chicago ,SILVER,"38,349",37.97,1.0,richard.walker0934@example.com
+C0438,CHARLES WILSON,Female,43,03/09/2022,CHICAGO,PLATINUM,,183.51,3.0,charles.wilson0438@example.com
+C0654,thomas lopez,male,40,"May 16, 2023",LOS ANGELES,Silver,"$53,199.57",94.57,3.0,thomas.lopez0654@example.com
+C0565,SARAH LOPEZ,male,22,2022/08/04,LOS ANGELES,BASIC,"37,322",166.2,1.0,jane doe@example.com
+C0479,Susan Jones,male,30,2021-04-30,PHOENIX,BASIC,"$38,968.85",124.97,4.0,
+C0710,elizabeth jones,Female ,31,21/10/2023,NYC,,43924,49.12,5.0,elizabeth.jones0710@example.com
+C0279,MARY SMITH,m,28,2022/03/09,phoenix,BASIC,38830,101.55,1.0,@example.com
+c0857,JOHN DAVIS,F,35,24-May-2021,NEW YORK,Basic,30957,90.03,1.0,
+C0893,William  Martin,m,38,not available,Los Angeles,platinum,"$126,306.69",56.45,3.0,william.martin0893@example.com
+C0003,SUSAN LOPEZ,MALE,,2021-12-15,Phoenix ,Silver,61158,45.85,1.0,susan.lopez0003@example.com
+C0230,Patricia Garcia,f,48,2021/11/14,Houston, Silver,50005,100.42,3.0,patricia.garcia0230@example.com
+  C0653 ,John  Johnson,F,,29-Jul-2021, New York ,Basic,,74.35,,john.johnson0653@example.com
+c0641,  SUSAN ANDERSON , Male ,41,2023-04-15,CHICAGO,SILVER,,39.93,1.0,susan.anderson0641@example.com
+C0949,Charles  Smith,FEMALE,18,22/10/2023,houston,basic,"37,424",148.83,3.0,charles.smith0949@example.com
+C1000,WILLIAM GARCIA,Female,18,08/02/2023,phoenix,Basic,"43,033",42.36,4.0,william.garcia1000@example.com
+C0372,  Susan Miller ,Female ,39,2023/08/16,Phoenix,Basic,47364,22.73,1.0,susan.miller0372@example.com
+C0819,SUSAN WILLIAMS,M,31,13-May-2021,new york,BASIC,42203,41.93,5.0,susan.williams0819@example.com
+C0891,Mary  Brown, Male ,46,2023-01-20,NYC,Silver,"48,677",200.21,3.0,mary.brown0891@example.com
+C0642,Charles  Johnson, Male ,18,"January 23, 2023",LOS ANGELES, Basic,"$40,889.34",50.37,1.0,charles.johnson0642@example.com
+C0864,jessica davis,unknown,38,06/04/2022,L.A.,basic,43542,,5.0,jessica.davis0864@example.com
+C0598,  Jessica Anderson ,FEMALE,18,02-Feb-2023,chicago,GOLD,"$79,777.70",24.65,2.0,jessica.anderson0598@example.com
+C0495,jennifer rodriguez,M,41,07-Apr-2023,New York,basic,"$52,637.44",222.0,2.0,jennifer.rodriguez0495@example.com
+C0938,Robert  Lopez,Female ,36,2021/04/20,Phoenix,platinum,"133,661",56.57,2.0,robert.lopez0938@example.com
+C0943,  Charles Martin ,F,41,2023-04-01,NYC,basic,"$45,948.62",284.09,1.0,charles.martin0943@example.com
+C0756,DAVID MILLER,F,38,16/12/2023,HOUSTON,Gold,67140,97.79,1.0,david.miller0756@example.com
+C0038,thomas smith,MALE,24,30-Jan-2023,L.A., Silver,"55,159",65.12,5.0,thomas.smith0038@example.com
+C0354,david lee,m,38,10-Nov-2023,NYC,BASIC,49638,257.02,2.0,david.lee0354@example.com
+C0906,Joseph Jones,FEMALE,56,19-Dec-2021,Houston,Silver,63848,260.84,2.0,joseph.jones0906@example.com
+C0237,  Susan Smith ,Male,32,2023/07/06,chicago, Basic,39647,23.09,5.0,susan.smith0237@example.com
+c0881,MARY  DAVIS,MALE,56,2023/05/26,NEW YORK, Basic,"$42,881.85",45.49,5.0,mary.davis0881@example.com
+C0500,David Jackson,FEMALE,31,14-Dec-2021,CHICAGO,Basic,39431,173.59,3.0,david.jackson0500@example.com
+C0056,James Walker,m,41,2022/04/26,PHOENIX, Basic,"$43,230.99",93.72,2.0,james.walker0056@example.com
+C0303,James  Wilson,FEMALE,30,2022-09-12,New York City,Silver,"64,153",87.18,2.0,james.wilson0303@example.com
+C0287,  Patricia Lee ,Female ,31,2022-03-27,PHOENIX,BASIC,"$44,297.17",79.37,3.0,patricia.lee0287@example.com
+C0220,Charles  Rodriguez,Male,35,2023/10/23,Chicago ,Silver,46475,255.37,2.0,@example.com
+C0388,  Thomas Miller ,Female ,25,"September 10, 2021",new york, Gold,"84,519",77.0,5.0,thomas.miller0388@example.com
+C0678,  Mary Rodriguez ,f,48,"June 16, 2023", New York ,gold,66743,,4.0,mary.rodriguez0678@example.com
+C0391,  Joseph Miller ,male,30,2022/09/07,PHOENIX, Basic,"$40,151.58",47.99,1.0,joseph.miller0391@example.com
+C0353,jennifer martinez,f,41,"July 02, 2021",LA, Silver,57484,43.95,,jennifer.martinez0353@example.com
+C0194,  Linda Anderson ,m,33,03/09/2023,L.A.,Silver,59599,86.91,2.0,linda.anderson0194@example.com
+C0236,  Joseph Miller ,f,43,,phoenix, Basic,"34,988",16.58,5.0,joseph.miller0236@example.com
+C0836,jessica williams,FEMALE,49,17/08/2021,Chicago ,,"76,581",160.58,5.0,jessica.williams0836@example.com
+c0481,JENNIFER BROWN,f,,16/09/2022,HOUSTON,basic,43356,119.12,2.0,jennifer.brown0481@example.com
+C0117,James  Walker,Female ,38,2022/12/06,New York City, Basic,"38,583",91.71,4.0,james.walker0117@example.com
+C0811,James  Jones,f,43,2021-11-02,NYC,Basic,"$45,553.87",188.6,4.0,james.jones0811@example.com
+C0930,  Barbara Walker ,female,37,27-Feb-2023,PHOENIX, Platinum,128668,68.11,5.0,barbara.walker0930@example.com
+C0134,Barbara Moore,MALE,29,2021/01/29,-, Basic,34199,28.71,5.0,barbara.moore0134@example.com
+C0778,Robert Brown,Female ,37,2021-06-14,Chicago, Basic,39991,69.84,2.0,robert.brown0778@example.com
+C0121,  David Smith ,F,52,2022/02/12,NEW YORK,silver,"$62,495.84",40.31,3.0,david.smith0121@example.com
+C0714,JESSICA ANDERSON,f,23,15-Nov-2022,phoenix,Basic,39503,55.42,4.0,jessica.anderson0714@example.com
+C0839,JAMES JONES,Male,,01-Mar-2023,chicago,,"57,680",237.37,4.0,james.jones0839@example.com
+C0656,William  Jones,female,35,"April 22, 2022",phoenix,SILVER,57954,85.42,,william.jones0656@example.com
+C0063,LINDA WILLIAMS, Male ,,,LOS ANGELES,Gold,"$95,088.23",92.9,4.0,linda.williams0063@example.com
+C0972,david lee, Male ,,2021/04/18,PHOENIX,Basic,35997,35.65,1.0,david.lee0972@example.com
+C0454,James  Jones,m,18,2021/04/13,phoenix,BASIC,"43,050",93.49,4.0,james.jones0454@example.com
+C0516,Robert  Lee,F,47,2023-05-30,CHICAGO,platinum,"$128,522.24",34.12,2.0,ROBERT.LEE0516@EXAMPLE.COM
+C0224,JOHN WILSON,male,53,"April 10, 2022",New York, Gold,"$61,749.87",128.59,5.0,john.wilson0224@example.com
+C0222,elizabeth lopez,M,,21/09/2022,New York City,Platinum,"$84,175.38",193.17,2.0,elizabeth.lopez0222@example.com
+C0675,  Richard Anderson ,FEMALE,28,"November 01, 2021",chicago,basic,"44,262",31.47,3.0,richard.anderson0675@example.com
+C0466,KAREN WILLIAMS,MALE,24,15/08/2021,los angeles, Silver,51334,145.1,5.0,karen.williams0466@example.com
+C0053,linda hernandez,MALE,,14/12/2021,phoenix,GOLD,"$87,221.17",31.68,5.0,linda.hernandez0053@example.com
+C0981,Barbara  Wilson,Female ,39,2021/03/18,Phoenix ,BASIC,"49,626",63.48,1.0,barbara.wilson0981@example.com
+C0486,John Martin, Male ,,15/08/2023,,basic,39458,57.3,,john.martin0486@example.com
+c0925,JOHN DAVIS,M,46,"August 02, 2021",PHOENIX,,"$46,614.80",21.46,5.0,john.davis0925@example.com
+C0774,JOSEPH DAVIS,,57,2022-02-27,New York,,"$57,977.43",51.07,1.0,joseph.davis0774@example.com
+C0156,Susan  Lopez, Male ,44,2023/09/10,Phoenix ,,"55,974",95.24,4.0,susan.lopez0156@example.com
+C0772,Karen Davis,M,25,"April 08, 2022",HOUSTON, Basic,39521,,2.0,karen.davis0772@example.com
+c0745,Jessica Jones,M,51,2022-03-27,Phoenix ,,"$120,914.39",229.17,5.0,jessica.jones0745@example.com
+C0249,Jessica  Miller,MALE,50,"October 02, 2021",new york, Basic,"36,274",67.03,3.0,jessica.miller0249@example.com
+c0442,Michael  Hernandez, Male ,51,"October 27, 2021",NEW YORK,silver,,141.33,3.0,michael.hernandez0442@example.com
+C0319,CHARLES RODRIGUEZ,FEMALE,25,2022/07/02,Chicago ,silver,"57,680",148.88,3.0,CHARLES.RODRIGUEZ0319@EXAMPLE.COM
+C0543,PATRICIA JOHNSON,Female,43,18/04/2023,Phoenix,BASIC,39535,18.81,4.0,PATRICIA.JOHNSON0543@EXAMPLE.COM
+  c0118 ,robert lopez,F,50,07-Apr-2023,Phoenix , Platinum,"$113,113.73",77.62,3.0,robert.lopez0118@example.com
+c0603,  Joseph Jackson ,Female,41,,Chicago ,Silver,"43,355",113.79,5.0,joseph.jackson0603@example.com
+C0776,  Karen Williams ,Male,25,22/10/2023,PHOENIX,,56889,24.14,3.0,karen.williams0776@example.com
+C0292,jennifer martin,male,31,06/09/2021,LA, Basic,"$37,060.89",148.59,2.0,jennifer.martin0292@example.com
+C0896,RICHARD MARTIN,F,18,"December 03, 2023",Houston,BASIC,"$50,823.58",289.53,2.0,richard.martin0896@example.com
+C0382,Charles  Garcia,Male,38,2023-02-20,phoenix,,"29,338",68.01,4.0,charles.garcia0382@example.com
+C0994,David Gonzalez,Female ,28,19/11/2021,Phoenix, Basic,"40,030",25.35,2.0,david.gonzalez0994@example.com
+C0201,Linda Martin,Male,67,2021/04/05,,gold,,127.09,1.0,linda.martin0201@example.com
+C0375,Sarah  Martin,Female ,45,2023-01-11,LA,Platinum,"111,122",64.13,3.0,sarah.martin0375@example.com
+c0727,JOSEPH LEE,Male,37,, Houston,Gold,"79,652",31.78,4.0,joseph.lee0727@example.com
+C0181,Charles  Gonzalez,Female,,24-Jun-2022,los angeles,Gold,,69.83,,charles.gonzalez0181@example.com
+C0506,  Elizabeth Jones ,M,44,2022/05/05,NYC,gold,"76,151",83.08,5.0,elizabeth.jones0506@example.com
+C0886,  Joseph Brown ,MALE,26,"June 22, 2021",Phoenix,GOLD,,17.99,1.0,joseph.brown0886@example.com
+C9002,,,,2022-05-01,,,,,,
+C0341,RICHARD HERNANDEZ,MALE,38,02-Jan-2023,NYC,silver,"$62,147.78",87.5,,richard.hernandez0341@example.com
+C0155,DAVID MILLER,Female,30,2022-12-02,New York City, Basic,43007,38.81,4.0,david.miller0155@example.com
+  C0508 ,John  Martinez,female,37,13/01/2023,Houston,BASIC,,73.44,4.0,john.martinez0508@example.com
+C0783,Robert Smith,FEMALE,21,"January 04, 2023",PHOENIX,SILVER,"57,703",26.35,2.0,robert.smith0783@example.com
+C0843,CHARLES JACKSON,Female ,18,16-May-2023,NEW YORK, Platinum,"138,207",134.98,5.0,charles.jackson0843@example.com
+C0910,Mary Lee,male,47,24/09/2022,los angeles,basic,"$41,520.39",132.14,5.0,mary.lee0910@example.com
+C0323,RICHARD HERNANDEZ, Male ,18,2021-09-07,los angeles,Silver,73495,174.08,1.0,richard.hernandez0323@example.com
+C0697,JOSEPH MARTINEZ,MALE,42,25/08/2021,los angeles, Silver,"62,343",55.5,3.0,joseph.martinez0697@example.com
+C0705,Robert  Lee,m,,2023-07-16,,PLATINUM,"$137,167.14",90.67,3.0,robert.lee0705@example.com
+C0083,PATRICIA WALKER,m,,27/08/2022,phoenix,GOLD,"66,728",57.67,2.0,patricia.walker0083@example.com
+C0674,MARY MOORE,MALE,,23-Feb-2022,NYC,basic,,30.85,4.0,mary.moore0674@example.com
+C0465,  James Martin ,MALE,37,2021-07-14,Los Angeles,SILVER,"$46,410.73",27.23,1.0,james.martin0465@example.com
+C0872,John Jones,f,19,2023/08/21,PHOENIX, Platinum,"$116,317.37",403.57,1.0,john.jones0872@example.com
+c0679,WILLIAM LEE,f,42,"March 29, 2022",NYC,Silver,"43,151",237.09,1.0,WILLIAM.LEE0679@EXAMPLE.COM
+C0334,Thomas Jackson,female,200,2023/05/31,PHOENIX,GOLD,"74,118",105.38,2.0,thomas.jackson0334@example.com
+  C0011 ,William  Garcia,MALE,39,"December 31, 2023",Chicago,silver,64540,,2.0,william.garcia0011@example.com
+C0471,joseph martin,female,18,2023-12-26,LOS ANGELES,Basic,36752,147.29,4.0,joseph.martin0471@example.com
+C0033,mary anderson,MALE,31,"August 16, 2022",Chicago , Silver,54693,,4.0,mary.anderson0033@example.com
+C0664,John  Lopez, Male ,39,2022-10-09,houston, Platinum,105424,81.7,4.0,john.lopez0664@example.com
+C0703,PATRICIA WILSON,MALE,54,2023/07/08, Houston,Silver,55087,73.86,2.0,patricia.wilson0703@example.com
+C0581,  Mary Garcia ,Male,49,31/10/2022,New York City, Basic,"30,638",15.08,2.0,mary.garcia0581@example.com
+C0383,  Charles Miller ,Female ,49,24-Jan-2021,phoenix, Basic,"44,398",48.92,1.0,charles.miller0383@example.com
+C0701,William Garcia,F,32,, New York ,SILVER,,55.06,,william.garcia0701@example.com
+C0644,Elizabeth  Lopez,M,47,09/12/2022,LA,basic,"35,616",,5.0,
+C0722,  Charles Anderson ,unknown,,2021/05/11,Chicago,basic,"$40,071.58",75.12,4.0,charles.anderson0722@example.com
+c0138,JAMES  DAVIS,,41,2021-03-26,Houston,basic,"$47,456.98",133.1,2.0,james.davis0138@example.com
+C0379,LINDA HERNANDEZ,FEMALE,56,"March 15, 2023",HOUSTON,silver,"$71,344.90",40.06,,linda.hernandez0379@example.com
+C0090,THOMAS WILLIAMS,m,43,2022/05/26,L.A.,basic,36999,38.94,2.0,thomas.williams0090@example.com
+C0602,JESSICA ANDERSON,Male,59,2021-02-01,L.A.,BASIC,"32,374",109.2,3.0,jessica.anderson0602@example.com
+C0214,DAVID MARTIN,M,43,2023-08-24,New York City,Basic,"45,077",20.48,5.0,david.martin0214@example.com
+C0976,JOHN JOHNSON,Male,,2022/10/16,chicago,Silver,"64,454",284.89,2.0,john.johnson0976@example.com
+C0134,Barbara Moore,MALE,29,2021/01/29,-, Basic,34199,28.71,5.0,barbara.moore0134@example.com
+C0347,Karen  Martin, Male ,,2023-03-28,New York,silver,56388,36.84,4.0,karen.martin0347@example.com
+C0929,david brown,male,51,"August 28, 2021",NYC,gold,"$78,543.38",160.6,2.0,david.brown0929@example.com
+C0008,Susan  Hernandez,Male,22,not available,New York,GOLD,"$78,503.36",130.45,5.0,SUSAN.HERNANDEZ0008@EXAMPLE.COM
+C0715,Charles  Gonzalez,FEMALE,42,2023-09-07,chicago,silver,"50,789",54.58,,charles.gonzalez0715@example.com
+C0321,michael williams,m,48,07-Dec-2021,,Basic,"39,064",14.73,4.0,michael.williams0321@example.com
+C0904,SARAH JONES,FEMALE,44,2022/08/21,houston,basic,"38,936",98.02,3.0,sarah.jones0904@example.com
+C0188,Linda Lopez,m,52,13/09/2021,HOUSTON,Basic,41982,40.39,1.0,linda.lopez0188@example.com
+C0553,Thomas  Hernandez,m,46,16/08/2022,CHICAGO,basic,"41,527",203.66,5.0,thomas.hernandez0553@example.com
+C0305,  William Gonzalez ,female,25,2022/03/06,LOS ANGELES,silver,50186,23.2,,william.gonzalez0305@example.com
+C0032,JOHN BROWN,M,38,2022/11/26,Los Angeles,SILVER,"$37,194.44",26.29,2.0,john.brown0032@example.com
+C0732,David Lee,Female ,27,2021-01-02,PHOENIX, Basic,22782,,4.0,david.lee0732@example.com
+C0241,ROBERT HERNANDEZ,male,24,"February 08, 2023",LOS ANGELES, Silver,47207,87.83,1.0,robert.hernandez0241@example.com
+C0841,JENNIFER RODRIGUEZ,MALE,32,15-Oct-2023,houston,Gold,"$73,908.08",55.29,1.0,jennifer.rodriguez0841@example.com
+  c0175 ,Susan  Smith,male,41,10/07/2023,L.A.,Silver,,45.31,2.0,susan.smith0175@example.com
+C0246,mary walker,Female ,61,26/05/2022,phoenix,BASIC,39497,59.1,1.0,mary.walker0246@example.com
+C0057,William  Rodriguez,Female ,29,26-Jul-2022, Houston,Gold,74865,117.3,2.0,WILLIAM.RODRIGUEZ0057@EXAMPLE.COM
+C0631,JOSEPH LOPEZ,Female ,40,29/07/2022,chicago, Silver,"55,046",296.85,2.0,joseph.lopez0631@example.com
+C0584,Mary Rodriguez,female,29,2021-09-27, New York ,silver,"49,412",53.53,3.0,mary.rodriguez0584@example.com
+C0869,david smith,Female,40,2021-01-24,Los Angeles,basic,"$37,359.47",131.96,3.0,david.smith0869@example.com
+C0146,  Sarah Martinez ,MALE,54,"January 03, 2022",los angeles, Basic,49742,74.81,1.0,
+C0091,david hernandez,FEMALE,19,2023-08-19,Chicago ,platinum,,47.22,3.0,david.hernandez0091@example.com
+C0393,  Linda Walker ,f,34,01-Jun-2023,Houston,GOLD,74839,108.93,1.0,jane doe@example.com
+C0311,SUSAN HERNANDEZ, Male ,33,2022/03/05,PHOENIX,gold,"44,112",74.19,4.0,susan.hernandez0311@example.com
+C0360,  Joseph Davis ,m,35,22/12/2023,HOUSTON,BASIC,"$49,605.25",74.04,3.0,joseph.davis0360@example.com
+C0094,Linda Davis,Male,34,11-Nov-2022,chicago,BASIC,44782,39.66,2.0,linda.davis0094@example.com
+C0803,William Martinez,Female,40,30/12/2021,Houston,Platinum,"$100,934.45",,4.0,william.martinez0803@example.com
+C0868,Thomas  Moore,m,56,"May 29, 2023",HOUSTON,BASIC,"37,175",210.97,1.0,thomas.moore0868@example.com
+C0377,joseph walker,female,41,"January 28, 2021",Phoenix ,BASIC,32086,,5.0,joseph.walker0377@example.com
+C0244,  Richard Martinez ,Male,18,17-Apr-2022, Houston,BASIC,"$37,311.62",101.57,2.0,richard.martinez0244@example.com
+C0956,  Richard Rodriguez ,female,54,24/06/2023,New York City, Basic,"$51,968.48",52.33,2.0,richard.rodriguez0956@example.com
+C0088,Michael Walker,female,28,"October 16, 2021",new york,BASIC,"$27,085.81",100.78,2.0,michael.walker0088@example.com
+C0215,joseph johnson,M,35,2023/09/28,PHOENIX,GOLD,"$95,694.40",47.49,3.0,joseph.johnson0215@example.com
+  C0445 ,  William Williams ,Female,45,2023-05-30,,Basic,"$38,591.94",37.0,5.0,william.williams0445@example.com
+C0174,  Joseph Brown ,F,38,29/03/2022,Phoenix, Platinum,"131,253",31.87,5.0,joseph.brown0174@example.com
+C0426,Patricia  Jackson,Female,41,14-May-2023,HOUSTON,,"$35,595.11",16.69,4.0,patricia.jackson0426@example.com
+C0895,  Joseph Williams ,Male,24,"December 23, 2022",CHICAGO,Gold,"$92,011.62",133.42,5.0,joseph.williams0895@example.com
+C0119,  John Anderson ,Female,18,2022/06/08,Chicago ,Silver,"$49,190.68",56.86,2.0,john.anderson0119@example.com
+C0120,  Robert Martinez ,female,42,29/06/2023,Houston, Silver,"66,810",64.96,,robert.martinez0120@example.com
+C0738,Michael  Johnson,Male,38,"August 28, 2022",Phoenix,Basic,"$35,436.32",41.5,3.0,michael.johnson0738@example.com
+C0001,mary jackson,F,50,12-Feb-2023,chicago, Platinum,,114.9,2.0,mary.jackson0001@example.com
+C0395,  Joseph Jones ,M,44,22/03/2021,NEW YORK, Silver,51189,53.64,5.0,joseph.jones0395@example.com
+C0402,  Jessica Jones ,,25,2023/08/05,NEW YORK, Basic,37680,92.44,2.0,jessica.jones0402@example.com
+C0405,Elizabeth Brown,M,41,02/01/2022,, Silver,56442,114.4,1.0,elizabeth.brown0405@example.com
+C0713,JOSEPH MARTIN,f,34,"April 06, 2023",new york,silver,"$52,293.43",129.16,3.0,joseph.martin0713@example.com
+C0263,jennifer rodriguez,m,30,01/07/2023,Chicago,GOLD,"81,280",68.02,3.0,jennifer.rodriguez0263@example.com
+C0163,david jackson,M,47,18/03/2023,Phoenix,Basic,41868,22.32,,
+C0115,  William Brown ,Female ,21,26-Dec-2022,CHICAGO,Silver,"63,574",59.6,4.0,william.brown0115@example.com
+C0151,Sarah Davis,male,41,2021/04/06,Houston,BASIC,,207.96,4.0,sarah.davis0151@example.com
+C0346,  Jennifer Walker ,male,18,2021-09-20,houston,BASIC,36347,78.81,3.0,jennifer.walker0346@example.com
+C0668,sarah wilson,f,32,"March 12, 2021",Chicago,basic,40420,35.66,5.0,
+C0840,CHARLES LOPEZ,Female ,34,2023/08/29,L.A.,BASIC,34744,78.95,4.0,charles.lopez0840@example.com
+C0369,JAMES WALKER,,999,05/11/2023,Chicago,Gold,"74,196",166.88,,james.walker0369@example.com
+C0544,  Patricia Lopez ,,41,2023/02/01,Houston, Platinum,"79,938",89.9,2.0,patricia.lopez0544@example.com
+C0478,James  Davis,m,24,11/07/2023,-,Silver,"$68,140.01",265.71,,james.davis0478@example.com
+c0745,Jessica Jones,M,51,2022-03-27,Phoenix ,,"$120,914.39",229.17,5.0,jessica.jones0745@example.com
+C0533,PATRICIA LEE,F,41,08/06/2022, Houston,BASIC,38413,106.09,3.0,patricia.lee0533@example.com
+C0626,John  Walker,Female,47,,chicago,gold,"58,448",42.73,2.0,john.walker0626@example.com
+C0513,Thomas Anderson,Female,39,09/11/2021,Phoenix ,silver,"56,544",444.69,3.0,thomas.anderson0513@example.com
+C0682,  Robert Smith , Male ,,,Chicago,Silver,58958,27.04,5.0,robert.smith0682@example.com
+C0073,  Elizabeth Moore ,m,50,2022-08-29,LA,Basic,"$42,586.33",,3.0,elizabeth.moore0073@example.com
+C0259,  Patricia Hernandez , Male ,45,12/11/2021,NYC, Silver,70286,42.41,2.0,patricia.hernandez0259@example.com
+C0625,richard lopez,FEMALE,50,"March 04, 2021",phoenix,Gold,"$86,406.34",53.99,4.0,
+C0982,JOSEPH GONZALEZ, Male ,45,03-Apr-2021,HOUSTON,,"31,464",25.04,5.0,joseph.gonzalez0982@example.com
+C0136,MICHAEL JOHNSON,FEMALE,43,2023-07-09,new york, Gold,"75,238",214.69,2.0,michael.johnson0136@example.com
+C0617,john moore,,38,"November 02, 2022",Houston,Gold,"73,641",70.97,1.0,john.moore0617@example.com
+C0517,Sarah Martinez,,18,29/08/2021,NEW YORK,,,62.03,4.0,sarah.martinez0517@example.com
+C0737,  Joseph Hernandez ,FEMALE,36,2021-12-13,CHICAGO,basic,49512,46.52,2.0,joseph.hernandez0737@example.com
+C0593,john davis,Female,52,2021/01/25,,GOLD,"67,163",122.1,2.0,john.davis0593@example.com
+c0919,JENNIFER MARTINEZ,female,,2021-10-15,Chicago,Gold,"$80,923.77",135.74,3.0,jennifer.martinez0919@example.com
+C0502,  Susan Garcia ,M,30,2021-03-21,Los Angeles,Silver,"$59,128.83",76.89,3.0,susan.garcia0502@example.com
+C0539,  William Anderson ,F,32,"August 31, 2021",New York,silver,"54,791",138.97,2.0,william.anderson0539@example.com
+C0761,Patricia Davis,male,,2022/08/22,LOS ANGELES,basic,44358,168.73,1.0,patricia.davis0761@example.com
+  C0582 ,thomas jones,Male,46,11-May-2021,Houston,basic,unknown,-1.0,2.0,thomas.jones0582@example.com
+C0344,WILLIAM LOPEZ,Female ,33,"March 25, 2023", New York ,silver,"43,207",149.0,4.0,william.lopez0344@example.com
+c0038,THOMAS SMITH,MALE,24,30-Jan-2023,L.A., Silver,"55,159",65.12,5.0,thomas.smith0038@example.com
+C0721,Robert Johnson,F,63,2023/10/12,LOS ANGELES,Basic,"$34,380.41",60.39,1.0,robert.johnson0721@example.com
+C0294,Michael Smith,female,31,2023/07/14,phoenix,Silver,"57,214",67.64,2.0,michael.smith0294@example.com
+C0365,robert lopez,F,27,31/02/2022,LA, Basic,38578,394.23,2.0,robert.lopez0365@example.com
+C0995,WILLIAM MOORE,f,33,16/12/2021,HOUSTON,Gold,"77,658",,4.0,william.moore0995@example.com
+C0660,jennifer garcia,m,47,"September 27, 2021",NYC, Basic,47320,33.98,3.0,jennifer.garcia0660@example.com
+C0015,Joseph Hernandez,F,36,2022-03-15,L.A.,GOLD,63706,110.04,6.0,joseph.hernandez0015@example.com
+C0687,  David Rodriguez ,MALE,27,2023/11/19,Phoenix ,Basic,"46,454",133.45,1.0,david.rodriguez0687@example.com
+C0087,MARY JACKSON,Female ,,2021-09-20,New York City,BASIC,"37,129",43.79,5.0,MARY.JACKSON0087@EXAMPLE.COM
+C0371,MICHAEL MARTIN,,47,27/10/2023,Chicago, Platinum,,54.88,5.0,michael.martin0371@example.com
+C0166,THOMAS WILLIAMS,Female ,52,08-Apr-2021,New York City,Basic,"$42,175.56",62.94,5.0,bob@@example.com
+C0473,David  Rodriguez,m,,2023-11-07,NYC,Basic,36230,64.35,4.0,david.rodriguez0473@example.com
+C0336,  Thomas Walker ,FEMALE,34,2023-07-29,los angeles,BASIC,41515,,1.0,thomas.walker0336@example.com
+C0060,  Susan Miller ,male,18,02/10/2021,chicago, Silver,,127.38,4.0,susan.miller0060@example.com
+C0677,barbara williams,Female,41,2021-12-10,PHOENIX,basic,"34,145",114.91,3.0,BARBARA.WILLIAMS0677@EXAMPLE.COM
+C0355,  Karen Jones ,male,40,2022-03-04,HOUSTON,silver,64947,52.29,1.0,karen.jones0355@example.com
+C0425,  David Garcia , Male ,18,2023/07/17,PHOENIX,Silver,"41,681",59.0,4.0,david.garcia0425@example.com
+C0293,  Karen Rodriguez ,M,30,,houston, Silver,"40,046",101.41,1.0,karen.rodriguez0293@example.com
+C0042,jessica martin,female,31,20/11/2023,Phoenix , Gold,"$72,222.53",36.26,2.0,jessica.martin0042@example.com
+C0330,barbara miller, Male ,50,2023-04-01,New York City,silver,"54,606",147.55,,barbara.miller0330@example.com
+C0615,susan johnson,m,39,13/01/2023,PHOENIX,Gold,70204,26.17,3.0,susan.johnson0615@example.com
+C0430,joseph moore,male,45,2022-03-09, Houston,Silver,"$58,329.60",24.56,5.0,joseph.moore0430@example.com
+C0080,susan jackson,MALE,56,12-Nov-2023,Houston,,"$38,078.56",40.23,5.0,susan.jackson0080@example.com
+C0694,CHARLES DAVIS,male,25,2022/04/01,LOS ANGELES,basic,"$39,186.83",225.79,4.0,charles.davis0694@example.com
+C0029,William Lopez,Female ,42,09/11/2023,NYC,gold,"$59,276.28",83.62,2.0,william.lopez0029@example.com
+,  Barbara Lee ,m,18,"September 05, 2022",houston,BASIC,"38,801",30.27,2.0,barbara.lee0708@example.com
+C0255,Susan Gonzalez, Male ,26,2023-06-28,Chicago , Silver,"$75,795.85",134.48,3.0,susan.gonzalez0255@example.com
+C0867,THOMAS WILLIAMS,MALE,18,16/08/2022,HOUSTON,Silver,"56,017",112.23,2.0,thomas.williams0867@example.com
+c0459,Thomas  Garcia,M,34,2021/08/23,houston, Silver,,92.07,1.0,thomas.garcia0459@example.com
+C0384,john martin,male,20,31/05/2022,Chicago ,SILVER,"54,206",146.56,,john.martin0384@example.com
+C0314,Jennifer Martin,male,,2022/11/07,PHOENIX,Basic,"37,860",617.64,3.0,jennifer.martin0314@example.com
+C0085,  Richard Jones ,M,54,2023/12/28,Chicago,PLATINUM,"$115,337.17",115.43,1.0,richard.jones0085@example.com
+C0575,james williams,FEMALE,39,2021-01-11,Chicago ,basic,,11.76,2.0,james.williams0575@example.com
+C0137,RICHARD ANDERSON,F,42,26/01/2022,-, Basic,"23,836",221.41,,
+c0112,jessica jones,F,,01/01/2024,chicago,SILVER,"57,626",,4.0,jessica.jones0112@example.com
+C0195,Karen  Hernandez,Female,35,11-Oct-2023, Houston,silver,"$54,045.70",62.7,4.0,karen.hernandez0195@example.com
+C0179,Charles  Garcia,Female,38,16-Feb-2023,houston,basic,,58.49,5.0,charles.garcia0179@example.com
+C0556,William Brown, Male ,,24/03/2021,houston,BASIC,"$40,755.02",156.8,4.0,william.brown0556@example.com
+C0724,robert anderson,Male,26,27-Aug-2021,CHICAGO,gold,"$59,619.97",23.83,5.0,robert.anderson0724@example.com
+c0497,ROBERT LOPEZ,Female ,49,2022/11/06,LOS ANGELES, Basic,"44,710",69.19,3.0,robert.lopez0497@example.com
+C0130,  Richard Gonzalez ,Male,33,15/05/2021, Houston,BASIC,"$44,143.34",28.54,2.0,richard.gonzalez0130@example.com
+C0716,jessica martin,MALE,39,2022/05/19, New York ,basic,"48,890",24.14,3.0,jessica.martin0716@example.com
+C0338,Michael Garcia,FEMALE,36,2021-06-18,Chicago,Basic,"32,618",23.32,,michael.garcia0338@example.com
+C0531,  Barbara Johnson ,Female,,04-Aug-2022,,silver,,18.4,,barbara.johnson0531@example.com
+C0609,karen jones,F,44,08/10/2021,NEW YORK,Gold,"$61,606.06",140.49,5.0,karen.jones0609@example.com
+C0125,  Sarah Jackson ,F,37,15/10/2021,HOUSTON,gold,"74,913",85.63,5.0,sarah.jackson0125@example.com
+C0196,MARY GONZALEZ,FEMALE,19,2023-06-21,los angeles,GOLD,"$77,133.46",,3.0,mary.gonzalez0196@example.com
+C0227,Thomas Williams,female,32,2022-01-16,Los Angeles,BASIC,"21,138",91.13,2.0,thomas.williams0227@example.com
+C0690,Jessica  Johnson,Female,40,03-Apr-2023,HOUSTON,Silver,"$46,567.78",,3.0,jessica.johnson0690@example.com
+C0269,  Richard Walker ,M,39,06/01/2021,NYC,PLATINUM,"$94,497.21",78.42,3.0,richard.walker0269@example.com
+C0153,charles rodriguez,Female,37,"July 30, 2023",,basic,41911,91.21,3.0,charles.rodriguez0153@example.com
+C0585,david gonzalez, Male ,21,2022-12-05,PHOENIX, Silver,"58,537",33.91,4.0,david.gonzalez0585@example.com
+C0104,James Brown,male,24,"March 12, 2022",chicago,Basic,35508,43.21,4.0,james.brown0104@example.com
+C0594,  Karen Smith , Male ,72,19-Feb-2021,phoenix,gold,"79,820",101.97,,karen.smith0594@example.com
+C0989,  John Jones ,F,47,2021/12/31,houston,Silver,40455,32.47,1.0,john.jones0989@example.com
+C0818,ROBERT GARCIA,,61,27/06/2021,houston,platinum,105457,124.67,4.0,robert.garcia0818@example.com
+C0763,  Charles Smith ,m,39,2023/03/18,PHOENIX,silver,"51,436",53.55,2.0,charles.smith0763@example.com
+C0228,Barbara Walker,Female,41,"January 12, 2022",New York,basic,33737,149.24,3.0,barbara.walker0228@example.com
+C0503,KAREN JONES,Female,35,2022/10/13,New York,Basic,"42,141",99.69,4.0,karen.jones0503@example.com
+C0302,THOMAS RODRIGUEZ,Male,29,"June 25, 2022",HOUSTON,Basic,"36,635",7.45,2.0,thomas.rodriguez0302@example.com
+C0276,Elizabeth  Anderson,m,49,08-Apr-2022,chicago, Silver,"49,151",19.81,2.0,elizabeth.anderson0276@example.com
+C0127,  Mary Martin ,male,18,01-Jun-2023,New York,BASIC,34513,35.66,2.0,mary.martin0127@example.com
+C0406,  William Brown ,f,0,2022-07-08,Los Angeles,Silver,35551,49.94,3.0,william.brown0406@example.com
+C0946,ROBERT WILLIAMS,,18,,HOUSTON,GOLD,"$84,765.75",58.43,2.0,robert.williams0946@example.com
+C0684,Karen  Moore,female,43,31-Oct-2023,LA,GOLD,"$74,986.84",46.38,2.0,karen.moore0684@example.com
+c0750,patricia anderson,F,33,30/04/2021,Chicago ,gold,51181,,,patricia.anderson0750@example.com
+C0109,  Elizabeth Lee ,M,47,"May 20, 2022", New York ,silver,"52,617",117.74,2.0,elizabeth.lee0109@example.com
+C0037,Sarah  Lee,F,42,"July 20, 2022",LOS ANGELES,gold,"79,773",21.72,,sarah.lee0037@example.com
+C0140,DAVID HERNANDEZ, Male ,25,2021-08-03,HOUSTON,Basic,"35,086",33.0,4.0,david.hernandez0140@example.com
+C0304,sarah martin,Female,25,not available, Houston,Basic,34703,403.12,,sarah.martin0304@example.com
+C0268,MICHAEL DAVIS,female,32,29/05/2023,houston,gold,"$83,987.77",87.18,,michael.davis0268@example.com
+C0534,Jennifer  Brown,male,50,2021-05-09,HOUSTON,BASIC,"$35,458.54",70000.0,6.0,jennifer.brown0534@example.com
+C0546,MARY LOPEZ,M,51,26-Jan-2023,HOUSTON,gold,"$98,231.52",73.03,3.0,mary.lopez0546@example.com
+C0213,  Jessica Martinez ,Female ,40,22-Jan-2022,HOUSTON,,111113,106.04,,jessica.martinez0213@example.com
+C0469,Patricia Moore,male,48,2023/04/28,Houston, Silver,59315,163.51,5.0,patricia.moore0469@example.com
+C0199,Michael  Jackson,Female ,47,09-Dec-2021,Chicago,PLATINUM,"91,187",78.31,4.0,michael.jackson0199@example.com
+C0673,  Richard Garcia ,female,33,17/11/2022,,BASIC,"40,598",85.93,2.0,richard.garcia0673@example.com
+C0528,ROBERT WILLIAMS,Female,,"July 20, 2022",Chicago , Gold,,113.85,5.0,robert.williams0528@example.com
+C0676,Joseph Walker,Female,34,2022-04-20,New York,SILVER,"65,764",25.51,4.0,joseph.walker0676@example.com
+C0914,Karen Moore,Male,57,not available,Chicago,basic,34957,46.89,2.0,karen.moore0914@example.com
+C0242,  Barbara Moore ,Female ,32,28/07/2022,Houston,,"$45,951.37",24.5,2.0,barbara.moore0242@example.com
+C0343,Richard Williams,Female,34,"May 13, 2023",Phoenix , Gold,,145.76,2.0,richard.williams0343@example.com
+C0550,susan smith,Male,46,26-Oct-2023,NYC,Silver,"47,541",159.04,5.0,susan.smith0550@example.com
+C0387,  Mary Lopez ,F,38,"December 09, 2021",Los Angeles, Basic,"$42,101.27",327.29,3.0,mary.lopez0387@example.com
+C0996,  Richard Smith ,Female,39,2023-09-06,HOUSTON,BASIC,46935,119.8,2.0,richard.smith0996@example.com
+C0207,JESSICA HERNANDEZ, Male ,41,"February 19, 2022",Houston,Silver,31798,61.86,4.0,JESSICA.HERNANDEZ0207@EXAMPLE.COM
+  C0296 ,William Hernandez,f,46,"March 13, 2022",PHOENIX,Gold,"81,473",78.16,3.0,
+C0696,Jennifer Wilson,male,45,01/08/2022,LA,BASIC,"$35,100.74",75.36,3.0,jennifer.wilson0696@example.com
+C0890,Jennifer  Rodriguez,,47,2099-01-01,NYC,Basic,42384,45.05,3.0,jennifer.rodriguez0890@example.com
+c0074,Robert Hernandez,m,24,"August 21, 2022",phoenix,SILVER,56892,,2.0,robert.hernandez0074@example.com
+c0862,Charles  Garcia,FEMALE,53,08-Nov-2021,Phoenix , Basic,46650,16.12,3.0,charles.garcia0862@example.com
+C0105,  Jessica Miller ,FEMALE,27,2022-06-09,Phoenix ,,,50.14,,jessica.miller0105@example.com
+C0799,MICHAEL MARTINEZ,F,,"June 17, 2021",Chicago ,basic,,136.76,2.0,no_email
+C0822,susan moore,FEMALE,38,2021/03/07,new york,Basic,"$30,481.26",122.15,4.0,SUSAN.MOORE0822@EXAMPLE.COM
+c0193,RICHARD BROWN,male,44,2021-11-29,los angeles,BASIC,"39,676",103.85,2.0,richard.brown0193@example.com
+C0017,WILLIAM DAVIS, Male ,63,08/06/2023,Chicago,basic,41024,41.3,2.0,william.davis0017@example.com
+C0440,Linda  Walker,m,25,03-Jan-2022,NYC,Gold,75276,64.99,4.0,linda.walker0440@example.com
+C0092,Thomas  Rodriguez,M,29,04/02/2021,LOS ANGELES,Basic,"46,514",14.04,5.0,no_email
+C0089,JESSICA WILSON,male,45,08-Oct-2021,Phoenix , Silver,"56,983",110.64,1.0,jessica.wilson0089@example.com
+C0451,  Karen Garcia ,female,29,13/04/2021,Houston,Basic,"$30,424.26",,3.0,karen.garcia0451@example.com
+C0718,  Elizabeth Davis ,Female,44,23/01/2021,PHOENIX,basic,48239,,,elizabeth.davis0718@example.com
+C0103,THOMAS LEE, Male ,28,22-Dec-2021,New York,basic,,,5.0,thomas.lee0103@example.com
+C0239,Michael  Garcia,M,unknown,21-Aug-2022, Houston,SILVER,"$56,402.70",21.87,2.0,michael.garcia0239@example.com
+C0835,Sarah Rodriguez,male,52,28/09/2022,NEW YORK, Silver,63703,197.52,4.0,sarah.rodriguez0835@example.com
+C0247,Jessica Martin,female,33,08-Nov-2022,chicago,PLATINUM,"95,685",17.03,3.0,jessica.martin0247@example.com
+C0826,MARY LEE,Female,42,,NYC,gold,"$72,314.81",56.47,1.0,mary.lee0826@example.com
+C0158,barbara martin,f,18,19/12/2022,,silver,56476,28.53,3.0,barbara.martin0158@example.com
+C0480,  Robert Rodriguez ,male,28,2021/03/30,Chicago ,Basic,,56.58,,robert.rodriguez0480@example.com
+C0646,Michael  Garcia,male,32,"December 16, 2022",CHICAGO,basic,"$39,892.91",104.71,1.0,michael.garcia0646@example.com
+C0980,barbara moore,male,36,2023-04-01,houston, Basic,"$38,394.92",89.57,,barbara.moore0980@example.com
+C0953,RICHARD JOHNSON,f,18,27/10/2022,LOS ANGELES,Basic,"51,542",55.64,2.0,richard.johnson0953@example.com
+C0019,thomas smith,Female ,33,2023/04/29,New York City,silver,53443,134.89,2.0,thomas.smith0019@example.com
+C0817,JAMES JONES,female,23,2023/08/19,los angeles,basic,"$40,293.55",65.3,2.0,james.jones0817@example.com
+C0122,Susan  Johnson,FEMALE,36,23/08/2022,PHOENIX,basic,41741,102.22,2.0,susan.johnson0122@example.com
+C0969,CHARLES JACKSON,female,38,2023/07/29,Los Angeles,GOLD,"$72,178.70",83.63,2.0,charles.jackson0969@example.com
+C0816,THOMAS WILLIAMS,m,18,09/01/2021,Los Angeles,Platinum,116388,54.13,2.0,THOMAS.WILLIAMS0816@EXAMPLE.COM
+C0275,David  Moore, Male ,32,15-Jul-2021, New York ,BASIC,"$36,105.26",33.26,5.0,david.moore0275@example.com
+C0434,ROBERT LOPEZ,male,18,"January 03, 2021",CHICAGO,Basic,"$33,165.06",93.3,2.0,robert.lopez0434@example.com
+C0719,  John Rodriguez ,Female ,45,2022-04-22,NYC,Gold,"$77,963.53",164.05,4.0,john.rodriguez0719@example.com
+C0312,susan miller,male,39,30-May-2022,Houston,SILVER,"47,522",116.52,5.0,susan.miller0312@example.com
+C0877,  William Jones ,FEMALE,71,26/07/2021,houston, Basic,34331,158.06,2.0,william.jones0877@example.com
+C0968,Michael  Martinez, Male ,,20/08/2021,houston,SILVER,52388,107.71,3.0,michael.martinez0968@example.com
+C0781,Sarah  Smith,M,53,15-Jun-2022,NYC,gold,"$76,197.97",,5.0,sarah.smith0781@example.com
+C0547,David  Wilson,unknown,37,24-Feb-2023,New York,Platinum,"111,321",35.23,3.0,david.wilson0547@example.com
+C0182,Patricia  Lee,unknown,44,"February 04, 2021", Houston,SILVER,"$67,753.65",75.13,4.0,patricia.lee0182@example.com
+C0185,  Elizabeth Rodriguez ,f,20,2022-05-24,Chicago, Basic,"$44,542.71",92.09,5.0,elizabeth.rodriguez0185@example.com
+C0407,david miller,m,35,02/08/2022,houston, Basic,"51,285",80.7,2.0,david.miller0407@example.com
+C0720,Barbara Hernandez,Male,34,"October 02, 2021",NEW YORK,Gold,"$75,915.61",57.54,4.0,BARBARA.HERNANDEZ0720@EXAMPLE.COM
+C0607,Michael  Williams,F,50,not available,PHOENIX, Platinum,,136.75,4.0,michael.williams0607@example.com
+C0693,Charles Wilson,f,28,"December 14, 2023",phoenix,Basic,"$46,254.13",45.06,1.0,
+C0521,LINDA MARTIN, Male ,40,30-Aug-2021,chicago,basic,"$44,101.77",96.57,5.0,linda.martin0521@example.com
+C0381,JAMES WALKER,Male,,2022/09/08,chicago, Platinum,"$81,527.03",146.73,5.0,james.walker0381@example.com
+c0411,PATRICIA JOHNSON,Female,48,2022-04-11,NYC, Basic,"37,174",51.02,2.0,patricia.johnson0411@example.com
+C0635,Patricia  Rodriguez,Male,39,2023/08/05,Chicago,SILVER,unknown,114.85,5.0,jane doe@example.com
+C0370,Jessica Gonzalez,Male,35,09/03/2022,New York,silver,55260,43.84,2.0,jessica.gonzalez0370@example.com
+c0935,  David Williams ,female,27,02-Jul-2023,Los Angeles,Silver,"$54,336.71",33.46,3.0,@example.com
+C0966,Barbara Anderson,female,52,22-Dec-2022,Houston, Platinum,"124,806",73.72,1.0,barbara.anderson0966@example.com
+C0871,ELIZABETH SMITH,,27,"December 16, 2022",phoenix, Gold,57834,98.93,3.0,elizabeth.smith0871@example.com
+C0079,  Barbara Rodriguez ,MALE,27,,NYC,GOLD,"79,811",33.44,1.0,barbara.rodriguez0079@example.com
+C0574,James  Jackson,MALE,33,,Phoenix, Silver,"$70,679.46",109.19,5.0,james.jackson0574@example.com
+C0200,Karen Gonzalez,M,,01/05/2023,HOUSTON,Gold,,92.64,,karen.gonzalez0200@example.com
+C0638,jennifer gonzalez,FEMALE,28,25/05/2022,NEW YORK,,"$46,343.30",45.9,2.0,jennifer.gonzalez0638@example.com
+C0608,William Lopez,M,38,"October 19, 2022",NYC,Gold,"69,258",23.15,4.0,william.lopez0608@example.com
+C0915,  Barbara Miller ,male,34,2021/08/08,CHICAGO, Basic,"$40,130.19",81.12,2.0,john.doe@
+C0069,Mary Miller,M,18,2022-11-09,HOUSTON, Silver,61255,124.05,2.0,mary.miller0069@example.com
+C0964,JOHN JACKSON,male,33,05/06/2022,phoenix, Basic,36256,72.85,5.0,john.jackson0964@example.com
+c0287,  PATRICIA LEE ,Female ,31,2022-03-27,PHOENIX,BASIC,"$44,297.17",79.37,3.0,patricia.lee0287@example.com
+C0417,karen gonzalez,FEMALE,47,2021-10-04,NYC,Silver,"$51,265.89",131.07,2.0,
+C0858,Mary Lopez,F,43,16-Jun-2023,New York, Basic,"27,980",147.23,3.0,mary.lopez0858@example.com
+C0562,james garcia,M,29,21-Jul-2023,Chicago ,Silver,43339,75.45,,james.garcia0562@example.com
+C0068,linda gonzalez,F,36,2021/07/10,houston,GOLD,69188,104.04,1.0,linda.gonzalez0068@example.com
+C0537,Elizabeth Brown,male,42,12/04/2021,NYC,Platinum,132853,120.34,1.0,elizabeth.brown0537@example.com
+C0078,John  Brown,m,18,"December 10, 2022",Houston,Basic,"33,697",40.74,1.0,john.brown0078@example.com
+C0106,jessica brown,M,30,15-Feb-2021,Chicago,Platinum,"125,751",50.28,3.0,jane doe@example.com
+C9004,,,,2022-05-01,,,,,,
+C0901,James  Hernandez,,57,"May 05, 2021",Houston,Basic,"34,105",99.15,2.0,james.hernandez0901@example.com
+C0639,Jessica Brown, Male ,18,11/08/2021,NEW YORK, Silver,"$54,975.25",119.28,2.0,jessica.brown0639@example.com
+C0560,Sarah Martin,F,44,24-Dec-2023,Chicago ,,"$42,037.56",194.11,1.0,sarah.martin0560@example.com
+C0847,  Patricia Rodriguez ,f,61,"February 22, 2023",Chicago,basic,"$42,922.97",29.6,5.0,patricia.rodriguez0847@example.com
+C0879,  William Anderson ,F,51,31/05/2022,New York City,silver,"62,650",70.24,4.0,william.anderson0879@example.com
+C0691,Karen Moore,,,08/01/2021,NYC,gold,65125,53.13,4.0,karen.moore0691@example.com
+C0900,Richard Miller,male,57,"October 14, 2022",LA,,"$44,278.42",,1.0,richard.miller0900@example.com
+C0243,Mary  Walker,m,40,"July 23, 2021",chicago,basic,"42,561",,4.0,mary.walker0243@example.com
+c0684,KAREN  MOORE,female,43,31-Oct-2023,LA,GOLD,"$74,986.84",46.38,2.0,karen.moore0684@example.com
+C0120,  Robert Martinez ,female,42,29/06/2023,Houston, Silver,"66,810",64.96,,robert.martinez0120@example.com
+C0736,Susan Moore,MALE,18,"April 13, 2021",Phoenix,Gold,"$76,267.78",48.63,3.0,susan.moore0736@example.com
+C0898,Mary  Martin,female,42,"April 21, 2021",New York City, Basic,"38,133",52.34,3.0,mary.martin0898@example.com
+C0491,  Charles Garcia ,male,39,16-Sep-2022,NYC,Silver,,69.13,2.0,
+C9000,,,,2022-05-01,,,,,,
+C0830,james walker,Male,19,06/02/2022,phoenix,Basic,"38,886",46.0,1.0,james.walker0830@example.com
+C0978,barbara miller,F,41,27-Sep-2021,New York City,gold,72029,23.25,1.0,
+C0606,WILLIAM MARTIN,Female ,36,2021/11/07,HOUSTON,Silver,"51,541",33.6,2.0,william.martin0606@example.com
+C0364,Sarah Jones,M,46,2021-07-02,los angeles,platinum,"$120,790.14",145.08,4.0,sarah.jones0364@example.com
+C0070,ELIZABETH SMITH,Male,45,"December 18, 2021",phoenix, Gold,,33.45,1.0,john.doe@
+  C0549 ,william martinez,male,52,"September 29, 2022",NEW YORK,basic,43653,24.2,2.0,william.martinez0549@example.com
+C0809,Linda Johnson,F,18,24-Aug-2023,houston,SILVER,"$62,294.55",125.57,1.0,linda.johnson0809@example.com
+C0161,karen lopez,Female,unknown,20-Jun-2023, New York , Gold,73846,122.14,,karen.lopez0161@example.com
+C0012,Karen  Moore,MALE,52,25/08/2021,Los Angeles,SILVER,"$61,314.08",28.8,,karen.moore0012@example.com
+C0145,  Karen Miller ,M,34,12-Aug-2023,PHOENIX, Gold,95037,59.08,2.0,karen.miller0145@example.com
+C0518,  Mary Smith ,f,41,04/09/2023,HOUSTON, Basic,"41,937",124.84,5.0,mary.smith0518@example.com
+C0428,  Thomas Lee ,m,40,31-May-2021,NYC,Basic,33892,38.88,4.0,thomas.lee0428@example.com
+C0640,charles garcia,Female ,57,29-Jun-2023,los angeles,silver,"$63,410.93",59.69,1.0,charles.garcia0640@example.com
+  C0177 ,  Joseph Miller ,M,18,2022-07-29,new york,BASIC,"43,035",44.92,5.0,joseph.miller0177@example.com
+C0441,Karen Moore,m,31,31-Aug-2022,Chicago,BASIC,"$38,071.94",135.15,1.0,karen.moore0441@example.com
+C0815,Jessica  Martin,Male,,"September 03, 2022",chicago,gold,"$86,371.29",67.81,3.0,jessica.martin0815@example.com
+C0522,ROBERT ANDERSON, Male ,31,2023/04/10,HOUSTON,Basic,"34,532",41.08,1.0,robert.anderson0522@example.com
+C0050,Jessica  Williams,Female,40,14/01/2021,NEW YORK, Basic,"$41,272.68",125.14,2.0,jessica.williams0050@example.com
+C0449,  William Anderson ,F,32,2021/10/10,los angeles,Silver,"$50,635.43",147.79,5.0,william.anderson0449@example.com
+C0689,DAVID LEE,female,34,08/08/2021,Chicago,Basic,34318,134.15,4.0,david.lee0689@example.com
+C0232,SARAH ANDERSON,m,19,23-Sep-2021,Phoenix ,Gold,68098,18.12,3.0,sarah.anderson0232@example.com
+C0211,jennifer gonzalez,F,37,03/10/2023,phoenix,GOLD,"62,558",393.27,3.0,jennifer.gonzalez0211@example.com
+C0641,  Susan Anderson , Male ,41,2023-04-15,CHICAGO,SILVER,,39.93,1.0,susan.anderson0641@example.com
+C0144,David  Jackson,,21,2022/05/05,LOS ANGELES,silver,57956,42.82,1.0,david.jackson0144@example.com
+C0754,CHARLES DAVIS,female,59,11-Jun-2021,new york,GOLD,76989,47.74,5.0,charles.davis0754@example.com
+c0520,Barbara Martinez,F,44,2021/02/23,houston,silver,"63,717",75.22,3.0,barbara.martinez0520@example.com
+C0349,  Patricia Anderson , Male ,38,2021-07-07,new york,SILVER,,83.53,,patricia.anderson0349@example.com
+C0299,JENNIFER HERNANDEZ,m,26,2022-09-15,New York,silver,"$48,344.34",74.94,2.0,jennifer.hernandez0299@example.com
+C0823,ROBERT MILLER,M,51,06-Jul-2021,L.A.,BASIC,36751,62.18,1.0,robert.miller0823@example.com
+C0767,Richard  Hernandez, Male ,40,21-Mar-2022, Houston,basic,,38.96,1.0,richard.hernandez0767@example.com
+C0429,JAMES GARCIA,Female ,19,"June 25, 2021",Los Angeles,BASIC,47203,65.09,2.0,JAMES.GARCIA0429@EXAMPLE.COM
+  C0613 ,JESSICA WILSON,m,18,2023-04-09,los angeles, Silver,"$51,694.81",60.18,5.0,jessica.wilson0613@example.com
+c0955,JESSICA WALKER,MALE,51,18-Oct-2023,phoenix,PLATINUM,"114,813",46.23,3.0,jessica.walker0955@example.com
+c0738,MICHAEL  JOHNSON,Male,38,"August 28, 2022",Phoenix,Basic,"$35,436.32",41.5,3.0,michael.johnson0738@example.com
+C0009,John  Anderson,female,21,2023/10/04,CHICAGO,BASIC,,55.64,1.0,JOHN.ANDERSON0009@EXAMPLE.COM
+C0157,robert williams,,73,09/05/2023,-,basic,"$21,561.82",170.51,3.0,
+C0540,  James Gonzalez ,male,65,"January 22, 2022",NYC, Silver,61965,630.0,4.0,james.gonzalez0540@example.com
+C0507,William  Lee,Male,41,08/04/2021,,BASIC,"$29,625.57",69.46,4.0,william.lee0507@example.com
+C0437,  Barbara Rodriguez ,FEMALE,19,2021/08/06,new york, Silver,"62,445",130.78,4.0,barbara.rodriguez0437@example.com
+C0267,  David Johnson ,Female ,27,12/10/2023,,Basic,"$42,292.35",21.07,3.0,david.johnson0267@example.com
+C0827,  Susan Williams ,M,200,29/03/2022,Phoenix ,basic,34705,59.16,1.0,susan.williams0827@example.com
+C0462,ROBERT MILLER,M,50,2022-02-01,New York City,,,369.98,4.0,no_email
+C0577,CHARLES HERNANDEZ,M,unknown,,Chicago,BASIC,"$42,339.76",59.56,1.0,charles.hernandez0577@example.com
+C0339,John  Moore,Male,,06-Apr-2021,phoenix,BASIC,"33,696",39.84,5.0,john.moore0339@example.com
+C0256,Robert Johnson,Female,40,16-Apr-2023,NEW YORK,Silver,"$62,306.91",62.37,5.0,robert.johnson0256@example.com
+C0928,  Michael Williams ,Male,46,2023/02/21,phoenix, Basic,"45,354",25.7,5.0,michael.williams0928@example.com
+C0985,barbara gonzalez,f,48,2022-12-24,Houston,gold,"78,232",254.69,3.0,barbara.gonzalez0985@example.com
+C0666,  Susan Davis ,f,40,13-Sep-2021,HOUSTON, Gold,75439,,5.0,susan.davis0666@example.com
+C0561,William  Garcia,Female ,38,08/06/2023,Los Angeles,BASIC,,90.58,1.0,william.garcia0561@example.com
+c0209,JENNIFER GARCIA,m,41,2022/09/06,PHOENIX,Gold,105727,68.18,1.0,jennifer.garcia0209@example.com
+c0288,Barbara Jones,female,42,"September 15, 2022",NYC,,"39,437",,4.0,barbara.jones0288@example.com
+c0002,JESSICA ANDERSON,M,29,2021/09/14,Los Angeles, Gold,"$73,479.52",164.19,4.0,jessica.anderson0002@example.com
+C0342,  Jennifer Williams , Male ,43,2021-11-10, New York ,,41502,83.7,1.0,jennifer.williams0342@example.com
+C0270,Barbara  Smith,f,38,2023/01/02,,basic,33428,120.88,1.0,john.doe@
+C0266,BARBARA SMITH,Male,39,14/03/2023,houston,Platinum,"$131,795.02",46.73,3.0,barbara.smith0266@example.com
+C0942,david garcia,female,50,"March 14, 2021",Houston, Basic,"$41,777.02",37.65,,david.garcia0942@example.com
+C0952,Michael  Gonzalez,Female ,57,"November 03, 2022",chicago,BASIC,"$40,825.75",242.87,5.0,michael.gonzalez0952@example.com
+C0881,Mary  Davis,MALE,56,2023/05/26,NEW YORK, Basic,"$42,881.85",45.49,5.0,mary.davis0881@example.com
+C0096,  Jennifer Johnson ,Female ,30,17-Jan-2023,Chicago,BASIC,"$49,609.43",,1.0,jennifer.johnson0096@example.com
+C0910,Mary Lee,male,,24/09/2022,los angeles,basic,,132.14,,mary.lee0910@example.com
+C0865,Thomas  Jackson,MALE,18,2021-05-18,,Gold,"$67,561.99",61.2,1.0,thomas.jackson0865@example.com
+C0043,Joseph Rodriguez,f,54,2023/09/28, New York ,silver,"43,910",228.25,4.0,joseph.rodriguez0043@example.com
+C0874,robert lee,m,38,18/06/2021, Houston, Basic,"45,450",29.72,5.0,robert.lee0874@example.com
+C0927,  William Davis ,Female,19,2023/01/19,Chicago, Basic,"$44,774.33",86.97,2.0,
+C0399,JENNIFER SMITH, Male ,43,2023/06/30,Phoenix ,Gold,"68,605",44.99,1.0,jennifer.smith0399@example.com
+C0967,richard davis,m,63,27-May-2021, Houston,Silver,54892,19.26,5.0,richard.davis0967@example.com
+C0629,WILLIAM DAVIS,F,30,2023-07-03,Phoenix ,BASIC,"$30,091.59",37.9,3.0,william.davis0629@example.com
+C0046,  Karen Brown ,F,44,10/05/2023,HOUSTON,SILVER,"75,371",99.39,2.0,KAREN.BROWN0046@EXAMPLE.COM
+C0162,  Susan Martinez ,MALE,39,21/11/2021,CHICAGO,GOLD,93474,52.43,2.0,susan.martinez0162@example.com
+C0728,  Mary Lopez ,male,32,2022-03-18,Phoenix, Gold,"80,190",15.5,1.0,mary.lopez0728@example.com
+C0630,LINDA WILLIAMS,male,44,2023/06/13,chicago,BASIC,"33,255",113.32,4.0,linda.williams0630@example.com
+C0289,WILLIAM WILLIAMS,female,32,15-Aug-2022,Houston,BASIC,"$46,474.74",43.46,2.0,william.williams0289@example.com
+C0590,THOMAS SMITH, Male ,25,"July 22, 2021",Chicago,Basic,"34,644",25.33,3.0,thomas.smith0590@example.com
+C0590,THOMAS SMITH, Male ,25,"July 22, 2021",Chicago,Basic,"34,644",25.33,3.0,thomas.smith0590@example.com
+C0902,James Hernandez,female,26,10-Oct-2021,Houston,gold,63372,156.81,3.0,james.hernandez0902@example.com
+c0198,ROBERT WALKER,f,18,27-Jun-2022, Houston, Gold,"$89,591.89",71.59,3.0,robert.walker0198@example.com
+C0925,JOHN DAVIS,M,46,"August 02, 2021",PHOENIX,,"$46,614.80",21.46,5.0,john.davis0925@example.com
+C0576,LINDA MILLER, Male ,47,"June 26, 2022",LOS ANGELES,BASIC,"42,517",99.27,1.0,linda.miller0576@example.com
+C0851,Karen  Johnson,Male,48,,Chicago, Gold,80886,,2.0,karen.johnson0851@example.com
+C0316,Susan  Garcia,male,42,2022/05/08, Houston,SILVER,"$64,318.23",76.45,5.0,susan.garcia0316@example.com
+  C0812 ,Sarah  Wilson,m,25,2023/02/19,Phoenix ,Silver,38687,53.46,5.0,sarah.wilson0812@example.com
+C0912,PATRICIA MARTIN,Male,35,21/07/2021,PHOENIX,,"$30,840.48",55.88,1.0,patricia.martin0912@example.com
+C0231,ELIZABETH JACKSON,F,32,,HOUSTON,BASIC,"49,117",49.99,3.0,elizabeth.jackson0231@example.com
+C0810,  Karen Walker ,,33,07-Feb-2021,new york,basic,"$43,609.30",41.04,4.0,karen.walker0810@example.com
+C0699,  Mary Davis ,Male,46,,phoenix, Silver,52854,166.25,3.0,mary.davis0699@example.com
+,Karen  Wilson,f,unknown,03-Oct-2023,chicago,silver,55044,34.48,1.0,karen.wilson0959@example.com
+C0712,william martinez,MALE,25,2021/02/09,Chicago,GOLD,"58,995",134.45,2.0,william.martinez0712@example.com
+C0933,Jennifer  Jackson,m,18,2021-07-11,los angeles,basic,40727,103.09,1.0,jennifer.jackson0933@example.com
+C0878,JOSEPH MARTIN,FEMALE,48,12/06/2021,new york, Gold,66387,34.15,4.0,JOSEPH.MARTIN0878@EXAMPLE.COM
+C0077,  Michael Anderson ,Male,47,2021/04/30,PHOENIX,GOLD,"94,055",253.7,1.0,michael.anderson0077@example.com
+c0497,ROBERT LOPEZ,Female ,49,2022/11/06,LOS ANGELES, Basic,"44,710",69.19,3.0,robert.lopez0497@example.com
+C0634,Linda  Martin,Female,48,2021/09/02,Phoenix ,Silver,40082,26.02,2.0,linda.martin0634@example.com
+C0798,Elizabeth  Brown,F,,2022-08-10,chicago, Gold,,38.78,,elizabeth.brown0798@example.com
+C0248,david martinez,MALE,41,2021/08/19,New York,basic,40423,52.85,4.0,david.martinez0248@example.com
+C0820,  Karen Garcia ,female,18,12-Jan-2023,Chicago,silver,"$52,428.08",61.05,2.0,karen.garcia0820@example.com
+C0825,Richard  Moore,,44,2021/10/08,Houston,SILVER,49835,59.77,5.0,richard.moore0825@example.com
+C0477,Thomas  Martinez,FEMALE,38,2022/08/09,chicago, Platinum,"113,730",86.29,1.0,thomas.martinez0477@example.com
+C0876,william williams,Female,39,05/05/2023,Chicago , Silver,"58,130",-50.0,1.0,william.williams0876@example.com
+c0671,  Karen Moore ,FEMALE,thirty-two,02-Mar-2023,Los Angeles,platinum,"$93,763.20",37.76,3.0,karen.moore0671@example.com
+C0086,Joseph Jackson,FEMALE,35,"January 28, 2021",houston,Silver,"$43,672.33",85.34,5.0,joseph.jackson0086@example.com
+C0470,CHARLES JOHNSON,M,47,01/07/2022,Phoenix,BASIC,"33,406",,4.0,charles.johnson0470@example.com
+C0226,michael walker,female,46,09/09/2022,Chicago , Silver,45105,12.87,5.0,michael.walker0226@example.com
+C0889,james johnson,m,56,24-Dec-2021,New York City, Basic,43717,132.44,1.0,james.johnson0889@example.com
+C0775,THOMAS MOORE,FEMALE,27,2022-04-27,Chicago ,Platinum,"$92,225.74",135.2,4.0,thomas.moore0775@example.com
+C0332,LINDA ANDERSON,f,38,"January 11, 2022",CHICAGO,silver,"$54,076.36",147.32,3.0,linda.anderson0332@example.com
+C0234,Jessica  Anderson,male,32,"April 01, 2021",chicago,gold,"$74,786.45",226.97,1.0,jessica.anderson0234@example.com
+C0589,THOMAS MARTIN,Female ,39,"May 28, 2023",Chicago, Silver,"55,410",,4.0,thomas.martin0589@example.com
+C0476,JESSICA MILLER,M,57,2023-03-08,CHICAGO, Platinum,"104,245",197.85,,jessica.miller0476@example.com
+C0648,William Wilson,Female ,25,25/10/2021,Phoenix ,basic,37661,31.93,4.0,
+C0447,michael lee,f,38,04/03/2021,L.A.,Basic,31205,115.09,1.0,bob@@example.com
+C0600,Richard Anderson,m,,13/02/2021,HOUSTON,silver,57492,88.91,2.0,richard.anderson0600@example.com
+C0970,JAMES BROWN,Female ,60,,los angeles,BASIC,45955,64.05,3.0,james.brown0970@example.com
+C0422,Susan Walker,Female ,55,04-Jul-2021, New York , Basic,"$28,316.17",77.17,3.0,susan.walker0422@example.com
+C0688,barbara rodriguez,F,150,2022/04/20,CHICAGO,GOLD,101008,36.97,2.0,barbara.rodriguez0688@example.com
+C0183,elizabeth wilson,F,18,23-Apr-2021,NEW YORK,basic,"$41,440.43",128.29,4.0,elizabeth.wilson0183@example.com
+C0618,jennifer hernandez,Male,39,2021/03/01, Houston,SILVER,53597,99999.99,5.0,jennifer.hernandez0618@example.com
+C0333,michael rodriguez,Male,41,2022/12/21,houston,Gold,"$73,821.15",100.33,1.0,michael.rodriguez0333@example.com
+C0439,  Mary Miller ,f,33,07-Feb-2021,LA,PLATINUM,97830,99.36,,mary.miller0439@example.com
+C0050,Jessica  Williams,Female,40,14/01/2021,NEW YORK, Basic,"$41,272.68",125.14,2.0,jessica.williams0050@example.com
+C0007,Mary  Martin,M,23,2021-01-24,Los Angeles,SILVER,65197,102.37,3.0,mary.martin0007@example.com
+C0006,  Sarah Lee , Male ,38,"June 10, 2021",phoenix,gold,"65,248",21.11,4.0,sarah.lee0006@example.com
+C0530,  Charles Lee ,Female ,22,13-Oct-2021,los angeles, Platinum,"94,266",102.28,5.0,charles.lee0530@example.com
+C0235,Elizabeth  Gonzalez,FEMALE,23,2022/10/10,,Basic,39746,147.04,1.0,elizabeth.gonzalez0235@example.com
+C0487,michael brown,Male,29,2022/07/14,Phoenix,Gold,81915,99.81,1.0,michael.brown0487@example.com
+C0645,jessica williams,m,35,2023/11/15,LOS ANGELES,SILVER,"55,257",62.34,3.0,jessica.williams0645@example.com
+c0498,  Linda Moore ,Female ,24,2021/04/21,NYC,basic,34228,36.39,1.0,linda.moore0498@example.com
+C0885,THOMAS GONZALEZ,M,48,2023/01/28,Los Angeles, Basic,"40,615",29.91,3.0,thomas.gonzalez0885@example.com
+C0405,Elizabeth Brown,M,41,02/01/2022,, Silver,56442,114.4,1.0,elizabeth.brown0405@example.com
+C0107,JESSICA JONES,Female ,24,"March 10, 2023",Houston, Silver,61675,70.28,2.0,jessica.jones0107@example.com
+C0444,ELIZABETH RODRIGUEZ,MALE,36,22-May-2022,NYC,PLATINUM,"$80,927.00",24.09,4.0,
+C0931,William Johnson,M,18,05-Nov-2022,LA,Basic,,56.21,1.0,william.johnson0931@example.com
+C0489,  Jessica Williams ,FEMALE,28,2022-08-02,los angeles,gold,"78,467",90.35,1.0,
+C0647,  Elizabeth Miller ,f,55,2022/06/28,Chicago, Silver,"$52,749.71",45.8,5.0,elizabeth.miller0647@example.com
+C0013,Joseph  Jones,male,38,22/01/2022,LOS ANGELES,basic,"31,470",58.86,5.0,joseph.jones0013@example.com
+C0739,Joseph Smith,MALE,0,06-Dec-2021, Houston,Basic,"$40,012.89",15.76,5.0,joseph.smith0739@example.com
+C0727,JOSEPH LEE,Male,37,, Houston,Gold,"79,652",31.78,4.0,joseph.lee0727@example.com
+C0191,SUSAN RODRIGUEZ,male,32,2021-02-26,new york, Basic,44456,217.65,1.0,susan.rodriguez0191@example.com
+c0068,LINDA GONZALEZ,F,36,2021/07/10,houston,GOLD,69188,104.04,1.0,linda.gonzalez0068@example.com
+C0833,elizabeth lopez,M,52,20/07/2022, Houston,,"83,872",47.5,1.0,elizabeth.lopez0833@example.com
+C0283,SUSAN DAVIS, Male ,44,2023/09/30,chicago, Silver,"57,189",55.24,4.0,susan.davis0283@example.com
+c0030,DAVID MILLER,male,40,01-Jul-2023,houston, Basic,"34,225",93.56,3.0,david.miller0030@example.com
+C0170,James  Lee,Female,51,03-Nov-2023,Los Angeles,Silver,61278,136.8,3.0,james.lee0170@example.com
+C0181,Charles  Gonzalez,Female,20,24-Jun-2022,los angeles,Gold,"84,546",69.83,4.0,charles.gonzalez0181@example.com
+c0101,Thomas Martinez,Female ,33,"January 15, 2023",LOS ANGELES,Silver,"$52,835.38",88.38,2.0,thomas.martinez0101@example.com
+C0198,Robert Walker,f,18,27-Jun-2022, Houston, Gold,"$89,591.89",71.59,3.0,robert.walker0198@example.com
+C0496,  David Rodriguez ,M,26,2023/10/09, Houston,SILVER,"$65,234.92",,3.0,david.rodriguez0496@example.com
+  C0453 ,Elizabeth Johnson,MALE,45,25/12/2023, Houston,Silver,"$60,496.87",32.27,2.0,elizabeth.johnson0453@example.com
+C0722,  Charles Anderson ,unknown,,2021/05/11,Chicago,basic,"$40,071.58",75.12,4.0,charles.anderson0722@example.com
+C0648,William Wilson,Female ,25,25/10/2021,Phoenix ,basic,37661,31.93,4.0,
+C0988,Michael  Jones,Female ,33,2021/05/02,PHOENIX,Silver,"64,699",27.47,,michael.jones0988@example.com
+C0045,Mary Anderson,male,-1,12-Jul-2021,HOUSTON,silver,59866,40.13,5.0,mary.anderson0045@example.com
+c0662,  Joseph Gonzalez ,Female,200,,Chicago,SILVER,54597,26.25,5.0,joseph.gonzalez0662@example.com
+C0711,  Susan Miller , Male ,28,04-Sep-2021,L.A., Basic,"$41,027.44",270.14,4.0,susan.miller0711@example.com
+C0374,linda rodriguez,MALE,43,2023/01/28, Houston,Gold,,46.41,3.0,linda.rodriguez0374@example.com
+C0679,William Lee,f,42,"March 29, 2022",NYC,Silver,"43,151",237.09,1.0,WILLIAM.LEE0679@EXAMPLE.COM
+c0567,John Walker,Female,45,25-Jul-2023,PHOENIX,Basic,40889,50.58,3.0,john.walker0567@example.com
+C0649,Karen Walker,female,28,30-Jul-2022,phoenix,Gold,"75,820",56.62,3.0,karen.walker0649@example.com
+C0798,Elizabeth  Brown,F,41,2022-08-10,chicago, Gold,,38.78,5.0,elizabeth.brown0798@example.com
+C0848,Mary Hernandez,m,38,"April 05, 2021",LOS ANGELES,Silver,"44,758",67.27,5.0,mary.hernandez0848@example.com
+C0461,JOSEPH MOORE,MALE,25,2023/08/05,NYC,BASIC,"32,875",75.49,2.0,joseph.moore0461@example.com
+C0909,linda smith, Male ,27,2021/06/24,chicago, Silver,,35.02,5.0,linda.smith0909@example.com
+C0414,Robert Moore,Female,24,18/07/2022,Los Angeles, Gold,68410,57.8,2.0,robert.moore0414@example.com
+C0132,BARBARA WILSON,F,21,16-Oct-2023,los angeles,Gold,"$78,063.75",86.46,1.0,barbara.wilson0132@example.com
+C0040,Richard  Jackson,MALE,24,2021-01-19,LOS ANGELES, Silver,"55,056",,5.0,richard.jackson0040@example.com
+C0435,David Miller,,35,"February 18, 2023",los angeles, Gold,"74,514",182.61,1.0,david.miller0435@example.com
+C0974,Elizabeth Miller,female,39,02-Jul-2023,chicago, Basic,"$42,276.15",29.38,1.0,elizabeth.miller0974@example.com
+C0811,James  Jones,f,43,2021-11-02,NYC,Basic,"$45,553.87",188.6,4.0,james.jones0811@example.com
+C0457,  Robert Walker ,Female ,31,2022-08-10,Houston,PLATINUM,95159,54.53,5.0,robert.walker0457@example.com
+C0261,Jessica  Garcia, Male ,51,"October 19, 2021",los angeles,gold,"46,192",45.21,5.0,jessica.garcia0261@example.com
+,MARY ANDERSON,Female ,25,2022-12-05, New York , Gold,"$62,875.47",40.63,3.0,
+C0828,SARAH WALKER,Female,65,,phoenix,basic,"42,015",26.53,1.0,sarah.walker0828@example.com
+,Robert Martin,Female ,thirty-two,25/09/2022,NYC, Basic,40929,92.82,3.0,robert.martin0310@example.com
+C0277,elizabeth wilson, Male ,22,"September 15, 2021",LA, Basic,32301,194.97,1.0,elizabeth.wilson0277@example.com
+c0637,John  Brown,male,48,"August 25, 2022",HOUSTON,basic,45423,123.2,4.0,john.brown0637@example.com
+C0655,  Barbara Brown ,female,44,2022-02-23,HOUSTON,Silver,52564,210.61,4.0,barbara.brown0655@example.com
+C0623,Patricia  Lee,M,24,19/10/2023,LOS ANGELES, Silver,"65,329",182.72,5.0,patricia.lee0623@example.com
+C0845,JAMES ANDERSON,MALE,42,2023-03-23,phoenix,SILVER,"61,478",77.76,3.0,james.anderson0845@example.com
+C0394,Barbara  Anderson, Male ,46,06/12/2023,los angeles,gold,"$85,000,000",145.84,3.0,barbara.anderson0394@example.com
+C0108,Susan Lee, Male ,40,2021-04-20,NEW YORK,BASIC,unknown,180.89,2.0,susan.lee0108@example.com
+C0350,  Patricia Lopez ,f,50,2021/10/08,new york,basic,"36,722",6.13,4.0,patricia.lopez0350@example.com
+C0525,  Michael Gonzalez , Male ,29,2022-12-23,new york,Basic,"$37,684.97",22.0,2.0,
+C0785,  Elizabeth Anderson ,Female,44,2021-11-26,Chicago,SILVER,"66,654",48.47,5.0,elizabeth.anderson0785@example.com
+C0048,  Sarah Gonzalez ,female,37,2022-02-20,NEW YORK, Silver,"52,791",162.75,1.0,sarah.gonzalez0048@example.com
+C0204,Susan  Moore,Male,60,28/06/2022,Houston,GOLD,"67,507",184.12,3.0,susan.moore0204@example.com
+C0022,Linda  Johnson,,45,01/10/2023,L.A.,Gold,"$56,377.06",83.16,,linda.johnson0022@example.com
+C0403,  Michael Garcia ,Female,55,"November 24, 2023",PHOENIX, Silver,54856,99.55,5.0,michael.garcia0403@example.com
+C0990,Jessica Lee, Male ,48,29/03/2021,Houston,silver,"$64,803.78",110.52,4.0,
+C0742,jessica anderson,unknown,36,"August 27, 2022",LA,basic,39500,38.05,4.0,jessica.anderson0742@example.com
+C0034,BARBARA MILLER,f,25,"November 14, 2022", Houston,Platinum,"$93,165.66",64.26,,barbara.miller0034@example.com
+C0788,susan johnson,MALE,29,2021-03-05,Los Angeles, Gold,"$61,817.72",98.29,3.0,susan.johnson0788@example.com
+C0924,Robert  Rodriguez,f,32,21/06/2023,Chicago,basic,"50,125",19.13,1.0,robert.rodriguez0924@example.com
+c0296,WILLIAM HERNANDEZ,f,46,"March 13, 2022",PHOENIX,Gold,"81,473",78.16,3.0,
+c0789,WILLIAM MARTINEZ,male,37,25-Mar-2022,Phoenix,Platinum,100100,25000.0,5.0,william.martinez0789@example.com
+C0580,robert gonzalez,female,42,2022-10-18,Phoenix,basic,"44,964",47.13,3.0,robert.gonzalez0580@example.com
+C0482,Thomas  Smith,female,39,"August 29, 2023", New York ,basic,31197,220.12,1.0,thomas.smith0482@example.com
+C0932,susan martinez,Female ,46,21/08/2023,Chicago,Silver,"$56,653.86",36.94,4.0,susan.martinez0932@example.com
+C0357,  Patricia Miller ,M,46,"March 08, 2021",Los Angeles,BASIC,"$34,064.83",47.42,3.0,patricia.miller0357@example.com
+C0760,Joseph  Lopez, Male ,20,2022-11-03,New York,gold,100108,286.65,4.0,
+C0093,thomas jackson,f,31,"June 17, 2023",Los Angeles,,,,2.0,@example.com
+C0804,  Charles Garcia ,M,36,2021/06/20,los angeles,gold,"$70,083.44",77.17,5.0,charles.garcia0804@example.com
+C0746,Linda  Walker,M,34,"January 27, 2021",Chicago,BASIC,"$34,746.23",288.77,4.0,linda.walker0746@example.com
+C0280,MARY MARTIN,FEMALE,39,2023-03-31,NEW YORK,basic,36442,35.61,4.0,mary.martin0280@example.com
+C0765,linda lopez,m,25,"March 08, 2022",phoenix,basic,52359,220.91,5.0,linda.lopez0765@example.com
+C0605,thomas williams,Female ,34,2022-07-28, New York ,basic,"42,109",36.33,5.0,thomas.williams0605@example.com
+C0515,  Karen Jones ,M,,2021/11/26,LOS ANGELES,Silver,,27.62,,karen.jones0515@example.com
+C0401,Karen Martin,male,46,02/02/2021,Houston,Basic,"$40,403.09",250.77,3.0,karen.martin0401@example.com
+C0258,Robert Lopez,Female ,32,2022/09/25,PHOENIX, Platinum,"123,122",58.54,1.0,ROBERT.LOPEZ0258@EXAMPLE.COM
+C0945,  Robert Davis ,female,28,02-Jul-2022,Los Angeles,BASIC,,198.19,2.0,robert.davis0945@example.com
+C0495,jennifer rodriguez,M,41,07-Apr-2023,New York,basic,"$52,637.44",222.0,2.0,jennifer.rodriguez0495@example.com
+C0773,JAMES DAVIS,male,23,17/05/2021,,Platinum,109005,17.13,2.0,
+C0551,Thomas  Garcia,Female,23,"May 15, 2022",new york,basic,"$36,019.90",50.08,2.0,thomas.garcia0551@example.com
+C0202,Charles Martinez,Male,25,"October 26, 2021",CHICAGO, Gold,"$97,398.60",,,charles.martinez0202@example.com
+C0313,Robert  Moore,Female,22,2021-11-28,L.A., Basic,"$39,694.92",67.47,3.0,ROBERT.MOORE0313@EXAMPLE.COM
+C0291,Thomas Jones,unknown,29,"April 19, 2023",Chicago,basic,44757,54.87,5.0,thomas.jones0291@example.com
+C0764,  Charles Gonzalez ,MALE,28,2021-04-08,Phoenix ,GOLD,64239,28.76,2.0,CHARLES.GONZALEZ0764@EXAMPLE.COM
+C0950,Jennifer Miller,Female,32,"June 26, 2021",LOS ANGELES,Platinum,"$107,791.81",37.02,2.0,bob@@example.com
+C0184,SUSAN RODRIGUEZ,FEMALE,46,2021/06/08,Houston, Basic,38244,87.81,5.0,susan.rodriguez0184@example.com
+c0100,ROBERT  RODRIGUEZ,male,36,23-Jul-2022,phoenix,GOLD,"$81,812.16",89.84,,
+C0911,  Jessica Johnson ,MALE,25,2023/12/28,Houston,Silver,60731,25.53,5.0,
+C0251,Patricia  Jones,Female,31,"February 20, 2022",NEW YORK, Basic,30263,86.94,5.0,patricia.jones0251@example.com
+C0824,  Susan Martin ,female,41,2022-10-11,chicago, Basic,52269,236.47,3.0,susan.martin0824@example.com
+C0941,Susan  Brown,Female ,33,2021-07-31,chicago,silver,50340,87.19,5.0,susan.brown0941@example.com
+C0392,Patricia Hernandez, Male ,41,09-Dec-2022,new york,SILVER,"59,477",25.13,2.0,patricia.hernandez0392@example.com
+C0905,ELIZABETH MILLER,FEMALE,68,08/01/2022,NYC,BASIC,39841,228.75,1.0,elizabeth.miller0905@example.com
+C0731,  Joseph Moore ,,47,14-Aug-2022,Los Angeles,Gold,72952,215.35,2.0,joseph.moore0731@example.com
+C0555,KAREN MARTINEZ,f,57,2023/02/20,houston,platinum,99282,253.5,3.0,karen.martinez0555@example.com
+C0367,Elizabeth  Miller, Male ,48,2022/08/21,CHICAGO, Gold,unknown,72.37,2.0,elizabeth.miller0367@example.com
+C0346,  Jennifer Walker ,male,18,2021-09-20,houston,BASIC,36347,78.81,3.0,jennifer.walker0346@example.com
+,patricia smith,Female ,,2021/04/24, New York , Gold,"96,256",18.61,4.0,patricia.smith0536@example.com
+C0920,RICHARD HERNANDEZ,M,37,not available,chicago, Basic,"43,353",78.86,1.0,richard.hernandez0920@example.com
+C0212,JOSEPH MOORE,female,19,20-Sep-2023,LOS ANGELES,Gold,"$74,528.42",76.16,4.0,joseph.moore0212@example.com
+C0503,KAREN JONES,Female,35,2022/10/13,New York,Basic,"42,141",99.69,4.0,karen.jones0503@example.com
+C0538,Robert  Williams,Male,37,2022-12-03,los angeles,Silver,"57,924",35.8,2.0,robert.williams0538@example.com
+C0176,Elizabeth Miller,f,51,2023/01/05,NYC,BASIC,42806,74.48,1.0,elizabeth.miller0176@example.com

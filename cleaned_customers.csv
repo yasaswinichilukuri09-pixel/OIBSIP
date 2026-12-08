@@ -1,0 +1,995 @@
+customer_id,full_name,gender,age,signup_date,city,membership,income,purchase_amount,rating,email,age_was_missing,income_was_missing,purchase_amount_was_missing,rating_was_missing
+C0001,Mary Jackson,Female,50,2023-02-12,Chicago,Platinum,111122.0,114.9,2,mary.jackson0001@example.com,False,True,False,False
+C0002,Jessica Anderson,Male,29,2021-09-14,Los Angeles,Gold,73479.52,164.19,4,jessica.anderson0002@example.com,False,False,False,False
+C0003,Susan Lopez,Male,38,2021-12-15,Phoenix,Silver,61158.0,45.85,1,susan.lopez0003@example.com,True,False,False,False
+C0004,David Martin,Male,44,2023-07-10,Unknown,Basic,35488.0,127.62,3,david.martin0004@example.com,False,False,False,False
+C0005,David Williams,Female,50,2022-02-01,Houston,Silver,53640.03,172.89,5,david.williams0005@example.com,False,False,False,False
+C0006,Sarah Lee,Male,38,2021-06-10,Phoenix,Gold,65248.0,21.11,4,sarah.lee0006@example.com,False,False,False,False
+C0007,Mary Martin,Male,23,2021-01-24,Los Angeles,Silver,65197.0,102.37,3,mary.martin0007@example.com,False,False,False,False
+C0008,Susan Hernandez,Male,22,,New York,Gold,78503.36,130.45,5,susan.hernandez0008@example.com,False,False,False,False
+C0009,John Anderson,Female,21,2023-10-04,Chicago,Basic,40423.54,55.64,1,john.anderson0009@example.com,False,True,False,False
+C0010,Mary Hernandez,Female,18,2022-08-27,Los Angeles,Basic,48149.0,28.57,5,mary.hernandez0010@example.com,False,False,False,False
+C0011,William Garcia,Male,39,2023-12-31,Chicago,Silver,64540.0,68.15,2,william.garcia0011@example.com,False,False,True,False
+C0012,Karen Moore,Male,52,2021-08-25,Los Angeles,Silver,61314.08,28.8,3,karen.moore0012@example.com,False,False,False,True
+C0013,Joseph Jones,Male,38,2022-01-22,Los Angeles,Basic,31470.0,58.86,5,joseph.jones0013@example.com,False,False,False,False
+C0014,Jessica Miller,Female,18,2021-06-29,Unknown,Basic,40423.54,64.84,4,jessica.miller0014@example.com,False,True,False,False
+C0015,Joseph Hernandez,Female,36,2022-03-15,Los Angeles,Gold,63706.0,110.04,3,joseph.hernandez0015@example.com,False,False,False,True
+C0016,Jessica Jackson,Male,36,2022-09-12,Houston,Silver,61002.0,43.01,4,jessica.jackson0016@example.com,False,False,False,False
+C0017,William Davis,Male,63,2023-06-08,Chicago,Basic,41024.0,41.3,2,william.davis0017@example.com,False,False,False,False
+C0018,Robert Martinez,Unknown,21,2022-02-09,Chicago,Basic,31656.93,71.47,1,robert.martinez0018@example.com,False,False,False,False
+C0019,Thomas Smith,Female,33,2023-04-29,New York,Silver,53443.0,134.89,2,thomas.smith0019@example.com,False,False,False,False
+C0020,Elizabeth Williams,Male,58,2022-11-20,Chicago,Basic,31035.0,330.7,3,elizabeth.williams0020@example.com,False,False,False,False
+C0021,William Johnson,Male,43,2021-11-17,New York,Gold,74401.99,23.21,4,william.johnson0021@example.com,False,False,False,False
+C0022,Linda Johnson,Unknown,45,2023-10-01,Los Angeles,Gold,56377.06,83.16,3,linda.johnson0022@example.com,False,False,False,True
+C0023,Patricia Martin,Female,39,2022-04-23,Chicago,Basic,40423.54,31.17,3,patricia.martin0023@example.com,False,True,False,False
+C0024,Charles Jackson,Female,38,2021-06-16,New York,Silver,58118.0,136.07,1,charles.jackson0024@example.com,True,False,False,False
+C0025,Jessica Jackson,Male,47,2023-11-25,Los Angeles,Basic,51447.69,34.57,1,jessica.jackson0025@example.com,False,False,False,False
+C0026,Richard Johnson,Unknown,28,2023-10-02,Los Angeles,Basic,45087.0,41.59,5,richard.johnson0026@example.com,False,False,False,False
+C0027,David Johnson,Female,49,2021-02-24,Phoenix,Gold,70242.0,44.15,5,david.johnson0027@example.com,False,False,False,False
+C0028,Thomas Garcia,Unknown,22,,Phoenix,Silver,61749.0,63.22,5,thomas.garcia0028@example.com,False,False,False,False
+C0029,William Lopez,Female,42,2023-11-09,New York,Gold,59276.28,83.62,2,william.lopez0029@example.com,False,False,False,False
+C0030,David Miller,Male,40,2023-07-01,Houston,Basic,34225.0,93.56,3,david.miller0030@example.com,False,False,False,False
+C0031,Elizabeth Martinez,Female,38,2021-10-08,Houston,Basic,41999.0,66.42,4,elizabeth.martinez0031@example.com,True,False,False,False
+C0032,John Brown,Male,38,2022-11-26,Los Angeles,Silver,37194.44,26.29,2,john.brown0032@example.com,False,False,False,False
+C0033,Mary Anderson,Male,31,2022-08-16,Chicago,Silver,54693.0,68.15,4,mary.anderson0033@example.com,False,False,True,False
+C0034,Barbara Miller,Female,25,2022-11-14,Houston,Platinum,93165.66,64.26,3,barbara.miller0034@example.com,False,False,False,True
+C0035,Sarah Johnson,Female,34,2022-11-10,Los Angeles,Basic,40423.54,150.39,3,sarah.johnson0035@example.com,False,True,False,False
+C0037,Sarah Lee,Female,42,2022-07-20,Los Angeles,Gold,79773.0,21.72,3,sarah.lee0037@example.com,False,False,False,True
+C0038,Thomas Smith,Male,24,2023-01-30,Los Angeles,Silver,55159.0,65.12,5,thomas.smith0038@example.com,False,False,False,False
+C0039,Jennifer Rodriguez,Unknown,47,2022-08-03,Los Angeles,Basic,48402.0,165.2,5,jennifer.rodriguez0039@example.com,False,False,False,False
+C0040,Richard Jackson,Male,24,2021-01-19,Los Angeles,Silver,55056.0,68.15,5,richard.jackson0040@example.com,False,False,True,False
+C0041,Patricia Anderson,Male,38,2021-02-08,New York,Basic,35388.14,57.99,4,patricia.anderson0041@example.com,True,False,False,False
+C0042,Jessica Martin,Female,31,2023-11-20,Phoenix,Gold,72222.53,36.26,2,jessica.martin0042@example.com,False,False,False,False
+C0043,Joseph Rodriguez,Female,54,2023-09-28,New York,Silver,43910.0,228.25,4,joseph.rodriguez0043@example.com,False,False,False,False
+C0044,Linda Davis,Female,42,2022-10-07,Houston,Platinum,116701.0,32.44,2,linda.davis0044@example.com,False,False,False,False
+C0045,Mary Anderson,Male,38,2021-07-12,Houston,Silver,59866.0,40.13,5,mary.anderson0045@example.com,True,False,False,False
+C0046,Karen Brown,Female,44,2023-05-10,Houston,Silver,75371.0,99.39,2,karen.brown0046@example.com,False,False,False,False
+C0047,David Jones,Male,18,2021-06-07,Phoenix,Gold,68004.0,18.19,3,david.jones0047@example.com,False,False,False,False
+C0048,Sarah Gonzalez,Female,37,2022-02-20,New York,Silver,52791.0,162.75,1,sarah.gonzalez0048@example.com,False,False,False,False
+C0049,Susan Wilson,Female,62,2021-12-29,Los Angeles,Platinum,100500.0,103.23,1,susan.wilson0049@example.com,False,False,False,False
+C0050,Jessica Williams,Female,40,2021-01-14,New York,Basic,41272.68,125.14,2,jessica.williams0050@example.com,False,False,False,False
+C0051,Jessica Hernandez,Male,39,2023-06-07,Chicago,Platinum,116298.0,98.56,3,jessica.hernandez0051@example.com,False,False,False,False
+C0052,Patricia Davis,Male,45,2022-07-15,Houston,Gold,74399.53,59.57,1,patricia.davis0052@example.com,False,False,False,False
+C0053,Linda Hernandez,Male,38,2021-12-14,Phoenix,Gold,87221.17,31.68,5,linda.hernandez0053@example.com,True,False,False,False
+C0054,Elizabeth Walker,Female,18,2022-07-12,Los Angeles,Silver,49910.0,60.46,1,elizabeth.walker0054@example.com,False,False,False,False
+C0055,Elizabeth Johnson,Female,18,2021-01-01,Los Angeles,Gold,86094.0,33.69,5,elizabeth.johnson0055@example.com,False,False,False,False
+C0056,James Walker,Male,41,2022-04-26,Phoenix,Basic,43230.99,93.72,2,james.walker0056@example.com,False,False,False,False
+C0057,William Rodriguez,Female,29,2022-07-26,Houston,Gold,74865.0,117.3,2,william.rodriguez0057@example.com,False,False,False,False
+C0058,Patricia Moore,Female,54,2022-01-09,Houston,Basic,40423.54,187.5,1,patricia.moore0058@example.com,False,True,False,False
+C0059,Joseph Rodriguez,Male,34,2023-07-03,Chicago,Basic,54560.0,86.51,5,joseph.rodriguez0059@example.com,False,False,False,False
+C0060,Susan Miller,Male,18,2021-10-02,Chicago,Silver,55206.5,127.38,4,susan.miller0060@example.com,False,True,False,False
+C0061,Charles Moore,Female,23,2021-06-01,Los Angeles,Basic,41787.6,54.16,1,charles.moore0061@example.com,False,False,False,False
+C0062,Joseph Wilson,Female,18,2022-08-04,Houston,Basic,35499.0,47.71,3,joseph.wilson0062@example.com,False,False,False,True
+C0063,Linda Williams,Male,38,,Los Angeles,Gold,95088.23,92.9,4,linda.williams0063@example.com,True,False,False,False
+C0064,Karen Anderson,Female,36,2022-02-17,Phoenix,Basic,45320.96,50.88,5,karen.anderson0064@example.com,False,False,False,False
+C0065,David Moore,Female,33,2021-02-21,New York,Gold,67369.0,80.51,1,david.moore0065@example.com,False,False,False,False
+C0066,Michael Davis,Female,51,2023-12-03,Chicago,Basic,43075.57,31.73,2,michael.davis0066@example.com,False,False,False,False
+C0067,Charles Lee,Female,52,2022-05-04,Los Angeles,Gold,77899.0,35.98,3,charles.lee0067@example.com,False,False,False,False
+C0068,Linda Gonzalez,Female,36,2021-07-10,Houston,Gold,69188.0,104.04,1,linda.gonzalez0068@example.com,False,False,False,False
+C0069,Mary Miller,Male,18,2022-11-09,Houston,Silver,61255.0,124.05,2,mary.miller0069@example.com,False,False,False,False
+C0070,Elizabeth Smith,Male,45,2021-12-18,Phoenix,Gold,74657.44,33.45,1,,False,True,False,False
+C0071,Jessica Wilson,Male,45,2023-10-29,Houston,Platinum,113559.0,106.64,3,jessica.wilson0071@example.com,False,False,False,False
+C0072,Patricia Jones,Female,42,2021-11-20,Los Angeles,Gold,74528.4,45.93,4,patricia.jones0072@example.com,False,False,False,False
+C0073,Elizabeth Moore,Male,50,2022-08-29,Los Angeles,Basic,42586.33,68.15,3,elizabeth.moore0073@example.com,False,False,True,False
+C0074,Robert Hernandez,Male,24,2022-08-21,Phoenix,Silver,56892.0,68.15,2,robert.hernandez0074@example.com,False,False,True,False
+C0075,Susan Martinez,Female,62,2021-09-24,Chicago,Gold,75665.0,117.36,3,susan.martinez0075@example.com,False,False,False,False
+C0076,Elizabeth Brown,Male,26,2022-07-04,New York,Basic,36154.0,116.41,3,elizabeth.brown0076@example.com,False,False,False,False
+C0077,Michael Anderson,Male,47,2021-04-30,Phoenix,Gold,94055.0,253.7,1,michael.anderson0077@example.com,False,False,False,False
+C0078,John Brown,Male,18,2022-12-10,Houston,Basic,33697.0,40.74,1,john.brown0078@example.com,False,False,False,False
+C0079,Barbara Rodriguez,Male,27,,New York,Gold,79811.0,33.44,1,barbara.rodriguez0079@example.com,False,False,False,False
+C0080,Susan Jackson,Male,56,2023-11-12,Houston,Basic,38078.56,40.23,5,susan.jackson0080@example.com,False,False,False,False
+C0081,Charles Lee,Female,35,2021-12-25,Houston,Basic,50557.0,55.8,4,charles.lee0081@example.com,False,False,False,False
+C0082,David Walker,Male,48,2021-11-10,Houston,Basic,95092.54,12.83,1,david.walker0082@example.com,False,False,False,False
+C0083,Patricia Walker,Male,38,2022-08-27,Phoenix,Gold,66728.0,57.67,2,patricia.walker0083@example.com,True,False,False,False
+C0084,Thomas Lopez,Female,37,2023-02-02,Chicago,Gold,64090.0,45.55,3,thomas.lopez0084@example.com,False,False,False,False
+C0085,Richard Jones,Male,54,2023-12-28,Chicago,Platinum,115337.17,115.43,1,richard.jones0085@example.com,False,False,False,False
+C0086,Joseph Jackson,Female,35,2021-01-28,Houston,Silver,43672.33,85.34,5,joseph.jackson0086@example.com,False,False,False,False
+C0087,Mary Jackson,Female,38,2021-09-20,New York,Basic,37129.0,43.79,5,mary.jackson0087@example.com,True,False,False,False
+C0088,Michael Walker,Female,28,2021-10-16,New York,Basic,27085.81,100.78,2,michael.walker0088@example.com,False,False,False,False
+C0089,Jessica Wilson,Male,45,2021-10-08,Phoenix,Silver,56983.0,110.64,1,jessica.wilson0089@example.com,False,False,False,False
+C0090,Thomas Williams,Male,43,2022-05-26,Los Angeles,Basic,36999.0,38.94,2,thomas.williams0090@example.com,False,False,False,False
+C0091,David Hernandez,Female,19,2023-08-19,Chicago,Platinum,111122.0,47.22,3,david.hernandez0091@example.com,False,True,False,False
+C0092,Thomas Rodriguez,Male,29,2021-02-04,Los Angeles,Basic,46514.0,14.04,5,,False,False,False,False
+C0093,Thomas Jackson,Female,31,2023-06-17,Los Angeles,Basic,40423.54,68.15,2,,False,True,True,False
+C0094,Linda Davis,Male,34,2022-11-11,Chicago,Basic,44782.0,39.66,2,linda.davis0094@example.com,False,False,False,False
+C0095,Sarah Miller,Male,21,2022-11-08,Phoenix,Basic,35794.0,70.24,2,,False,False,False,False
+C0096,Jennifer Johnson,Female,30,2023-01-17,Chicago,Basic,49609.43,68.15,1,jennifer.johnson0096@example.com,False,False,True,False
+C0097,John Jackson,Female,29,2021-05-07,New York,Silver,61183.79,46.55,1,john.jackson0097@example.com,False,False,False,False
+C0098,Susan Moore,Female,47,2023-04-02,Los Angeles,Basic,33951.71,28.28,3,susan.moore0098@example.com,False,False,False,False
+C0099,Richard Smith,Female,48,2021-09-30,New York,Basic,47434.0,75.17,4,richard.smith0099@example.com,False,False,False,False
+C0100,Robert Rodriguez,Male,36,2022-07-23,Phoenix,Gold,81812.16,89.84,3,,False,False,False,True
+C0101,Thomas Martinez,Female,33,2023-01-15,Los Angeles,Silver,52835.38,88.38,2,thomas.martinez0101@example.com,False,False,False,False
+C0102,Patricia Martinez,Female,40,2022-10-27,Unknown,Basic,53603.0,67.27,5,patricia.martinez0102@example.com,False,False,False,False
+C0103,Thomas Lee,Male,28,2021-12-22,New York,Basic,40423.54,68.15,5,thomas.lee0103@example.com,False,True,True,False
+C0104,James Brown,Male,24,2022-03-12,Chicago,Basic,35508.0,43.21,4,james.brown0104@example.com,False,False,False,False
+C0105,Jessica Miller,Female,27,2022-06-09,Phoenix,Basic,40423.54,50.14,3,jessica.miller0105@example.com,False,True,False,True
+C0106,Jessica Brown,Male,30,2021-02-15,Chicago,Platinum,125751.0,50.28,3,,False,False,False,False
+C0107,Jessica Jones,Female,24,2023-03-10,Houston,Silver,61675.0,70.28,2,jessica.jones0107@example.com,False,False,False,False
+C0108,Susan Lee,Male,40,2021-04-20,New York,Basic,40423.54,180.89,2,susan.lee0108@example.com,False,True,False,False
+C0109,Elizabeth Lee,Male,47,2022-05-20,New York,Silver,52617.0,117.74,2,elizabeth.lee0109@example.com,False,False,False,False
+C0110,Joseph Smith,Male,19,2022-12-22,Houston,Gold,55438.33,33.41,4,joseph.smith0110@example.com,False,False,False,False
+C0111,Jennifer Gonzalez,Male,38,2021-03-30,New York,Silver,46286.0,107.22,4,jennifer.gonzalez0111@example.com,True,False,False,False
+C0112,Jessica Jones,Female,38,2024-01-01,Chicago,Silver,57626.0,68.15,4,jessica.jones0112@example.com,True,False,True,False
+C0113,Barbara Brown,Female,42,2022-02-19,Los Angeles,Gold,73449.0,37.93,4,,False,False,False,False
+C0114,Elizabeth Garcia,Female,38,2021-01-18,New York,Silver,55618.0,120.81,1,elizabeth.garcia0114@example.com,False,False,False,False
+C0115,William Brown,Female,21,2022-12-26,Chicago,Silver,63574.0,59.6,4,william.brown0115@example.com,False,False,False,False
+C0116,Barbara Martinez,Male,23,2022-09-06,Phoenix,Basic,32876.0,24.85,5,barbara.martinez0116@example.com,False,False,False,False
+C0117,James Walker,Female,38,2022-12-06,New York,Basic,38583.0,91.71,4,james.walker0117@example.com,False,False,False,False
+C0118,Robert Lopez,Female,50,2023-04-07,Phoenix,Platinum,113113.73,77.62,3,robert.lopez0118@example.com,False,False,False,False
+C0119,John Anderson,Female,18,2022-06-08,Chicago,Silver,49190.68,56.86,2,john.anderson0119@example.com,False,False,False,False
+C0120,Robert Martinez,Female,42,2023-06-29,Houston,Silver,66810.0,64.96,3,robert.martinez0120@example.com,False,False,False,True
+C0121,David Smith,Female,52,2022-02-12,New York,Silver,62495.84,40.31,3,david.smith0121@example.com,False,False,False,False
+C0122,Susan Johnson,Female,36,2022-08-23,Phoenix,Basic,41741.0,102.22,2,susan.johnson0122@example.com,False,False,False,False
+C0123,Susan Garcia,Female,45,2021-06-24,New York,Gold,95185.0,64.69,3,susan.garcia0123@example.com,False,False,False,False
+C0124,Elizabeth Jones,Female,30,2022-11-13,Phoenix,Basic,31007.0,74.93,1,,False,False,False,False
+C0125,Sarah Jackson,Female,37,2021-10-15,Houston,Gold,74913.0,85.63,5,sarah.jackson0125@example.com,False,False,False,False
+C0126,Barbara Jackson,Male,19,2023-02-06,Los Angeles,Silver,58022.28,29.72,4,barbara.jackson0126@example.com,False,False,False,False
+C0127,Mary Martin,Male,18,2023-06-01,New York,Basic,34513.0,35.66,2,mary.martin0127@example.com,False,False,False,False
+C0128,Jessica Gonzalez,Female,49,2023-08-03,Houston,Basic,41804.29,14.2,4,jessica.gonzalez0128@example.com,False,False,False,False
+C0129,Barbara Lopez,Male,26,2023-10-19,New York,Gold,62550.95,99.02,1,barbara.lopez0129@example.com,False,False,False,False
+C0130,Richard Gonzalez,Male,33,2021-05-15,Houston,Basic,44143.34,28.54,2,richard.gonzalez0130@example.com,False,False,False,False
+C0131,Barbara Rodriguez,Female,21,2021-06-01,Houston,Basic,46347.0,68.15,4,barbara.rodriguez0131@example.com,False,False,True,False
+C0132,Barbara Wilson,Female,21,2023-10-16,Los Angeles,Gold,78063.75,86.46,1,barbara.wilson0132@example.com,False,False,False,False
+C0133,Mary Moore,Female,36,2022-02-23,Los Angeles,Basic,28883.0,101.66,4,mary.moore0133@example.com,False,False,False,False
+C0134,Barbara Moore,Male,29,2021-01-29,Unknown,Basic,34199.0,28.71,5,barbara.moore0134@example.com,False,False,False,False
+C0135,Jessica Gonzalez,Male,43,,Unknown,Basic,43388.0,63.71,3,jessica.gonzalez0135@example.com,False,False,False,False
+C0136,Michael Johnson,Female,43,2023-07-09,New York,Gold,75238.0,214.69,2,michael.johnson0136@example.com,False,False,False,False
+C0137,Richard Anderson,Female,42,2022-01-26,Unknown,Basic,23836.0,221.41,3,,False,False,False,True
+C0138,James Davis,Unknown,41,2021-03-26,Houston,Basic,47456.98,133.1,2,james.davis0138@example.com,False,False,False,False
+C0139,Michael Anderson,Female,57,2023-03-06,Los Angeles,Basic,40820.0,84.46,4,michael.anderson0139@example.com,False,False,False,False
+C0140,David Hernandez,Male,25,2021-08-03,Houston,Basic,35086.0,33.0,4,david.hernandez0140@example.com,False,False,False,False
+C0141,Karen Martin,Female,37,2022-01-24,Phoenix,Basic,45970.0,110.28,1,karen.martin0141@example.com,False,False,False,False
+C0142,John Miller,Female,52,2021-01-05,Houston,Basic,35934.76,59.7,1,john.miller0142@example.com,False,False,False,False
+C0143,Jennifer Lee,Female,53,2022-10-25,Chicago,Basic,35869.0,98.73,1,jennifer.lee0143@example.com,False,False,False,False
+C0144,David Jackson,Unknown,21,2022-05-05,Los Angeles,Silver,57956.0,42.82,1,david.jackson0144@example.com,False,False,False,False
+C0145,Karen Miller,Male,34,2023-08-12,Phoenix,Gold,95037.0,59.08,2,karen.miller0145@example.com,False,False,False,False
+C0146,Sarah Martinez,Male,54,2022-01-03,Los Angeles,Basic,49742.0,74.81,1,,False,False,False,False
+C0147,James Hernandez,Male,44,2021-08-14,Chicago,Basic,42158.0,79.23,5,james.hernandez0147@example.com,False,False,False,False
+C0148,John Moore,Female,40,2021-07-02,Chicago,Platinum,117629.0,94.22,5,john.moore0148@example.com,False,False,False,False
+C0149,Thomas Wilson,Female,35,2021-08-09,Houston,Gold,83904.0,44.46,1,thomas.wilson0149@example.com,False,False,False,False
+C0150,Mary Martin,Female,33,2022-05-12,Chicago,Silver,44630.0,68.15,2,mary.martin0150@example.com,False,False,True,False
+C0151,Sarah Davis,Male,41,2021-04-06,Houston,Basic,40423.54,207.96,4,sarah.davis0151@example.com,False,True,False,False
+C0152,Jennifer Hernandez,Male,35,2022-03-19,Phoenix,Silver,48943.89,380.88,4,jennifer.hernandez0152@example.com,False,False,False,False
+C0153,Charles Rodriguez,Female,37,2023-07-30,Unknown,Basic,41911.0,91.21,3,charles.rodriguez0153@example.com,False,False,False,False
+C0154,Jennifer Lee,Female,39,2023-04-25,Phoenix,Basic,40423.54,26.4,5,jennifer.lee0154@example.com,False,True,False,False
+C0155,David Miller,Female,30,2022-12-02,New York,Basic,43007.0,38.81,4,david.miller0155@example.com,False,False,False,False
+C0156,Susan Lopez,Male,44,2023-09-10,Phoenix,Basic,55974.0,95.24,4,susan.lopez0156@example.com,False,False,False,False
+C0157,Robert Williams,Unknown,73,2023-05-09,Unknown,Basic,21561.82,170.51,3,,False,False,False,False
+C0158,Barbara Martin,Female,18,2022-12-19,Unknown,Silver,56476.0,28.53,3,barbara.martin0158@example.com,False,False,False,False
+C0159,William Davis,Female,42,2023-08-08,Los Angeles,Basic,43853.0,61.13,2,william.davis0159@example.com,False,False,False,False
+C0160,Jessica Miller,Male,29,2021-05-17,Phoenix,Basic,40423.54,76.49,3,jessica.miller0160@example.com,False,True,False,False
+C0161,Karen Lopez,Female,38,2023-06-20,New York,Gold,73846.0,122.14,3,karen.lopez0161@example.com,True,False,False,True
+C0162,Susan Martinez,Male,39,2021-11-21,Chicago,Gold,93474.0,52.43,2,susan.martinez0162@example.com,False,False,False,False
+C0163,David Jackson,Male,47,2023-03-18,Phoenix,Basic,41868.0,22.32,3,,False,False,False,True
+C0164,David Hernandez,Female,52,,New York,Silver,55206.5,103.01,3,david.hernandez0164@example.com,False,True,False,False
+C0165,David Hernandez,Female,40,2022-06-30,Unknown,Basic,46267.0,146.55,4,david.hernandez0165@example.com,False,False,False,False
+C0166,Thomas Williams,Female,52,2021-04-08,New York,Basic,42175.56,62.94,5,,False,False,False,False
+C0167,Michael Smith,Male,18,2022-02-12,Los Angeles,Gold,74657.44,88.56,3,michael.smith0167@example.com,False,True,False,False
+C0168,Patricia Davis,Female,57,2022-03-24,Los Angeles,Basic,25370.0,47.84,4,,False,False,False,False
+C0169,Michael Walker,Female,43,2023-10-28,Houston,Silver,51064.0,36.89,2,michael.walker0169@example.com,False,False,False,False
+C0170,James Lee,Female,51,2023-11-03,Los Angeles,Silver,61278.0,136.8,3,james.lee0170@example.com,False,False,False,False
+C0171,Robert Gonzalez,Male,23,2022-09-18,New York,Basic,37881.0,87.47,3,robert.gonzalez0171@example.com,False,False,False,False
+C0172,Mary Gonzalez,Female,28,2023-11-12,New York,Basic,44807.0,94.0,2,mary.gonzalez0172@example.com,False,False,False,False
+C0173,Jessica Davis,Female,40,2022-04-25,Phoenix,Basic,40892.0,190.85,4,,False,False,False,False
+C0174,Joseph Brown,Female,38,2022-03-29,Phoenix,Platinum,131253.0,31.87,5,joseph.brown0174@example.com,False,False,False,False
+C0175,Susan Smith,Male,41,2023-07-10,Los Angeles,Silver,55206.5,45.31,2,susan.smith0175@example.com,False,True,False,False
+C0176,Elizabeth Miller,Female,51,2023-01-05,New York,Basic,42806.0,74.48,1,elizabeth.miller0176@example.com,False,False,False,False
+C0177,Joseph Miller,Male,18,2022-07-29,New York,Basic,43035.0,44.92,5,joseph.miller0177@example.com,False,False,False,False
+C0178,Patricia Brown,Male,50,2022-05-18,Phoenix,Silver,67388.0,115.38,5,patricia.brown0178@example.com,False,False,False,False
+C0179,Charles Garcia,Female,38,2023-02-16,Houston,Basic,40423.54,58.49,5,charles.garcia0179@example.com,False,True,False,False
+C0180,William Smith,Male,36,2023-04-09,Houston,Silver,51218.0,1486.92,2,william.smith0180@example.com,False,False,False,False
+C0181,Charles Gonzalez,Female,20,2022-06-24,Los Angeles,Gold,84546.0,69.83,4,charles.gonzalez0181@example.com,False,False,False,False
+C0182,Patricia Lee,Unknown,44,2021-02-04,Houston,Silver,67753.65,75.13,4,patricia.lee0182@example.com,False,False,False,False
+C0183,Elizabeth Wilson,Female,18,2021-04-23,New York,Basic,41440.43,128.29,4,elizabeth.wilson0183@example.com,False,False,False,False
+C0184,Susan Rodriguez,Female,46,2021-06-08,Houston,Basic,38244.0,87.81,5,susan.rodriguez0184@example.com,False,False,False,False
+C0185,Elizabeth Rodriguez,Female,20,2022-05-24,Chicago,Basic,44542.71,92.09,5,elizabeth.rodriguez0185@example.com,False,False,False,False
+C0186,David Miller,Male,39,2022-11-07,Los Angeles,Silver,62167.0,83.45,3,david.miller0186@example.com,False,False,False,False
+C0187,Patricia Williams,Male,37,2023-06-04,Houston,Gold,70954.0,58.45,1,patricia.williams0187@example.com,False,False,False,False
+C0188,Linda Lopez,Male,52,2021-09-13,Houston,Basic,41982.0,40.39,1,linda.lopez0188@example.com,False,False,False,False
+C0189,John Lopez,Male,36,2023-05-16,Chicago,Silver,64739.35,81.63,5,john.lopez0189@example.com,False,False,False,False
+C0190,Michael Smith,Female,30,2023-01-03,New York,Silver,70596.29,52.82,5,michael.smith0190@example.com,False,False,False,False
+C0191,Susan Rodriguez,Male,32,2021-02-26,New York,Basic,44456.0,217.65,1,susan.rodriguez0191@example.com,False,False,False,False
+C0192,Richard Garcia,Male,53,2022-01-22,Unknown,Basic,40265.0,1486.92,2,richard.garcia0192@example.com,False,False,False,False
+C0193,Richard Brown,Male,44,2021-11-29,Los Angeles,Basic,39676.0,103.85,2,richard.brown0193@example.com,False,False,False,False
+C0194,Linda Anderson,Male,33,2023-09-03,Los Angeles,Silver,59599.0,86.91,2,linda.anderson0194@example.com,False,False,False,False
+C0195,Karen Hernandez,Female,35,2023-10-11,Houston,Silver,54045.7,62.7,4,karen.hernandez0195@example.com,False,False,False,False
+C0196,Mary Gonzalez,Female,19,2023-06-21,Los Angeles,Gold,77133.46,68.15,3,mary.gonzalez0196@example.com,False,False,True,False
+C0197,Michael Anderson,Male,43,2022-08-04,Los Angeles,Gold,63099.0,57.32,3,michael.anderson0197@example.com,False,False,False,False
+C0198,Robert Walker,Female,18,2022-06-27,Houston,Gold,89591.89,71.59,3,robert.walker0198@example.com,False,False,False,False
+C0199,Michael Jackson,Female,47,2021-12-09,Chicago,Platinum,91187.0,78.31,4,michael.jackson0199@example.com,False,False,False,False
+C0200,Karen Gonzalez,Male,40,2023-05-01,Houston,Gold,74657.44,92.64,4,karen.gonzalez0200@example.com,False,True,False,False
+C0201,Linda Martin,Male,67,2021-04-05,Unknown,Gold,74657.44,127.09,1,linda.martin0201@example.com,False,True,False,False
+C0202,Charles Martinez,Male,25,2021-10-26,Chicago,Gold,97398.6,68.15,3,charles.martinez0202@example.com,False,False,True,True
+C0203,Elizabeth Walker,Male,37,2021-05-29,Unknown,Gold,70245.0,41.34,2,elizabeth.walker0203@example.com,False,False,False,False
+C0204,Susan Moore,Male,60,2022-06-28,Houston,Gold,67507.0,184.12,3,susan.moore0204@example.com,False,False,False,False
+C0205,Elizabeth Wilson,Male,52,2021-11-26,New York,Platinum,100911.52,114.4,3,elizabeth.wilson0205@example.com,False,False,False,True
+C0206,Jennifer Lee,Female,30,2021-08-06,New York,Silver,68686.0,50.73,5,jennifer.lee0206@example.com,False,False,False,False
+C0207,Jessica Hernandez,Male,41,2022-02-19,Houston,Silver,31798.0,61.86,4,jessica.hernandez0207@example.com,False,False,False,False
+C0208,Karen Anderson,Female,38,2023-08-05,Houston,Silver,55206.5,68.15,1,karen.anderson0208@example.com,False,True,True,False
+C0209,Jennifer Garcia,Male,41,2022-09-06,Phoenix,Gold,105727.0,68.18,1,jennifer.garcia0209@example.com,False,False,False,False
+C0210,Jessica Walker,Male,30,2023-06-25,Los Angeles,Silver,59875.0,92.84,3,jessica.walker0210@example.com,False,False,False,False
+C0211,Jennifer Gonzalez,Female,37,2023-10-03,Phoenix,Gold,62558.0,393.27,3,jennifer.gonzalez0211@example.com,False,False,False,False
+C0212,Joseph Moore,Female,19,2023-09-20,Los Angeles,Gold,74528.42,76.16,4,joseph.moore0212@example.com,False,False,False,False
+C0213,Jessica Martinez,Female,40,2022-01-22,Houston,Basic,111113.0,106.04,3,jessica.martinez0213@example.com,False,False,False,True
+C0214,David Martin,Male,43,2023-08-24,New York,Basic,45077.0,20.48,5,david.martin0214@example.com,False,False,False,False
+C0215,Joseph Johnson,Male,35,2023-09-28,Phoenix,Gold,95694.4,47.49,3,joseph.johnson0215@example.com,False,False,False,False
+C0216,Jennifer Williams,Male,19,2023-11-22,Los Angeles,Gold,79371.0,157.62,3,jennifer.williams0216@example.com,False,False,False,False
+C0217,Mary Hernandez,Male,50,2022-01-22,Unknown,Platinum,101093.0,88.38,1,mary.hernandez0217@example.com,False,False,False,False
+C0218,Mary Anderson,Female,42,2021-09-09,Los Angeles,Platinum,122986.89,3.09,5,mary.anderson0218@example.com,False,False,False,False
+C0219,David Jackson,Unknown,29,2022-10-05,Houston,Silver,49239.0,106.89,3,david.jackson0219@example.com,False,False,False,False
+C0220,Charles Rodriguez,Male,35,2023-10-23,Chicago,Silver,46475.0,255.37,2,,False,False,False,False
+C0221,Robert Gonzalez,Female,20,2023-09-18,New York,Basic,29440.55,16.49,2,robert.gonzalez0221@example.com,False,False,False,False
+C0222,Elizabeth Lopez,Male,38,2022-09-21,New York,Platinum,84175.38,193.17,2,elizabeth.lopez0222@example.com,True,False,False,False
+C0223,Joseph Walker,Male,32,2021-06-14,Houston,Basic,34621.0,9.58,1,joseph.walker0223@example.com,False,False,False,False
+C0224,John Wilson,Male,53,2022-04-10,New York,Gold,61749.87,128.59,5,john.wilson0224@example.com,False,False,False,False
+C0225,Joseph Rodriguez,Male,30,2023-02-25,Los Angeles,Gold,78524.0,66.28,5,joseph.rodriguez0225@example.com,False,False,False,False
+C0226,Michael Walker,Female,46,2022-09-09,Chicago,Silver,45105.0,12.87,5,michael.walker0226@example.com,False,False,False,False
+C0227,Thomas Williams,Female,32,2022-01-16,Los Angeles,Basic,21138.0,91.13,2,thomas.williams0227@example.com,False,False,False,False
+C0228,Barbara Walker,Female,41,2022-01-12,New York,Basic,33737.0,149.24,3,barbara.walker0228@example.com,False,False,False,False
+C0229,William Brown,Male,36,2021-03-07,Houston,Gold,69691.58,68.15,3,,False,False,True,False
+C0230,Patricia Garcia,Female,48,2021-11-14,Houston,Silver,50005.0,100.42,3,patricia.garcia0230@example.com,False,False,False,False
+C0231,Elizabeth Jackson,Female,32,,Houston,Basic,49117.0,49.99,3,elizabeth.jackson0231@example.com,False,False,False,False
+C0232,Sarah Anderson,Male,19,2021-09-23,Phoenix,Gold,68098.0,18.12,3,sarah.anderson0232@example.com,False,False,False,False
+C0233,James Walker,Female,21,2023-12-29,New York,Basic,45285.54,108.24,4,james.walker0233@example.com,False,False,False,False
+C0234,Jessica Anderson,Male,32,2021-04-01,Chicago,Gold,74786.45,226.97,1,jessica.anderson0234@example.com,False,False,False,False
+C0235,Elizabeth Gonzalez,Female,23,2022-10-10,Unknown,Basic,39746.0,147.04,1,elizabeth.gonzalez0235@example.com,False,False,False,False
+C0236,Joseph Miller,Female,43,,Phoenix,Basic,34988.0,16.58,5,joseph.miller0236@example.com,False,False,False,False
+C0237,Susan Smith,Male,32,2023-07-06,Chicago,Basic,39647.0,23.09,5,susan.smith0237@example.com,False,False,False,False
+C0238,David Williams,Male,66,2023-09-04,New York,Silver,48687.96,36.89,5,david.williams0238@example.com,False,False,False,False
+C0239,Michael Garcia,Male,38,2022-08-21,Houston,Silver,56402.7,21.87,2,michael.garcia0239@example.com,True,False,False,False
+C0240,Richard Smith,Female,40,2022-11-25,New York,Gold,74657.44,68.78,3,richard.smith0240@example.com,False,True,False,False
+C0241,Robert Hernandez,Male,24,2023-02-08,Los Angeles,Silver,47207.0,87.83,1,robert.hernandez0241@example.com,False,False,False,False
+C0242,Barbara Moore,Female,32,2022-07-28,Houston,Basic,45951.37,24.5,2,barbara.moore0242@example.com,False,False,False,False
+C0243,Mary Walker,Male,40,2021-07-23,Chicago,Basic,42561.0,68.15,4,mary.walker0243@example.com,False,False,True,False
+C0244,Richard Martinez,Male,18,2022-04-17,Houston,Basic,37311.62,101.57,2,richard.martinez0244@example.com,False,False,False,False
+C0245,Richard Martin,Female,41,2021-09-23,Chicago,Platinum,111122.0,45.44,3,richard.martin0245@example.com,False,True,False,False
+C0246,Mary Walker,Female,61,2022-05-26,Phoenix,Basic,39497.0,59.1,1,mary.walker0246@example.com,False,False,False,False
+C0247,Jessica Martin,Female,33,2022-11-08,Chicago,Platinum,95685.0,17.03,3,jessica.martin0247@example.com,False,False,False,False
+C0248,David Martinez,Male,41,2021-08-19,New York,Basic,40423.0,52.85,4,david.martinez0248@example.com,False,False,False,False
+C0249,Jessica Miller,Male,50,2021-10-02,New York,Basic,36274.0,67.03,3,jessica.miller0249@example.com,False,False,False,False
+C0250,James Walker,Male,38,2023-06-25,Houston,Basic,40423.54,75.05,3,james.walker0250@example.com,True,True,False,False
+C0251,Patricia Jones,Female,31,2022-02-20,New York,Basic,30263.0,86.94,5,patricia.jones0251@example.com,False,False,False,False
+C0252,Elizabeth Rodriguez,Unknown,18,2021-08-07,Unknown,Gold,70965.67,79.12,2,elizabeth.rodriguez0252@example.com,False,False,False,False
+C0253,Patricia Johnson,Male,46,2023-02-24,New York,Silver,59677.51,55.42,2,patricia.johnson0253@example.com,False,False,False,False
+C0254,Michael Moore,Female,37,2023-02-28,Los Angeles,Basic,35832.0,81.48,4,michael.moore0254@example.com,False,False,False,False
+C0255,Susan Gonzalez,Male,26,2023-06-28,Chicago,Silver,75795.85,134.48,3,susan.gonzalez0255@example.com,False,False,False,False
+C0256,Robert Johnson,Female,40,2023-04-16,New York,Silver,62306.91,62.37,5,robert.johnson0256@example.com,False,False,False,False
+C0257,Susan Jones,Female,31,2023-12-28,Chicago,Platinum,131521.45,83.29,1,susan.jones0257@example.com,False,False,False,False
+C0258,Robert Lopez,Female,32,2022-09-25,Phoenix,Platinum,123122.0,58.54,1,robert.lopez0258@example.com,False,False,False,False
+C0259,Patricia Hernandez,Male,45,2021-11-12,New York,Silver,70286.0,42.41,2,patricia.hernandez0259@example.com,False,False,False,False
+C0260,Barbara Jackson,Female,22,2023-08-08,New York,Gold,66146.0,96.16,3,barbara.jackson0260@example.com,False,False,False,False
+C0261,Jessica Garcia,Male,51,2021-10-19,Los Angeles,Gold,46192.0,45.21,5,jessica.garcia0261@example.com,False,False,False,False
+C0262,Patricia Lee,Female,21,2021-11-17,Phoenix,Silver,51319.0,87.38,3,patricia.lee0262@example.com,False,False,False,False
+C0263,Jennifer Rodriguez,Male,30,2023-07-01,Chicago,Gold,81280.0,68.02,3,jennifer.rodriguez0263@example.com,False,False,False,False
+C0264,Charles Jackson,Female,61,2023-08-28,Houston,Basic,40909.0,53.91,1,charles.jackson0264@example.com,False,False,False,False
+C0265,Karen Jones,Male,52,2022-01-09,New York,Gold,78099.07,53.0,3,karen.jones0265@example.com,False,False,False,False
+C0266,Barbara Smith,Male,39,2023-03-14,Houston,Platinum,131795.02,46.73,3,barbara.smith0266@example.com,False,False,False,False
+C0267,David Johnson,Female,27,2023-10-12,Unknown,Basic,42292.35,21.07,3,david.johnson0267@example.com,False,False,False,False
+C0268,Michael Davis,Female,32,2023-05-29,Houston,Gold,83987.77,87.18,3,michael.davis0268@example.com,False,False,False,True
+C0269,Richard Walker,Male,39,2021-01-06,New York,Platinum,94497.21,78.42,3,richard.walker0269@example.com,False,False,False,False
+C0270,Barbara Smith,Female,38,2023-01-02,Unknown,Basic,33428.0,120.88,1,,False,False,False,False
+C0271,Jennifer Davis,Male,37,2021-07-06,Los Angeles,Silver,68316.0,68.15,1,jennifer.davis0271@example.com,False,False,True,False
+C0272,James Williams,Male,38,2023-07-20,New York,Platinum,111664.88,251.33,1,james.williams0272@example.com,False,False,False,False
+C0273,Patricia Lee,Male,35,2021-03-15,Los Angeles,Platinum,99716.72,51.12,4,patricia.lee0273@example.com,False,False,False,False
+C0274,Karen Wilson,Male,21,2023-12-29,New York,Basic,36272.0,36.14,5,karen.wilson0274@example.com,False,False,False,False
+C0275,David Moore,Male,32,2021-07-15,New York,Basic,36105.26,33.26,5,david.moore0275@example.com,False,False,False,False
+C0276,Elizabeth Anderson,Male,49,2022-04-08,Chicago,Silver,49151.0,19.81,2,elizabeth.anderson0276@example.com,False,False,False,False
+C0277,Elizabeth Wilson,Male,22,2021-09-15,Los Angeles,Basic,32301.0,194.97,1,elizabeth.wilson0277@example.com,False,False,False,False
+C0278,Jessica Moore,Male,36,2023-06-15,Los Angeles,Basic,30997.0,174.12,4,jessica.moore0278@example.com,False,False,False,False
+C0279,Mary Smith,Male,28,2022-03-09,Phoenix,Basic,38830.0,101.55,1,,False,False,False,False
+C0280,Mary Martin,Female,39,2023-03-31,New York,Basic,36442.0,35.61,4,mary.martin0280@example.com,False,False,False,False
+C0281,Jennifer Anderson,Female,33,2021-03-15,Los Angeles,Silver,64134.06,236.96,2,jennifer.anderson0281@example.com,False,False,False,False
+C0282,Elizabeth Anderson,Male,56,2022-05-14,New York,Silver,57418.0,68.15,5,elizabeth.anderson0282@example.com,False,False,True,False
+C0283,Susan Davis,Male,44,2023-09-30,Chicago,Silver,57189.0,55.24,4,susan.davis0283@example.com,False,False,False,False
+C0284,Elizabeth Jackson,Female,22,,Los Angeles,Gold,66640.0,182.38,3,,False,False,False,True
+C0285,David Davis,Female,46,2021-08-18,New York,Silver,54001.52,105.77,3,david.davis0285@example.com,False,False,False,False
+C0286,Charles Smith,Female,29,,New York,Basic,42166.01,311.3,5,charles.smith0286@example.com,False,False,False,False
+C0287,Patricia Lee,Female,31,2022-03-27,Phoenix,Basic,44297.17,79.37,3,patricia.lee0287@example.com,False,False,False,False
+C0288,Barbara Jones,Female,42,2022-09-15,New York,Basic,39437.0,68.15,4,barbara.jones0288@example.com,False,False,True,False
+C0289,William Williams,Female,32,2022-08-15,Houston,Basic,46474.74,43.46,2,william.williams0289@example.com,False,False,False,False
+C0290,Elizabeth Gonzalez,Male,49,2021-04-27,Phoenix,Basic,40423.54,18.3,3,elizabeth.gonzalez0290@example.com,False,True,False,False
+C0291,Thomas Jones,Unknown,29,2023-04-19,Chicago,Basic,44757.0,54.87,5,thomas.jones0291@example.com,False,False,False,False
+C0292,Jennifer Martin,Male,31,2021-09-06,Los Angeles,Basic,37060.89,148.59,2,jennifer.martin0292@example.com,False,False,False,False
+C0293,Karen Rodriguez,Male,30,,Houston,Silver,40046.0,101.41,1,karen.rodriguez0293@example.com,False,False,False,False
+C0294,Michael Smith,Female,31,2023-07-14,Phoenix,Silver,57214.0,67.64,2,michael.smith0294@example.com,False,False,False,False
+C0295,William Walker,Female,51,2023-01-29,New York,Platinum,121968.0,33.23,2,william.walker0295@example.com,False,False,False,False
+C0296,William Hernandez,Female,46,2022-03-13,Phoenix,Gold,81473.0,78.16,3,,False,False,False,False
+C0297,Thomas Garcia,Male,59,2023-10-01,Phoenix,Silver,58483.0,135.5,1,,False,False,False,False
+C0298,David Wilson,Male,65,2022-03-10,New York,Basic,37908.0,90.15,1,david.wilson0298@example.com,False,False,False,False
+C0299,Jennifer Hernandez,Male,26,2022-09-15,New York,Silver,48344.34,74.94,2,jennifer.hernandez0299@example.com,False,False,False,False
+C0300,James Smith,Female,39,2021-09-28,Houston,Basic,43310.0,38.17,3,james.smith0300@example.com,False,False,False,False
+C0301,Linda Moore,Male,24,2021-07-21,New York,Silver,58518.0,122.37,1,linda.moore0301@example.com,False,False,False,False
+C0302,Thomas Rodriguez,Male,29,2022-06-25,Houston,Basic,36635.0,7.45,2,thomas.rodriguez0302@example.com,False,False,False,False
+C0303,James Wilson,Female,30,2022-09-12,New York,Silver,64153.0,87.18,2,james.wilson0303@example.com,False,False,False,False
+C0304,Sarah Martin,Female,25,,Houston,Basic,34703.0,403.12,3,sarah.martin0304@example.com,False,False,False,True
+C0305,William Gonzalez,Female,25,2022-03-06,Los Angeles,Silver,50186.0,23.2,3,william.gonzalez0305@example.com,False,False,False,True
+C0306,Robert Wilson,Male,36,2023-09-12,New York,Gold,74657.44,56.32,2,robert.wilson0306@example.com,False,True,False,False
+C0307,Michael Garcia,Male,23,2022-10-31,New York,Gold,84772.0,66.32,1,michael.garcia0307@example.com,False,False,False,False
+C0308,Barbara Jones,Male,48,2021-03-19,New York,Silver,52046.42,48.24,4,barbara.jones0308@example.com,False,False,False,False
+C0309,Michael Rodriguez,Male,27,2023-03-25,Chicago,Silver,55206.5,137.75,1,michael.rodriguez0309@example.com,False,True,False,False
+C0311,Susan Hernandez,Male,33,2022-03-05,Phoenix,Gold,44112.0,74.19,4,susan.hernandez0311@example.com,False,False,False,False
+C0312,Susan Miller,Male,39,2022-05-30,Houston,Silver,47522.0,116.52,5,susan.miller0312@example.com,False,False,False,False
+C0313,Robert Moore,Female,22,2021-11-28,Los Angeles,Basic,39694.92,67.47,3,robert.moore0313@example.com,False,False,False,False
+C0314,Jennifer Martin,Male,38,2022-11-07,Phoenix,Basic,37860.0,617.64,3,jennifer.martin0314@example.com,True,False,False,False
+C0315,John Lee,Male,51,2022-09-16,Houston,Platinum,114077.0,74.14,3,john.lee0315@example.com,False,False,False,True
+C0316,Susan Garcia,Male,42,2022-05-08,Houston,Silver,64318.23,76.45,5,susan.garcia0316@example.com,False,False,False,False
+C0317,Joseph Anderson,Male,22,2021-11-10,New York,Silver,52347.0,20.14,2,joseph.anderson0317@example.com,False,False,False,False
+C0318,Joseph Lopez,Male,38,2022-03-15,Houston,Silver,46274.35,45.59,4,joseph.lopez0318@example.com,True,False,False,False
+C0319,Charles Rodriguez,Female,25,2022-07-02,Chicago,Silver,57680.0,148.88,3,charles.rodriguez0319@example.com,False,False,False,False
+C0320,Jessica Davis,Unknown,38,2022-06-04,Phoenix,Silver,52305.0,26.18,1,jessica.davis0320@example.com,True,False,False,False
+C0321,Michael Williams,Male,48,2021-12-07,Unknown,Basic,39064.0,14.73,4,michael.williams0321@example.com,False,False,False,False
+C0322,Robert Garcia,Male,39,2022-10-03,Houston,Silver,52593.0,68.21,5,robert.garcia0322@example.com,False,False,False,False
+C0323,Richard Hernandez,Male,18,2021-09-07,Los Angeles,Silver,73495.0,174.08,1,richard.hernandez0323@example.com,False,False,False,False
+C0324,Charles Martin,Unknown,26,2022-07-06,New York,Basic,26556.0,68.69,1,charles.martin0324@example.com,False,False,False,False
+C0325,Karen Martin,Female,46,2021-05-14,New York,Gold,70631.0,52.71,3,karen.martin0325@example.com,False,False,False,True
+C0326,John Brown,Female,53,2022-06-04,Phoenix,Basic,40423.54,18.16,3,,False,True,False,False
+C0327,John Wilson,Male,51,2023-05-13,Houston,Silver,48556.0,91.52,2,john.wilson0327@example.com,False,False,False,False
+C0328,James Johnson,Male,19,2023-06-19,Los Angeles,Silver,62424.0,105.94,4,james.johnson0328@example.com,False,False,False,False
+C0329,Robert Wilson,Male,42,,Houston,Silver,61709.0,19.16,3,robert.wilson0329@example.com,False,False,False,True
+C0330,Barbara Miller,Male,50,2023-04-01,New York,Silver,54606.0,147.55,3,barbara.miller0330@example.com,False,False,False,True
+C0331,William Rodriguez,Male,18,2021-03-14,New York,Platinum,111122.0,113.98,2,william.rodriguez0331@example.com,False,True,False,False
+C0332,Linda Anderson,Female,38,2022-01-11,Chicago,Silver,54076.36,147.32,3,linda.anderson0332@example.com,False,False,False,False
+C0333,Michael Rodriguez,Male,41,2022-12-21,Houston,Gold,73821.15,100.33,1,michael.rodriguez0333@example.com,False,False,False,False
+C0334,Thomas Jackson,Female,38,2023-05-31,Phoenix,Gold,74118.0,105.38,2,thomas.jackson0334@example.com,True,False,False,False
+C0335,Elizabeth Hernandez,Female,18,2022-10-04,Houston,Basic,38872.01,96.02,2,elizabeth.hernandez0335@example.com,False,False,False,False
+C0336,Thomas Walker,Female,34,2023-07-29,Los Angeles,Basic,41515.0,68.15,1,thomas.walker0336@example.com,False,False,True,False
+C0337,Karen Gonzalez,Unknown,34,2021-10-28,Phoenix,Silver,61214.0,68.15,4,karen.gonzalez0337@example.com,False,False,True,False
+C0338,Michael Garcia,Female,36,2021-06-18,Chicago,Basic,32618.0,23.32,3,michael.garcia0338@example.com,False,False,False,True
+C0339,John Moore,Male,38,2021-04-06,Phoenix,Basic,33696.0,39.84,5,john.moore0339@example.com,True,False,False,False
+C0340,Karen Rodriguez,Male,33,2022-10-03,New York,Basic,29509.0,60.89,3,karen.rodriguez0340@example.com,False,False,False,True
+C0341,Richard Hernandez,Male,38,2023-01-02,New York,Silver,62147.78,87.5,3,richard.hernandez0341@example.com,False,False,False,True
+C0342,Jennifer Williams,Male,43,2021-11-10,New York,Basic,41502.0,83.7,1,jennifer.williams0342@example.com,False,False,False,False
+C0343,Richard Williams,Female,34,2023-05-13,Phoenix,Gold,74657.44,145.76,2,richard.williams0343@example.com,False,True,False,False
+C0344,William Lopez,Female,33,2023-03-25,New York,Silver,43207.0,149.0,4,william.lopez0344@example.com,False,False,False,False
+C0345,Charles Brown,Female,39,2022-02-01,Phoenix,Gold,95081.0,36.21,1,charles.brown0345@example.com,False,False,False,False
+C0346,Jennifer Walker,Male,18,2021-09-20,Houston,Basic,36347.0,78.81,3,jennifer.walker0346@example.com,False,False,False,False
+C0347,Karen Martin,Male,38,2023-03-28,New York,Silver,56388.0,36.84,4,karen.martin0347@example.com,True,False,False,False
+C0348,Charles Anderson,Female,38,2023-01-09,Phoenix,Basic,45126.31,58.45,3,charles.anderson0348@example.com,False,False,False,False
+C0349,Patricia Anderson,Male,38,2021-07-07,New York,Silver,55206.5,83.53,3,patricia.anderson0349@example.com,False,True,False,True
+C0350,Patricia Lopez,Female,50,2021-10-08,New York,Basic,36722.0,6.13,4,patricia.lopez0350@example.com,False,False,False,False
+C0351,William Johnson,Female,18,2022-06-19,Chicago,Platinum,112956.0,360.64,1,william.johnson0351@example.com,False,False,False,False
+C0352,James Davis,Female,18,2022-07-17,Los Angeles,Basic,57145.0,99.14,1,james.davis0352@example.com,False,False,False,False
+C0353,Jennifer Martinez,Female,41,2021-07-02,Los Angeles,Silver,57484.0,43.95,3,jennifer.martinez0353@example.com,False,False,False,True
+C0354,David Lee,Male,38,2023-11-10,New York,Basic,49638.0,257.02,2,david.lee0354@example.com,False,False,False,False
+C0355,Karen Jones,Male,40,2022-03-04,Houston,Silver,64947.0,52.29,1,karen.jones0355@example.com,False,False,False,False
+C0356,Karen Martinez,Unknown,32,2022-02-24,New York,Silver,58036.0,73.17,4,karen.martinez0356@example.com,False,False,False,False
+C0357,Patricia Miller,Male,46,2021-03-08,Los Angeles,Basic,34064.83,47.42,3,patricia.miller0357@example.com,False,False,False,False
+C0358,Sarah Williams,Male,49,2023-08-22,Chicago,Basic,46359.0,211.96,5,sarah.williams0358@example.com,False,False,False,False
+C0359,Mary Williams,Female,44,2021-09-16,Chicago,Basic,31011.0,61.96,3,mary.williams0359@example.com,False,False,False,False
+C0360,Joseph Davis,Male,35,2023-12-22,Houston,Basic,49605.25,74.04,3,joseph.davis0360@example.com,False,False,False,False
+C0361,Thomas Johnson,Female,18,2022-06-30,Los Angeles,Platinum,113300.09,154.88,3,thomas.johnson0361@example.com,False,False,False,True
+C0362,Sarah Johnson,Female,47,,Houston,Silver,33135.66,100.44,1,sarah.johnson0362@example.com,False,False,False,False
+C0363,John Davis,Female,38,2021-07-17,Houston,Basic,40423.54,64.2,2,john.davis0363@example.com,True,True,False,False
+C0364,Sarah Jones,Male,46,2021-07-02,Los Angeles,Platinum,120790.14,145.08,4,sarah.jones0364@example.com,False,False,False,False
+C0365,Robert Lopez,Female,27,,Los Angeles,Basic,38578.0,394.23,2,robert.lopez0365@example.com,False,False,False,False
+C0366,William Smith,Male,46,2023-06-21,Chicago,Silver,60898.8,83.28,5,william.smith0366@example.com,False,False,False,False
+C0367,Elizabeth Miller,Male,48,2022-08-21,Chicago,Gold,74657.44,72.37,2,elizabeth.miller0367@example.com,False,True,False,False
+C0368,Michael Martinez,Male,57,2021-02-05,New York,Platinum,88451.29,75.15,3,michael.martinez0368@example.com,False,False,False,False
+C0369,James Walker,Unknown,38,2023-11-05,Chicago,Gold,74196.0,166.88,3,james.walker0369@example.com,True,False,False,True
+C0370,Jessica Gonzalez,Male,35,2022-03-09,New York,Silver,55260.0,43.84,2,jessica.gonzalez0370@example.com,False,False,False,False
+C0371,Michael Martin,Unknown,47,2023-10-27,Chicago,Platinum,111122.0,54.88,5,michael.martin0371@example.com,False,True,False,False
+C0372,Susan Miller,Female,39,2023-08-16,Phoenix,Basic,47364.0,22.73,1,susan.miller0372@example.com,False,False,False,False
+C0373,David Rodriguez,Male,38,,Chicago,Platinum,95972.0,29.12,2,david.rodriguez0373@example.com,True,False,False,False
+C0374,Linda Rodriguez,Male,43,2023-01-28,Houston,Gold,74657.44,46.41,3,linda.rodriguez0374@example.com,False,True,False,False
+C0375,Sarah Martin,Female,45,2023-01-11,Los Angeles,Platinum,111122.0,64.13,3,sarah.martin0375@example.com,False,False,False,False
+C0376,Mary Walker,Female,39,2022-08-10,Phoenix,Basic,30660.0,230.06,5,mary.walker0376@example.com,False,False,False,False
+C0377,Joseph Walker,Female,41,2021-01-28,Phoenix,Basic,32086.0,68.15,5,joseph.walker0377@example.com,False,False,True,False
+C0378,Joseph Moore,Male,35,2022-03-03,Phoenix,Silver,55098.27,35.22,4,joseph.moore0378@example.com,False,False,False,False
+C0379,Linda Hernandez,Female,56,2023-03-15,Houston,Silver,71344.9,40.06,3,linda.hernandez0379@example.com,False,False,False,True
+C0380,Jennifer Hernandez,Female,27,2023-06-13,Houston,Silver,59779.0,174.57,2,jennifer.hernandez0380@example.com,False,False,False,False
+C0381,James Walker,Male,38,2022-09-08,Chicago,Platinum,81527.03,146.73,5,james.walker0381@example.com,True,False,False,False
+C0382,Charles Garcia,Male,38,2023-02-20,Phoenix,Basic,29338.0,68.01,4,charles.garcia0382@example.com,False,False,False,False
+C0383,Charles Miller,Female,49,2021-01-24,Phoenix,Basic,44398.0,48.92,1,charles.miller0383@example.com,False,False,False,False
+C0384,John Martin,Male,20,2022-05-31,Chicago,Silver,54206.0,146.56,3,john.martin0384@example.com,False,False,False,True
+C0385,James Davis,Male,22,2022-07-13,New York,Basic,46848.0,33.27,2,james.davis0385@example.com,False,False,False,False
+C0386,Robert Jones,Female,18,2023-09-09,New York,Basic,40423.54,87.74,3,,False,True,False,True
+C0387,Mary Lopez,Female,38,2021-12-09,Los Angeles,Basic,42101.27,327.29,3,mary.lopez0387@example.com,False,False,False,False
+C0388,Thomas Miller,Female,25,2021-09-10,New York,Gold,84519.0,77.0,5,thomas.miller0388@example.com,False,False,False,False
+C0389,Sarah Martin,Female,33,2022-01-23,Los Angeles,Gold,69966.0,38.75,2,sarah.martin0389@example.com,False,False,False,False
+C0390,Patricia Lee,Female,46,,Unknown,Basic,40423.54,88.88,2,patricia.lee0390@example.com,False,True,False,False
+C0391,Joseph Miller,Male,30,2022-09-07,Phoenix,Basic,40151.58,47.99,1,joseph.miller0391@example.com,False,False,False,False
+C0392,Patricia Hernandez,Male,41,2022-12-09,New York,Silver,59477.0,25.13,2,patricia.hernandez0392@example.com,False,False,False,False
+C0393,Linda Walker,Female,34,2023-06-01,Houston,Gold,74839.0,108.93,1,,False,False,False,False
+C0394,Barbara Anderson,Male,46,2023-12-06,Los Angeles,Gold,151456.71,145.84,3,barbara.anderson0394@example.com,False,False,False,False
+C0395,Joseph Jones,Male,44,2021-03-22,New York,Silver,51189.0,53.64,5,joseph.jones0395@example.com,False,False,False,False
+C0396,Sarah Lopez,Female,30,2021-09-29,Houston,Gold,60055.55,68.15,3,sarah.lopez0396@example.com,False,False,True,False
+C0397,James Gonzalez,Female,36,2021-11-27,Phoenix,Silver,55206.5,34.02,5,james.gonzalez0397@example.com,False,True,False,False
+C0398,Patricia Wilson,Unknown,51,2021-10-02,Unknown,Silver,50012.0,60.04,3,patricia.wilson0398@example.com,False,False,False,True
+C0399,Jennifer Smith,Male,43,2023-06-30,Phoenix,Gold,68605.0,44.99,1,jennifer.smith0399@example.com,False,False,False,False
+C0400,Michael Garcia,Female,21,2021-06-03,Chicago,Basic,39605.18,32.86,3,michael.garcia0400@example.com,False,False,False,False
+C0401,Karen Martin,Male,46,2021-02-02,Houston,Basic,40403.09,250.77,3,karen.martin0401@example.com,False,False,False,False
+C0402,Jessica Jones,Unknown,25,2023-08-05,New York,Basic,37680.0,92.44,2,jessica.jones0402@example.com,False,False,False,False
+C0403,Michael Garcia,Female,55,2023-11-24,Phoenix,Silver,54856.0,99.55,5,michael.garcia0403@example.com,False,False,False,False
+C0404,Karen Miller,Female,50,2021-09-07,Houston,Silver,54671.96,123.76,2,karen.miller0404@example.com,False,False,False,False
+C0405,Elizabeth Brown,Male,41,2022-01-02,Unknown,Silver,56442.0,114.4,1,elizabeth.brown0405@example.com,False,False,False,False
+C0406,William Brown,Female,38,2022-07-08,Los Angeles,Silver,35551.0,49.94,3,william.brown0406@example.com,True,False,False,False
+C0407,David Miller,Male,35,2022-08-02,Houston,Basic,51285.0,80.7,2,david.miller0407@example.com,False,False,False,False
+C0408,Robert Martin,Female,46,2023-12-26,New York,Gold,73343.01,55.24,2,robert.martin0408@example.com,False,False,False,False
+C0409,Charles Smith,Male,34,2022-03-21,Phoenix,Basic,43484.0,90.64,3,charles.smith0409@example.com,False,False,False,False
+C0410,James Garcia,Male,41,2021-01-14,Los Angeles,Platinum,87261.33,84.71,4,james.garcia0410@example.com,False,False,False,False
+C0411,Patricia Johnson,Female,48,2022-04-11,New York,Basic,37174.0,51.02,2,patricia.johnson0411@example.com,False,False,False,False
+C0412,John Lopez,Male,31,2022-09-05,Los Angeles,Silver,49453.0,26.3,2,john.lopez0412@example.com,False,False,False,False
+C0413,Jennifer Garcia,Female,31,2022-07-23,Phoenix,Silver,67125.0,73.87,1,jennifer.garcia0413@example.com,False,False,False,False
+C0414,Robert Moore,Female,24,2022-07-18,Los Angeles,Gold,68410.0,57.8,2,robert.moore0414@example.com,False,False,False,False
+C0415,James Lopez,Male,25,2023-10-12,Chicago,Basic,44548.0,17.76,3,james.lopez0415@example.com,False,False,False,False
+C0416,Susan Moore,Male,18,2023-06-08,Phoenix,Platinum,99268.06,95.14,4,susan.moore0416@example.com,False,False,False,False
+C0417,Karen Gonzalez,Female,47,2021-10-04,New York,Silver,51265.89,131.07,2,,False,False,False,False
+C0418,Robert Rodriguez,Male,60,2022-01-26,Houston,Silver,52974.21,391.45,1,robert.rodriguez0418@example.com,False,False,False,False
+C0419,Jennifer Martin,Male,55,2023-01-05,Los Angeles,Silver,55206.5,50.71,3,jennifer.martin0419@example.com,False,True,False,False
+C0420,William Martinez,Male,38,2022-03-28,Houston,Basic,28660.88,45.74,4,william.martinez0420@example.com,True,False,False,False
+C0421,Charles Lee,Male,47,2022-04-17,New York,Silver,55206.5,30.67,1,charles.lee0421@example.com,False,True,False,False
+C0422,Susan Walker,Female,55,2021-07-04,New York,Basic,28316.17,77.17,3,susan.walker0422@example.com,False,False,False,False
+C0423,Jessica Lopez,Male,33,,Houston,Basic,33475.0,76.83,1,jessica.lopez0423@example.com,False,False,False,False
+C0424,Barbara Wilson,Female,39,2023-03-26,Phoenix,Silver,48304.0,37.79,3,barbara.wilson0424@example.com,False,False,False,False
+C0425,David Garcia,Male,18,2023-07-17,Phoenix,Silver,41681.0,59.0,4,david.garcia0425@example.com,False,False,False,False
+C0426,Patricia Jackson,Female,41,2023-05-14,Houston,Basic,35595.11,16.69,4,patricia.jackson0426@example.com,False,False,False,False
+C0427,Sarah Wilson,Male,25,2021-12-05,Chicago,Basic,27912.0,127.54,4,sarah.wilson0427@example.com,False,False,False,False
+C0428,Thomas Lee,Male,40,2021-05-31,New York,Basic,33892.0,38.88,4,thomas.lee0428@example.com,False,False,False,False
+C0429,James Garcia,Female,19,2021-06-25,Los Angeles,Basic,47203.0,65.09,2,james.garcia0429@example.com,False,False,False,False
+C0430,Joseph Moore,Male,45,2022-03-09,Houston,Silver,58329.6,24.56,5,joseph.moore0430@example.com,False,False,False,False
+C0431,Mary Martinez,Male,50,2022-07-24,Los Angeles,Basic,41125.0,44.36,2,mary.martinez0431@example.com,False,False,False,False
+C0432,Joseph Brown,Female,29,2023-09-10,Chicago,Gold,63718.74,54.83,2,joseph.brown0432@example.com,False,False,False,False
+C0433,Thomas Brown,Male,24,2023-09-16,New York,Basic,30783.49,66.16,4,thomas.brown0433@example.com,False,False,False,False
+C0434,Robert Lopez,Male,18,2021-01-03,Chicago,Basic,33165.06,93.3,2,robert.lopez0434@example.com,False,False,False,False
+C0435,David Miller,Unknown,35,2023-02-18,Los Angeles,Gold,74514.0,182.61,1,david.miller0435@example.com,False,False,False,False
+C0436,Robert Williams,Female,31,2021-11-25,New York,Basic,45209.0,111.37,4,robert.williams0436@example.com,False,False,False,False
+C0437,Barbara Rodriguez,Female,19,2021-08-06,New York,Silver,62445.0,130.78,4,barbara.rodriguez0437@example.com,False,False,False,False
+C0438,Charles Wilson,Female,43,2022-09-03,Chicago,Platinum,111122.0,183.51,3,charles.wilson0438@example.com,False,True,False,False
+C0439,Mary Miller,Female,33,2021-02-07,Los Angeles,Platinum,97830.0,99.36,3,mary.miller0439@example.com,False,False,False,True
+C0440,Linda Walker,Male,25,2022-01-03,New York,Gold,75276.0,64.99,4,linda.walker0440@example.com,False,False,False,False
+C0441,Karen Moore,Male,31,2022-08-31,Chicago,Basic,38071.94,135.15,1,karen.moore0441@example.com,False,False,False,False
+C0442,Michael Hernandez,Male,51,2021-10-27,New York,Silver,55206.5,141.33,3,michael.hernandez0442@example.com,False,True,False,False
+C0443,Robert Lee,Male,45,2022-10-15,New York,Platinum,143613.0,105.0,3,robert.lee0443@example.com,False,False,False,False
+C0444,Elizabeth Rodriguez,Male,36,2022-05-22,New York,Platinum,80927.0,24.09,4,,False,False,False,False
+C0445,William Williams,Female,45,2023-05-30,Unknown,Basic,38591.94,37.0,5,william.williams0445@example.com,False,False,False,False
+C0446,Susan Smith,Female,24,2021-07-19,Phoenix,Basic,47270.49,55.01,1,susan.smith0446@example.com,False,False,False,False
+C0447,Michael Lee,Female,38,2021-03-04,Los Angeles,Basic,31205.0,115.09,1,,False,False,False,False
+C0448,Karen Walker,Female,40,2022-08-06,Los Angeles,Basic,36137.52,65.7,3,karen.walker0448@example.com,False,False,False,False
+C0449,William Anderson,Female,32,2021-10-10,Los Angeles,Silver,50635.43,147.79,5,william.anderson0449@example.com,False,False,False,False
+C0450,Jennifer Williams,Male,43,2023-02-17,Los Angeles,Basic,38660.0,167.45,1,jennifer.williams0450@example.com,False,False,False,False
+C0451,Karen Garcia,Female,29,2021-04-13,Houston,Basic,30424.26,68.15,3,karen.garcia0451@example.com,False,False,True,False
+C0452,Charles Smith,Female,44,2022-09-25,Los Angeles,Basic,43571.72,155.07,3,charles.smith0452@example.com,False,False,False,False
+C0453,Elizabeth Johnson,Male,45,2023-12-25,Houston,Silver,60496.87,32.27,2,elizabeth.johnson0453@example.com,False,False,False,False
+C0454,James Jones,Male,18,2021-04-13,Phoenix,Basic,43050.0,93.49,4,james.jones0454@example.com,False,False,False,False
+C0455,Barbara Lopez,Female,52,2021-11-29,Phoenix,Silver,47819.0,43.59,2,barbara.lopez0455@example.com,False,False,False,False
+C0456,Barbara Johnson,Male,18,2023-07-18,Chicago,Basic,40519.06,21.02,3,barbara.johnson0456@example.com,False,False,False,False
+C0457,Robert Walker,Female,31,2022-08-10,Houston,Platinum,95159.0,54.53,5,robert.walker0457@example.com,False,False,False,False
+C0458,Richard Martinez,Female,50,2021-07-12,Phoenix,Basic,151456.71,168.56,2,richard.martinez0458@example.com,False,False,False,False
+C0459,Thomas Garcia,Male,34,2021-08-23,Houston,Silver,55206.5,92.07,1,thomas.garcia0459@example.com,False,True,False,False
+C0460,Robert Hernandez,Male,20,2023-04-22,Los Angeles,Basic,40574.0,273.82,5,robert.hernandez0460@example.com,False,False,False,False
+C0461,Joseph Moore,Male,25,2023-08-05,New York,Basic,32875.0,75.49,2,joseph.moore0461@example.com,False,False,False,False
+C0462,Robert Miller,Male,50,2022-02-01,New York,Basic,40423.54,369.98,4,,False,True,False,False
+C0463,Joseph Smith,Male,38,2022-06-06,Phoenix,Basic,31889.0,75.51,4,joseph.smith0463@example.com,True,False,False,False
+C0464,David Johnson,Female,52,2023-05-12,Chicago,Basic,32805.94,67.74,3,david.johnson0464@example.com,False,False,False,False
+C0465,James Martin,Male,37,2021-07-14,Los Angeles,Silver,46410.73,27.23,1,james.martin0465@example.com,False,False,False,False
+C0466,Karen Williams,Male,24,2021-08-15,Los Angeles,Silver,51334.0,145.1,5,karen.williams0466@example.com,False,False,False,False
+C0467,Patricia Gonzalez,Male,31,2023-05-02,Los Angeles,Basic,45621.81,46.92,4,patricia.gonzalez0467@example.com,False,False,False,False
+C0468,Barbara Davis,Female,26,2021-07-25,Phoenix,Silver,59772.0,42.4,3,barbara.davis0468@example.com,False,False,False,True
+C0469,Patricia Moore,Male,48,2023-04-28,Houston,Silver,59315.0,163.51,5,patricia.moore0469@example.com,False,False,False,False
+C0470,Charles Johnson,Male,47,2022-07-01,Phoenix,Basic,33406.0,68.15,4,charles.johnson0470@example.com,False,False,True,False
+C0471,Joseph Martin,Female,18,2023-12-26,Los Angeles,Basic,36752.0,147.29,4,joseph.martin0471@example.com,False,False,False,False
+C0472,Thomas Wilson,Male,33,2021-02-06,Chicago,Basic,41632.0,51.75,1,thomas.wilson0472@example.com,False,False,False,False
+C0473,David Rodriguez,Male,38,2023-11-07,New York,Basic,36230.0,64.35,4,david.rodriguez0473@example.com,True,False,False,False
+C0474,Elizabeth Jones,Male,38,2021-09-05,Phoenix,Silver,52703.0,63.95,2,elizabeth.jones0474@example.com,True,False,False,False
+C0475,Richard Walker,Male,22,2021-02-08,Chicago,Platinum,111122.0,115.33,1,,False,True,False,False
+C0476,Jessica Miller,Male,57,2023-03-08,Chicago,Platinum,104245.0,197.85,3,jessica.miller0476@example.com,False,False,False,True
+C0477,Thomas Martinez,Female,38,2022-08-09,Chicago,Platinum,113730.0,86.29,1,thomas.martinez0477@example.com,False,False,False,False
+C0478,James Davis,Male,24,2023-07-11,Unknown,Silver,68140.01,265.71,3,james.davis0478@example.com,False,False,False,True
+C0479,Susan Jones,Male,30,2021-04-30,Phoenix,Basic,38968.85,124.97,4,,False,False,False,False
+C0480,Robert Rodriguez,Male,28,2021-03-30,Chicago,Basic,40423.54,56.58,3,robert.rodriguez0480@example.com,False,True,False,True
+C0481,Jennifer Brown,Female,38,2022-09-16,Houston,Basic,43356.0,119.12,2,jennifer.brown0481@example.com,True,False,False,False
+C0482,Thomas Smith,Female,39,2023-08-29,New York,Basic,31197.0,220.12,1,thomas.smith0482@example.com,False,False,False,False
+C0483,Jennifer Garcia,Male,23,2022-03-23,Los Angeles,Basic,33387.18,270.1,4,jennifer.garcia0483@example.com,False,False,False,False
+C0484,Jessica Williams,Male,18,2023-05-28,Phoenix,Silver,48122.83,153.06,4,jessica.williams0484@example.com,False,False,False,False
+C0485,Elizabeth Rodriguez,Male,33,2023-09-24,New York,Basic,34871.0,67.9,3,elizabeth.rodriguez0485@example.com,False,False,False,False
+C0486,John Martin,Male,38,2023-08-15,Unknown,Basic,39458.0,57.3,3,john.martin0486@example.com,True,False,False,True
+C0487,Michael Brown,Male,29,2022-07-14,Phoenix,Gold,81915.0,99.81,1,michael.brown0487@example.com,False,False,False,False
+C0488,William Smith,Male,27,2023-02-08,Los Angeles,Basic,47530.95,215.25,1,william.smith0488@example.com,False,False,False,False
+C0489,Jessica Williams,Female,28,2022-08-02,Los Angeles,Gold,78467.0,90.35,1,,False,False,False,False
+C0490,Richard Hernandez,Male,62,2023-01-12,Chicago,Basic,37326.0,68.15,3,richard.hernandez0490@example.com,False,False,True,True
+C0491,Charles Garcia,Male,39,2022-09-16,New York,Silver,55206.5,69.13,2,,False,True,False,False
+C0492,Sarah Martinez,Male,41,2022-08-01,New York,Basic,40423.54,53.01,4,sarah.martinez0492@example.com,False,False,False,False
+C0493,Jessica Smith,Female,18,2022-04-26,New York,Silver,55206.5,59.53,5,jessica.smith0493@example.com,False,True,False,False
+C0494,Richard Miller,Female,38,2022-12-20,New York,Basic,40423.54,73.32,5,richard.miller0494@example.com,True,True,False,False
+C0495,Jennifer Rodriguez,Male,41,2023-04-07,New York,Basic,52637.44,222.0,2,jennifer.rodriguez0495@example.com,False,False,False,False
+C0496,David Rodriguez,Male,26,2023-10-09,Houston,Silver,65234.92,68.15,3,david.rodriguez0496@example.com,False,False,True,False
+C0497,Robert Lopez,Female,49,2022-11-06,Los Angeles,Basic,44710.0,69.19,3,robert.lopez0497@example.com,False,False,False,False
+C0498,Linda Moore,Female,24,2021-04-21,New York,Basic,34228.0,36.39,1,linda.moore0498@example.com,False,False,False,False
+C0499,Charles Martinez,Male,35,2022-10-09,New York,Basic,101535.59,110.13,3,charles.martinez0499@example.com,False,False,False,True
+C0500,David Jackson,Female,31,2021-12-14,Chicago,Basic,39431.0,173.59,3,david.jackson0500@example.com,False,False,False,False
+C0501,Robert Hernandez,Female,40,2021-01-30,Phoenix,Silver,48602.89,207.92,2,robert.hernandez0501@example.com,False,False,False,False
+C0502,Susan Garcia,Male,30,2021-03-21,Los Angeles,Silver,59128.83,76.89,3,susan.garcia0502@example.com,False,False,False,False
+C0503,Karen Jones,Female,35,2022-10-13,New York,Basic,42141.0,99.69,4,karen.jones0503@example.com,False,False,False,False
+C0504,Sarah Miller,Male,35,2023-11-06,Los Angeles,Silver,46021.46,59.89,1,sarah.miller0504@example.com,False,False,False,False
+C0505,Jennifer Lopez,Unknown,29,2022-07-11,Chicago,Basic,47180.9,96.51,4,jennifer.lopez0505@example.com,False,False,False,False
+C0506,Elizabeth Jones,Male,44,2022-05-05,New York,Gold,76151.0,83.08,5,elizabeth.jones0506@example.com,False,False,False,False
+C0507,William Lee,Male,41,2021-04-08,Unknown,Basic,29625.57,69.46,4,william.lee0507@example.com,False,False,False,False
+C0508,John Martinez,Female,37,2023-01-13,Houston,Basic,40423.54,73.44,4,john.martinez0508@example.com,False,True,False,False
+C0509,Jennifer Martin,Male,33,2021-03-03,Los Angeles,Basic,41687.0,91.5,1,jennifer.martin0509@example.com,False,False,False,False
+C0510,John Wilson,Male,48,2023-07-15,Phoenix,Platinum,126051.0,54.28,4,john.wilson0510@example.com,False,False,False,False
+C0511,Karen Miller,Male,35,2023-06-18,Los Angeles,Gold,71203.0,56.28,4,karen.miller0511@example.com,False,False,False,False
+C0512,Joseph Jones,Female,34,2023-12-27,New York,Platinum,123661.0,68.15,3,joseph.jones0512@example.com,False,False,True,False
+C0513,Thomas Anderson,Female,39,2021-11-09,Phoenix,Silver,56544.0,444.69,3,thomas.anderson0513@example.com,False,False,False,False
+C0514,Thomas Miller,Female,58,2021-06-27,Phoenix,Silver,44150.8,28.7,4,thomas.miller0514@example.com,False,False,False,False
+C0515,Karen Jones,Male,22,2021-11-26,Los Angeles,Silver,43324.87,27.62,1,karen.jones0515@example.com,False,False,False,False
+C0516,Robert Lee,Female,47,2023-05-30,Chicago,Platinum,128522.24,34.12,2,robert.lee0516@example.com,False,False,False,False
+C0517,Sarah Martinez,Unknown,18,2021-08-29,New York,Basic,40423.54,62.03,4,sarah.martinez0517@example.com,False,True,False,False
+C0518,Mary Smith,Female,41,2023-09-04,Houston,Basic,41937.0,124.84,5,mary.smith0518@example.com,False,False,False,False
+C0519,Elizabeth Martinez,Male,57,2021-06-19,Houston,Silver,67340.0,100.87,2,elizabeth.martinez0519@example.com,False,False,False,False
+C0520,Barbara Martinez,Female,44,2021-02-23,Houston,Silver,63717.0,75.22,3,barbara.martinez0520@example.com,False,False,False,False
+C0521,Linda Martin,Male,40,2021-08-30,Chicago,Basic,44101.77,96.57,5,linda.martin0521@example.com,False,False,False,False
+C0522,Robert Anderson,Male,31,2023-04-10,Houston,Basic,34532.0,41.08,1,robert.anderson0522@example.com,False,False,False,False
+C0523,Patricia Brown,Male,38,2022-10-25,Chicago,Basic,50389.0,56.21,2,,False,False,False,False
+C0524,Thomas Brown,Male,35,2022-01-26,Phoenix,Gold,81033.0,65.75,1,thomas.brown0524@example.com,False,False,False,False
+C0525,Michael Gonzalez,Male,29,2022-12-23,New York,Basic,37684.97,22.0,2,,False,False,False,False
+C0526,Michael Smith,Male,35,2022-12-15,Chicago,Gold,67481.96,29.58,4,michael.smith0526@example.com,False,False,False,False
+C0527,Charles Miller,Male,40,2022-09-03,Chicago,Silver,57118.0,30.41,2,charles.miller0527@example.com,False,False,False,False
+C0528,Robert Williams,Female,38,2022-07-20,Chicago,Gold,74657.44,113.85,5,robert.williams0528@example.com,True,True,False,False
+C0529,Charles Smith,Male,28,2021-04-22,New York,Basic,44198.0,68.15,5,charles.smith0529@example.com,False,False,True,False
+C0530,Charles Lee,Female,22,2021-10-13,Los Angeles,Platinum,94266.0,102.28,5,charles.lee0530@example.com,False,False,False,False
+C0531,Barbara Johnson,Female,43,2022-08-04,Unknown,Silver,58058.0,18.4,4,barbara.johnson0531@example.com,False,False,False,False
+C0532,Patricia Smith,Female,45,2021-05-29,New York,Basic,36870.28,23.61,4,patricia.smith0532@example.com,False,False,False,False
+C0533,Patricia Lee,Female,41,2022-06-08,Houston,Basic,38413.0,106.09,3,patricia.lee0533@example.com,False,False,False,False
+C0534,Jennifer Brown,Male,50,2021-05-09,Houston,Basic,35458.54,1486.92,3,jennifer.brown0534@example.com,False,False,False,True
+C0535,Barbara Jackson,Female,39,2023-05-16,Chicago,Basic,39032.62,157.16,1,barbara.jackson0535@example.com,False,False,False,False
+C0537,Elizabeth Brown,Male,42,2021-04-12,New York,Platinum,132853.0,120.34,1,elizabeth.brown0537@example.com,False,False,False,False
+C0538,Robert Williams,Male,37,2022-12-03,Los Angeles,Silver,57924.0,35.8,2,robert.williams0538@example.com,False,False,False,False
+C0539,William Anderson,Female,32,2021-08-31,New York,Silver,54791.0,138.97,2,william.anderson0539@example.com,False,False,False,False
+C0540,James Gonzalez,Male,65,2022-01-22,New York,Silver,61965.0,630.0,4,james.gonzalez0540@example.com,False,False,False,False
+C0541,Joseph Martinez,Male,33,2021-12-12,New York,Gold,74657.44,13.58,3,joseph.martinez0541@example.com,False,True,False,True
+C0542,Mary Jones,Female,30,2021-08-27,New York,Basic,40423.54,108.5,1,mary.jones0542@example.com,False,True,False,False
+C0543,Patricia Johnson,Female,43,2023-04-18,Phoenix,Basic,39535.0,18.81,4,patricia.johnson0543@example.com,False,False,False,False
+C0544,Patricia Lopez,Unknown,41,2023-02-01,Houston,Platinum,79938.0,89.9,2,patricia.lopez0544@example.com,False,False,False,False
+C0545,Thomas Jones,Female,38,2021-09-20,New York,Basic,46738.61,57.7,1,thomas.jones0545@example.com,True,False,False,False
+C0546,Mary Lopez,Male,51,2023-01-26,Houston,Gold,98231.52,73.03,3,mary.lopez0546@example.com,False,False,False,False
+C0547,David Wilson,Unknown,37,2023-02-24,New York,Platinum,111321.0,35.23,3,david.wilson0547@example.com,False,False,False,False
+C0548,Barbara Jackson,Female,25,2022-08-17,Chicago,Gold,51094.0,115.17,2,barbara.jackson0548@example.com,False,False,False,False
+C0549,William Martinez,Male,52,2022-09-29,New York,Basic,43653.0,24.2,2,william.martinez0549@example.com,False,False,False,False
+C0550,Susan Smith,Male,46,2023-10-26,New York,Silver,47541.0,159.04,5,susan.smith0550@example.com,False,False,False,False
+C0551,Thomas Garcia,Female,23,2022-05-15,New York,Basic,36019.9,50.08,2,thomas.garcia0551@example.com,False,False,False,False
+C0552,Linda Martin,Male,59,2022-02-28,Chicago,Gold,82049.0,24.98,5,linda.martin0552@example.com,False,False,False,False
+C0553,Thomas Hernandez,Male,46,2022-08-16,Chicago,Basic,41527.0,203.66,5,thomas.hernandez0553@example.com,False,False,False,False
+C0554,Michael Gonzalez,Male,38,2023-07-09,Los Angeles,Silver,50973.0,63.62,2,michael.gonzalez0554@example.com,True,False,False,False
+C0555,Karen Martinez,Female,57,2023-02-20,Houston,Platinum,99282.0,253.5,3,karen.martinez0555@example.com,False,False,False,False
+C0556,William Brown,Male,38,2021-03-24,Houston,Basic,40755.02,156.8,4,william.brown0556@example.com,True,False,False,False
+C0557,Joseph Martin,Unknown,38,2022-05-21,Houston,Basic,37543.0,38.14,3,joseph.martin0557@example.com,False,False,False,False
+C0558,Sarah Moore,Female,30,2023-03-25,Chicago,Basic,45849.0,62.83,3,,False,False,False,False
+C0559,Jessica Walker,Male,45,2021-09-04,Chicago,Silver,52256.0,72.58,2,jessica.walker0559@example.com,False,False,False,False
+C0560,Sarah Martin,Female,44,2023-12-24,Chicago,Basic,42037.56,194.11,1,sarah.martin0560@example.com,False,False,False,False
+C0561,William Garcia,Female,38,2023-06-08,Los Angeles,Basic,40423.54,90.58,1,william.garcia0561@example.com,False,True,False,False
+C0562,James Garcia,Male,29,2023-07-21,Chicago,Silver,43339.0,75.45,3,james.garcia0562@example.com,False,False,False,True
+C0563,Elizabeth Jones,Female,40,2021-03-31,New York,Silver,63160.0,57.98,4,elizabeth.jones0563@example.com,False,False,False,False
+C0564,Patricia Lee,Male,37,2022-09-30,Phoenix,Basic,32404.81,64.37,2,patricia.lee0564@example.com,False,False,False,False
+C0565,Sarah Lopez,Male,22,2022-08-04,Los Angeles,Basic,37322.0,166.2,1,,False,False,False,False
+C0566,John Martinez,Male,20,2022-11-21,Houston,Silver,49883.0,66.86,2,john.martinez0566@example.com,False,False,False,False
+C0567,John Walker,Female,45,2023-07-25,Phoenix,Basic,40889.0,50.58,3,john.walker0567@example.com,False,False,False,False
+C0568,John Gonzalez,Female,18,2022-01-24,Unknown,Basic,43370.0,44.92,2,john.gonzalez0568@example.com,False,False,False,False
+C0569,Richard Lee,Male,40,2022-08-11,Phoenix,Gold,87676.1,45.26,2,richard.lee0569@example.com,False,False,False,False
+C0570,Barbara Walker,Female,32,2023-01-18,Chicago,Basic,35725.57,24.99,1,barbara.walker0570@example.com,False,False,False,False
+C0571,Charles Johnson,Female,54,,New York,Silver,59839.3,39.44,2,charles.johnson0571@example.com,False,False,False,False
+C0572,David Davis,Female,32,2023-04-28,New York,Platinum,113231.0,68.15,2,david.davis0572@example.com,False,False,True,False
+C0573,Jennifer Anderson,Female,46,2022-01-06,New York,Silver,55206.5,57.71,3,jennifer.anderson0573@example.com,False,True,False,True
+C0574,James Jackson,Male,33,,Phoenix,Silver,70679.46,109.19,5,james.jackson0574@example.com,False,False,False,False
+C0575,James Williams,Female,39,2021-01-11,Chicago,Basic,40423.54,11.76,2,james.williams0575@example.com,False,True,False,False
+C0576,Linda Miller,Male,47,2022-06-26,Los Angeles,Basic,42517.0,99.27,1,linda.miller0576@example.com,False,False,False,False
+C0577,Charles Hernandez,Male,38,,Chicago,Basic,42339.76,59.56,1,charles.hernandez0577@example.com,True,False,False,False
+C0578,William Moore,Male,50,2021-03-09,Los Angeles,Gold,78100.91,47.61,2,william.moore0578@example.com,False,False,False,False
+C0579,Sarah Williams,Female,26,2022-05-12,Phoenix,Gold,69436.0,75.69,3,sarah.williams0579@example.com,False,False,False,False
+C0580,Robert Gonzalez,Female,42,2022-10-18,Phoenix,Basic,44964.0,47.13,3,robert.gonzalez0580@example.com,False,False,False,False
+C0581,Mary Garcia,Male,49,2022-10-31,New York,Basic,30638.0,15.08,2,mary.garcia0581@example.com,False,False,False,False
+C0582,Thomas Jones,Male,46,2021-05-11,Houston,Basic,40423.54,68.15,2,thomas.jones0582@example.com,False,True,True,False
+C0583,Robert Hernandez,Male,61,2021-11-02,Los Angeles,Silver,50348.03,79.05,3,robert.hernandez0583@example.com,False,False,False,True
+C0584,Mary Rodriguez,Female,29,2021-09-27,New York,Silver,49412.0,53.53,3,mary.rodriguez0584@example.com,False,False,False,False
+C0585,David Gonzalez,Male,21,2022-12-05,Phoenix,Silver,58537.0,33.91,4,david.gonzalez0585@example.com,False,False,False,False
+C0586,Charles Miller,Female,26,2021-12-28,New York,Platinum,127778.0,23.83,1,charles.miller0586@example.com,False,False,False,False
+C0587,Susan Jackson,Male,46,2022-09-21,Los Angeles,Basic,40423.54,78.0,3,susan.jackson0587@example.com,False,True,False,False
+C0588,Mary Johnson,Male,44,2023-03-16,New York,Silver,61441.0,206.32,4,mary.johnson0588@example.com,False,False,False,False
+C0589,Thomas Martin,Female,39,2023-05-28,Chicago,Silver,55410.0,68.15,4,thomas.martin0589@example.com,False,False,True,False
+C0590,Thomas Smith,Male,25,2021-07-22,Chicago,Basic,34644.0,25.33,3,thomas.smith0590@example.com,False,False,False,False
+C0591,Thomas Anderson,Male,47,2023-09-21,Unknown,Platinum,105744.0,78.07,3,thomas.anderson0591@example.com,False,False,False,False
+C0592,Charles Miller,Unknown,23,2021-07-02,New York,Basic,38203.08,64.24,4,charles.miller0592@example.com,False,False,False,False
+C0593,John Davis,Female,52,2021-01-25,Unknown,Gold,67163.0,122.1,2,john.davis0593@example.com,False,False,False,False
+C0594,Karen Smith,Male,72,2021-02-19,Phoenix,Gold,79820.0,101.97,3,karen.smith0594@example.com,False,False,False,True
+C0595,Michael Anderson,Male,42,2021-08-10,Phoenix,Platinum,113871.66,8.25,2,michael.anderson0595@example.com,False,False,False,False
+C0596,Thomas Brown,Male,38,2023-08-19,Phoenix,Silver,41877.14,97.68,3,thomas.brown0596@example.com,True,False,False,False
+C0597,Barbara Wilson,Female,32,2021-08-17,Chicago,Basic,30091.0,33.03,1,barbara.wilson0597@example.com,False,False,False,False
+C0598,Jessica Anderson,Female,18,2023-02-02,Chicago,Gold,79777.7,24.65,2,jessica.anderson0598@example.com,False,False,False,False
+C0599,Richard Jackson,Female,31,2022-04-06,Houston,Gold,74657.44,58.44,1,richard.jackson0599@example.com,False,True,False,False
+C0600,Richard Anderson,Male,38,2021-02-13,Houston,Silver,57492.0,88.91,2,richard.anderson0600@example.com,True,False,False,False
+C0601,Richard Miller,Female,21,2022-05-04,Chicago,Gold,83785.0,21.15,3,richard.miller0601@example.com,False,False,False,False
+C0602,Jessica Anderson,Male,59,2021-02-01,Los Angeles,Basic,32374.0,109.2,3,jessica.anderson0602@example.com,False,False,False,False
+C0603,Joseph Jackson,Female,41,,Chicago,Silver,43355.0,113.79,5,joseph.jackson0603@example.com,False,False,False,False
+C0604,Robert Miller,Female,43,2022-09-07,New York,Gold,93837.0,68.92,1,robert.miller0604@example.com,False,False,False,False
+C0605,Thomas Williams,Female,34,2022-07-28,New York,Basic,42109.0,36.33,5,thomas.williams0605@example.com,False,False,False,False
+C0606,William Martin,Female,36,2021-11-07,Houston,Silver,51541.0,33.6,2,william.martin0606@example.com,False,False,False,False
+C0607,Michael Williams,Female,50,,Phoenix,Platinum,111122.0,136.75,4,michael.williams0607@example.com,False,True,False,False
+C0608,William Lopez,Male,38,2022-10-19,New York,Gold,69258.0,23.15,4,william.lopez0608@example.com,False,False,False,False
+C0609,Karen Jones,Female,44,2021-10-08,New York,Gold,61606.06,140.49,5,karen.jones0609@example.com,False,False,False,False
+C0610,Sarah Williams,Female,36,2022-04-24,New York,Basic,45300.47,59.4,3,sarah.williams0610@example.com,False,False,False,True
+C0611,Thomas Moore,Unknown,34,2021-04-30,Houston,Platinum,97184.0,62.36,5,thomas.moore0611@example.com,False,False,False,False
+C0612,Elizabeth Williams,Female,21,2023-10-13,Los Angeles,Basic,46561.21,20.17,1,elizabeth.williams0612@example.com,False,False,False,False
+C0613,Jessica Wilson,Male,18,2023-04-09,Los Angeles,Silver,51694.81,60.18,5,jessica.wilson0613@example.com,False,False,False,False
+C0614,Linda Wilson,Female,35,2021-11-13,New York,Silver,46392.0,102.46,4,linda.wilson0614@example.com,False,False,False,False
+C0615,Susan Johnson,Male,39,2023-01-13,Phoenix,Gold,70204.0,26.17,3,susan.johnson0615@example.com,False,False,False,False
+C0616,Richard Brown,Female,23,2023-01-18,Chicago,Platinum,66701.0,68.15,2,,False,False,True,False
+C0617,John Moore,Unknown,38,2022-11-02,Houston,Gold,73641.0,70.97,1,john.moore0617@example.com,False,False,False,False
+C0618,Jennifer Hernandez,Male,39,2021-03-01,Houston,Silver,53597.0,1486.92,5,jennifer.hernandez0618@example.com,False,False,False,False
+C0619,Mary Williams,Female,18,2023-08-25,New York,Silver,61804.0,121.3,4,mary.williams0619@example.com,False,False,False,False
+C0620,Robert Walker,Unknown,27,2023-11-18,Phoenix,Silver,39438.0,14.27,5,robert.walker0620@example.com,False,False,False,False
+C0621,David Garcia,Female,43,2023-12-08,Chicago,Silver,64585.4,85.0,3,david.garcia0621@example.com,False,False,False,True
+C0622,Elizabeth Smith,Male,43,2023-12-15,Houston,Basic,44924.0,207.18,5,elizabeth.smith0622@example.com,False,False,False,False
+C0623,Patricia Lee,Male,24,2023-10-19,Los Angeles,Silver,65329.0,182.72,5,patricia.lee0623@example.com,False,False,False,False
+C0624,David Smith,Female,40,2023-03-24,Phoenix,Gold,74406.88,87.61,3,david.smith0624@example.com,False,False,False,True
+C0625,Richard Lopez,Female,50,2021-03-04,Phoenix,Gold,86406.34,53.99,4,,False,False,False,False
+C0626,John Walker,Female,47,,Chicago,Gold,58448.0,42.73,2,john.walker0626@example.com,False,False,False,False
+C0627,Michael Lopez,Female,37,2021-09-27,New York,Basic,44278.0,53.94,4,michael.lopez0627@example.com,False,False,False,False
+C0628,Linda Lopez,Male,32,2021-08-30,Phoenix,Silver,48638.0,97.58,4,linda.lopez0628@example.com,False,False,False,False
+C0629,William Davis,Female,30,2023-07-03,Phoenix,Basic,30091.59,37.9,3,william.davis0629@example.com,False,False,False,False
+C0630,Linda Williams,Male,44,2023-06-13,Chicago,Basic,33255.0,113.32,4,linda.williams0630@example.com,False,False,False,False
+C0631,Joseph Lopez,Female,40,2022-07-29,Chicago,Silver,55046.0,296.85,2,joseph.lopez0631@example.com,False,False,False,False
+C0632,Michael Martin,Female,46,2023-03-21,Los Angeles,Basic,35054.0,63.86,4,michael.martin0632@example.com,False,False,False,False
+C0633,David Johnson,Unknown,40,2021-05-23,New York,Basic,42256.0,26.02,3,david.johnson0633@example.com,False,False,False,False
+C0634,Linda Martin,Female,48,2021-09-02,Phoenix,Silver,40082.0,26.02,2,linda.martin0634@example.com,False,False,False,False
+C0635,Patricia Rodriguez,Male,39,2023-08-05,Chicago,Silver,55206.5,114.85,5,,False,True,False,False
+C0636,Susan Hernandez,Male,47,2022-05-12,Los Angeles,Silver,66322.2,63.95,1,,False,False,False,False
+C0637,John Brown,Male,48,2022-08-25,Houston,Basic,45423.0,123.2,4,john.brown0637@example.com,False,False,False,False
+C0638,Jennifer Gonzalez,Female,28,2022-05-25,New York,Basic,46343.3,45.9,2,jennifer.gonzalez0638@example.com,False,False,False,False
+C0639,Jessica Brown,Male,18,2021-08-11,New York,Silver,54975.25,119.28,2,jessica.brown0639@example.com,False,False,False,False
+C0640,Charles Garcia,Female,57,2023-06-29,Los Angeles,Silver,63410.93,59.69,1,charles.garcia0640@example.com,False,False,False,False
+C0641,Susan Anderson,Male,41,2023-04-15,Chicago,Silver,55206.5,39.93,1,susan.anderson0641@example.com,False,True,False,False
+C0642,Charles Johnson,Male,18,2023-01-23,Los Angeles,Basic,40889.34,50.37,1,charles.johnson0642@example.com,False,False,False,False
+C0643,Sarah Rodriguez,Male,29,2022-01-24,New York,Basic,40423.54,28.85,5,,False,True,False,False
+C0644,Elizabeth Lopez,Male,47,2022-12-09,Los Angeles,Basic,35616.0,68.15,5,,False,False,True,False
+C0645,Jessica Williams,Male,35,2023-11-15,Los Angeles,Silver,55257.0,62.34,3,jessica.williams0645@example.com,False,False,False,False
+C0646,Michael Garcia,Male,32,2022-12-16,Chicago,Basic,39892.91,104.71,1,michael.garcia0646@example.com,False,False,False,False
+C0647,Elizabeth Miller,Female,55,2022-06-28,Chicago,Silver,52749.71,45.8,5,elizabeth.miller0647@example.com,False,False,False,False
+C0648,William Wilson,Female,25,2021-10-25,Phoenix,Basic,37661.0,31.93,4,,False,False,False,False
+C0649,Karen Walker,Female,28,2022-07-30,Phoenix,Gold,75820.0,56.62,3,karen.walker0649@example.com,False,False,False,False
+C0650,Thomas Jackson,Male,41,2022-02-13,Los Angeles,Basic,40206.44,144.15,5,thomas.jackson0650@example.com,False,False,False,False
+C0651,Elizabeth Brown,Female,43,2022-11-04,Phoenix,Silver,46350.0,46.32,3,elizabeth.brown0651@example.com,False,False,False,False
+C0652,Susan Smith,Female,44,2021-02-20,Chicago,Basic,44811.0,36.26,2,susan.smith0652@example.com,False,False,False,False
+C0653,John Johnson,Female,49,2021-07-29,New York,Basic,34142.0,74.35,4,john.johnson0653@example.com,False,False,False,False
+C0654,Thomas Lopez,Male,40,2023-05-16,Los Angeles,Silver,53199.57,94.57,3,thomas.lopez0654@example.com,False,False,False,False
+C0655,Barbara Brown,Female,44,2022-02-23,Houston,Silver,52564.0,210.61,4,barbara.brown0655@example.com,False,False,False,False
+C0656,William Jones,Female,35,2022-04-22,Phoenix,Silver,57954.0,85.42,3,william.jones0656@example.com,False,False,False,True
+C0657,Jessica Jackson,Male,39,2022-08-22,Los Angeles,Platinum,75034.78,104.67,5,jessica.jackson0657@example.com,False,False,False,False
+C0658,Richard Martin,Male,39,,New York,Gold,85023.0,110.33,2,richard.martin0658@example.com,False,False,False,False
+C0659,Mary Jackson,Female,41,2023-04-15,New York,Platinum,111122.0,29.75,1,mary.jackson0659@example.com,False,True,False,False
+C0660,Jennifer Garcia,Male,47,2021-09-27,New York,Basic,47320.0,33.98,3,jennifer.garcia0660@example.com,False,False,False,False
+C0661,Patricia Gonzalez,Male,45,2023-04-15,Houston,Gold,74657.44,31.23,4,patricia.gonzalez0661@example.com,False,True,False,False
+C0662,Joseph Gonzalez,Female,38,,Chicago,Silver,54597.0,26.25,5,joseph.gonzalez0662@example.com,True,False,False,False
+C0663,James Brown,Male,28,2022-02-12,Chicago,Silver,70789.0,116.38,2,james.brown0663@example.com,False,False,False,False
+C0664,John Lopez,Male,39,2022-10-09,Houston,Platinum,105424.0,81.7,4,john.lopez0664@example.com,False,False,False,False
+C0665,Barbara Hernandez,Unknown,38,2023-09-02,Phoenix,Silver,65221.0,70.5,5,barbara.hernandez0665@example.com,False,False,False,False
+C0666,Susan Davis,Female,40,2021-09-13,Houston,Gold,75439.0,68.15,5,susan.davis0666@example.com,False,False,True,False
+C0667,William Moore,Male,64,,New York,Gold,79673.46,281.13,5,william.moore0667@example.com,False,False,False,False
+C0668,Sarah Wilson,Female,32,2021-03-12,Chicago,Basic,40420.0,35.66,5,,False,False,False,False
+C0669,Charles Hernandez,Male,43,2021-03-24,Phoenix,Silver,61995.0,280.41,4,charles.hernandez0669@example.com,False,False,False,False
+C0670,Robert Anderson,Female,38,2023-04-25,Houston,Silver,49344.0,24.18,3,robert.anderson0670@example.com,True,False,False,True
+C0671,Karen Moore,Female,38,2023-03-02,Los Angeles,Platinum,93763.2,37.76,3,karen.moore0671@example.com,True,False,False,False
+C0672,Richard Lopez,Female,38,2022-02-19,Unknown,Gold,67816.0,14.27,4,richard.lopez0672@example.com,True,False,False,False
+C0673,Richard Garcia,Female,33,2022-11-17,Unknown,Basic,40598.0,85.93,2,richard.garcia0673@example.com,False,False,False,False
+C0674,Mary Moore,Male,38,2022-02-23,New York,Basic,40423.54,30.85,4,mary.moore0674@example.com,True,True,False,False
+C0675,Richard Anderson,Female,28,2021-11-01,Chicago,Basic,44262.0,31.47,3,richard.anderson0675@example.com,False,False,False,False
+C0676,Joseph Walker,Female,34,2022-04-20,New York,Silver,65764.0,25.51,4,joseph.walker0676@example.com,False,False,False,False
+C0677,Barbara Williams,Female,41,2021-12-10,Phoenix,Basic,34145.0,114.91,3,barbara.williams0677@example.com,False,False,False,False
+C0678,Mary Rodriguez,Female,48,2023-06-16,New York,Gold,66743.0,68.15,4,mary.rodriguez0678@example.com,False,False,True,False
+C0679,William Lee,Female,42,2022-03-29,New York,Silver,43151.0,237.09,1,william.lee0679@example.com,False,False,False,False
+C0680,Charles Hernandez,Unknown,53,2021-12-19,Los Angeles,Basic,97842.0,41.26,4,charles.hernandez0680@example.com,False,False,False,False
+C0681,Joseph Lee,Male,37,2022-08-13,Los Angeles,Basic,41828.0,77.72,5,joseph.lee0681@example.com,False,False,False,False
+C0682,Robert Smith,Male,38,,Chicago,Silver,58958.0,27.04,5,robert.smith0682@example.com,True,False,False,False
+C0683,Karen Smith,Male,38,2021-10-29,Los Angeles,Basic,31958.75,52.75,5,karen.smith0683@example.com,True,False,False,False
+C0684,Karen Moore,Female,43,2023-10-31,Los Angeles,Gold,74986.84,46.38,2,karen.moore0684@example.com,False,False,False,False
+C0685,Patricia Davis,Female,29,2022-05-25,Chicago,Basic,43055.0,92.31,1,patricia.davis0685@example.com,False,False,False,False
+C0686,Thomas Hernandez,Male,30,2022-12-28,Chicago,Basic,38483.0,135.9,4,thomas.hernandez0686@example.com,False,False,False,False
+C0687,David Rodriguez,Male,27,2023-11-19,Phoenix,Basic,46454.0,133.45,1,david.rodriguez0687@example.com,False,False,False,False
+C0688,Barbara Rodriguez,Female,38,2022-04-20,Chicago,Gold,101008.0,36.97,2,barbara.rodriguez0688@example.com,True,False,False,False
+C0689,David Lee,Female,34,2021-08-08,Chicago,Basic,34318.0,134.15,4,david.lee0689@example.com,False,False,False,False
+C0690,Jessica Johnson,Female,40,2023-04-03,Houston,Silver,46567.78,68.15,3,jessica.johnson0690@example.com,False,False,True,False
+C0691,Karen Moore,Unknown,38,2021-01-08,New York,Gold,65125.0,53.13,4,karen.moore0691@example.com,True,False,False,False
+C0692,Jessica Martin,Female,47,2022-05-19,Houston,Gold,93070.0,40.61,4,jessica.martin0692@example.com,False,False,False,False
+C0693,Charles Wilson,Female,28,2023-12-14,Phoenix,Basic,46254.13,45.06,1,,False,False,False,False
+C0694,Charles Davis,Male,25,2022-04-01,Los Angeles,Basic,39186.83,225.79,4,charles.davis0694@example.com,False,False,False,False
+C0695,Mary Brown,Female,38,2023-01-23,New York,Silver,55302.0,82.7,3,mary.brown0695@example.com,True,False,False,False
+C0696,Jennifer Wilson,Male,45,2022-08-01,Los Angeles,Basic,35100.74,75.36,3,jennifer.wilson0696@example.com,False,False,False,False
+C0697,Joseph Martinez,Male,42,2021-08-25,Los Angeles,Silver,62343.0,55.5,3,joseph.martinez0697@example.com,False,False,False,False
+C0698,Barbara Williams,Male,28,2021-12-16,Chicago,Basic,37721.0,369.51,3,barbara.williams0698@example.com,False,False,False,False
+C0699,Mary Davis,Male,46,,Phoenix,Silver,52854.0,166.25,3,mary.davis0699@example.com,False,False,False,False
+C0700,Mary Walker,Male,29,2021-04-25,Chicago,Basic,43652.74,40.26,2,mary.walker0700@example.com,False,False,False,False
+C0701,William Garcia,Female,32,,New York,Silver,55206.5,55.06,3,william.garcia0701@example.com,False,True,False,True
+C0702,Richard Brown,Female,27,2022-04-02,Los Angeles,Basic,38590.0,68.15,1,richard.brown0702@example.com,False,False,True,False
+C0703,Patricia Wilson,Male,54,2023-07-08,Houston,Silver,55087.0,73.86,2,patricia.wilson0703@example.com,False,False,False,False
+C0704,Patricia Brown,Female,46,2021-05-17,Los Angeles,Basic,44772.13,40.82,2,patricia.brown0704@example.com,False,False,False,False
+C0705,Robert Lee,Male,38,2023-07-16,Unknown,Platinum,137167.14,90.67,3,robert.lee0705@example.com,True,False,False,False
+C0706,Barbara Martin,Male,53,2022-03-28,Houston,Silver,59830.0,68.15,5,barbara.martin0706@example.com,False,False,True,False
+C0707,James Walker,Female,72,2022-12-18,Los Angeles,Basic,44820.0,26.59,3,james.walker0707@example.com,False,False,False,True
+C0709,Elizabeth Jones,Female,29,2021-11-26,Los Angeles,Basic,35753.21,47.55,1,elizabeth.jones0709@example.com,False,False,False,False
+C0710,Elizabeth Jones,Female,31,2023-10-21,New York,Basic,43924.0,49.12,5,elizabeth.jones0710@example.com,False,False,False,False
+C0711,Susan Miller,Male,28,2021-09-04,Los Angeles,Basic,41027.44,270.14,4,susan.miller0711@example.com,False,False,False,False
+C0712,William Martinez,Male,25,2021-02-09,Chicago,Gold,58995.0,134.45,2,william.martinez0712@example.com,False,False,False,False
+C0713,Joseph Martin,Female,34,2023-04-06,New York,Silver,52293.43,129.16,3,joseph.martin0713@example.com,False,False,False,False
+C0714,Jessica Anderson,Female,23,2022-11-15,Phoenix,Basic,39503.0,55.42,4,jessica.anderson0714@example.com,False,False,False,False
+C0715,Charles Gonzalez,Female,42,2023-09-07,Chicago,Silver,50789.0,54.58,3,charles.gonzalez0715@example.com,False,False,False,True
+C0716,Jessica Martin,Male,39,2022-05-19,New York,Basic,48890.0,24.14,3,jessica.martin0716@example.com,False,False,False,False
+C0717,William Gonzalez,Male,44,2021-01-19,Phoenix,Platinum,117917.0,115.26,2,william.gonzalez0717@example.com,False,False,False,False
+C0718,Elizabeth Davis,Female,44,2021-01-23,Phoenix,Basic,48239.0,68.15,3,elizabeth.davis0718@example.com,False,False,True,True
+C0719,John Rodriguez,Female,45,2022-04-22,New York,Gold,77963.53,164.05,4,john.rodriguez0719@example.com,False,False,False,False
+C0720,Barbara Hernandez,Male,34,2021-10-02,New York,Gold,75915.61,57.54,4,barbara.hernandez0720@example.com,False,False,False,False
+C0721,Robert Johnson,Female,63,2023-10-12,Los Angeles,Basic,34380.41,60.39,1,robert.johnson0721@example.com,False,False,False,False
+C0722,Charles Anderson,Unknown,38,2021-05-11,Chicago,Basic,40071.58,75.12,4,charles.anderson0722@example.com,True,False,False,False
+C0723,Thomas Wilson,Male,18,2023-08-27,Houston,Basic,40423.54,124.5,1,thomas.wilson0723@example.com,False,True,False,False
+C0724,Robert Anderson,Male,26,2021-08-27,Chicago,Gold,59619.97,23.83,5,robert.anderson0724@example.com,False,False,False,False
+C0725,Jessica Hernandez,Female,18,2021-05-12,Houston,Silver,50548.9,111.64,3,jessica.hernandez0725@example.com,False,False,False,True
+C0726,Robert Moore,Female,38,2021-10-30,Unknown,Silver,52333.0,65.74,3,robert.moore0726@example.com,False,False,False,False
+C0727,Joseph Lee,Male,37,,Houston,Gold,79652.0,31.78,4,joseph.lee0727@example.com,False,False,False,False
+C0728,Mary Lopez,Male,32,2022-03-18,Phoenix,Gold,80190.0,15.5,1,mary.lopez0728@example.com,False,False,False,False
+C0729,Elizabeth Rodriguez,Female,62,2021-12-30,Chicago,Silver,55206.5,60.61,5,elizabeth.rodriguez0729@example.com,False,True,False,False
+C0730,Susan Williams,Male,45,2022-08-05,Chicago,Silver,58868.0,183.72,2,susan.williams0730@example.com,False,False,False,False
+C0731,Joseph Moore,Unknown,47,2022-08-14,Los Angeles,Gold,72952.0,215.35,2,joseph.moore0731@example.com,False,False,False,False
+C0732,David Lee,Female,27,2021-01-02,Phoenix,Basic,22782.0,68.15,4,david.lee0732@example.com,False,False,True,False
+C0733,Charles Wilson,Female,26,2021-05-18,New York,Gold,69547.0,263.33,5,charles.wilson0733@example.com,False,False,False,False
+C0734,Jessica Martin,Male,38,2021-06-28,Los Angeles,Basic,40423.54,64.71,3,,False,True,False,False
+C0735,John Martin,Male,40,2021-08-03,New York,Basic,29909.0,129.97,3,john.martin0735@example.com,False,False,False,False
+C0736,Susan Moore,Male,18,2021-04-13,Phoenix,Gold,76267.78,48.63,3,susan.moore0736@example.com,False,False,False,False
+C0737,Joseph Hernandez,Female,36,2021-12-13,Chicago,Basic,49512.0,46.52,2,joseph.hernandez0737@example.com,False,False,False,False
+C0738,Michael Johnson,Male,38,2022-08-28,Phoenix,Basic,35436.32,41.5,3,michael.johnson0738@example.com,False,False,False,False
+C0739,Joseph Smith,Male,38,2021-12-06,Houston,Basic,40012.89,15.76,5,joseph.smith0739@example.com,True,False,False,False
+C0740,Sarah Jones,Male,28,2021-12-28,Chicago,Silver,44241.87,164.18,2,sarah.jones0740@example.com,False,False,False,False
+C0741,Thomas Rodriguez,Male,32,2022-06-01,Chicago,Gold,93306.35,42.56,4,thomas.rodriguez0741@example.com,False,False,False,False
+C0742,Jessica Anderson,Unknown,36,2022-08-27,Los Angeles,Basic,39500.0,38.05,4,jessica.anderson0742@example.com,False,False,False,False
+C0743,Richard Martinez,Female,39,2021-12-31,Chicago,Basic,40279.76,29.2,5,richard.martinez0743@example.com,False,False,False,False
+C0744,Jennifer Smith,Female,45,2021-09-02,Houston,Silver,66173.0,57.8,4,jennifer.smith0744@example.com,False,False,False,False
+C0745,Jessica Jones,Male,51,2022-03-27,Phoenix,Basic,120914.39,229.17,5,jessica.jones0745@example.com,False,False,False,False
+C0746,Linda Walker,Male,34,2021-01-27,Chicago,Basic,34746.23,288.77,4,linda.walker0746@example.com,False,False,False,False
+C0747,William Walker,Male,33,,Phoenix,Platinum,99320.0,20.85,5,william.walker0747@example.com,False,False,False,False
+C0748,Michael Davis,Female,43,2023-11-02,Phoenix,Gold,80567.98,52.03,4,michael.davis0748@example.com,False,False,False,False
+C0749,Michael Jackson,Male,45,,Chicago,Basic,36255.27,32.33,5,michael.jackson0749@example.com,False,False,False,False
+C0750,Patricia Anderson,Female,33,2021-04-30,Chicago,Gold,51181.0,68.15,3,patricia.anderson0750@example.com,False,False,True,True
+C0751,Karen Lee,Male,47,2023-02-17,New York,Silver,54560.76,81.5,5,karen.lee0751@example.com,False,False,False,False
+C0752,Robert Martin,Male,50,2021-05-20,Los Angeles,Silver,42788.25,42.71,3,robert.martin0752@example.com,False,False,False,False
+C0753,Mary Gonzalez,Female,54,2021-08-02,Phoenix,Silver,68334.32,70.16,4,,False,False,False,False
+C0754,Charles Davis,Female,59,2021-06-11,New York,Gold,76989.0,47.74,5,charles.davis0754@example.com,False,False,False,False
+C0755,Barbara Gonzalez,Female,28,2023-08-31,Unknown,Gold,64817.0,206.43,2,barbara.gonzalez0755@example.com,False,False,False,False
+C0756,David Miller,Female,38,2023-12-16,Houston,Gold,67140.0,97.79,1,david.miller0756@example.com,False,False,False,False
+C0757,Joseph Miller,Female,38,2022-09-19,Unknown,Platinum,78825.0,106.58,5,joseph.miller0757@example.com,False,False,False,False
+C0758,Linda Gonzalez,Female,37,2022-11-11,Phoenix,Silver,45929.0,10.31,4,linda.gonzalez0758@example.com,False,False,False,False
+C0759,Robert Lopez,Male,30,2022-12-12,Houston,Gold,86434.0,63.64,3,robert.lopez0759@example.com,False,False,False,False
+C0760,Joseph Lopez,Male,20,2022-11-03,New York,Gold,100108.0,286.65,4,,False,False,False,False
+C0761,Patricia Davis,Male,38,2022-08-22,Los Angeles,Basic,44358.0,168.73,1,patricia.davis0761@example.com,True,False,False,False
+C0762,Barbara Rodriguez,Male,29,2023-12-22,Houston,Basic,39448.0,68.15,3,,False,False,True,False
+C0763,Charles Smith,Male,39,2023-03-18,Phoenix,Silver,51436.0,53.55,2,charles.smith0763@example.com,False,False,False,False
+C0764,Charles Gonzalez,Male,28,2021-04-08,Phoenix,Gold,64239.0,28.76,2,charles.gonzalez0764@example.com,False,False,False,False
+C0765,Linda Lopez,Male,25,2022-03-08,Phoenix,Basic,52359.0,220.91,5,linda.lopez0765@example.com,False,False,False,False
+C0766,Jessica Lee,Female,41,2023-12-08,New York,Gold,72876.58,79.12,3,,False,False,False,False
+C0767,Richard Hernandez,Male,40,2022-03-21,Houston,Basic,40423.54,38.96,1,richard.hernandez0767@example.com,False,True,False,False
+C0768,Elizabeth Martinez,Female,45,2021-08-13,New York,Basic,48361.0,68.3,2,elizabeth.martinez0768@example.com,False,False,False,False
+C0769,Robert Johnson,Male,64,2023-08-14,New York,Silver,40638.0,10.75,2,robert.johnson0769@example.com,False,False,False,False
+C0770,Linda Brown,Female,41,2022-11-17,Houston,Basic,36004.0,31.2,5,linda.brown0770@example.com,False,False,False,False
+C0771,Susan Miller,Female,44,2022-09-11,Unknown,Gold,67473.24,68.41,2,susan.miller0771@example.com,False,False,False,False
+C0772,Karen Davis,Male,25,2022-04-08,Houston,Basic,39521.0,68.15,2,karen.davis0772@example.com,False,False,True,False
+C0773,James Davis,Male,23,2021-05-17,Unknown,Platinum,109005.0,17.13,2,,False,False,False,False
+C0774,Joseph Davis,Unknown,57,2022-02-27,New York,Basic,57977.43,51.07,1,joseph.davis0774@example.com,False,False,False,False
+C0775,Thomas Moore,Female,27,2022-04-27,Chicago,Platinum,92225.74,135.2,4,thomas.moore0775@example.com,False,False,False,False
+C0776,Karen Williams,Male,25,2023-10-22,Phoenix,Basic,56889.0,24.14,3,karen.williams0776@example.com,False,False,False,False
+C0777,David Miller,Female,38,2021-12-04,Chicago,Basic,43699.05,78.29,3,david.miller0777@example.com,False,False,False,False
+C0778,Robert Brown,Female,37,2021-06-14,Chicago,Basic,39991.0,69.84,2,robert.brown0778@example.com,False,False,False,False
+C0779,Jennifer Miller,Male,27,2022-04-16,Chicago,Basic,40661.0,221.42,4,,False,False,False,False
+C0780,Sarah Wilson,Male,34,2024-01-02,Phoenix,Silver,46380.33,56.76,1,sarah.wilson0780@example.com,False,False,False,False
+C0781,Sarah Smith,Male,53,2022-06-15,New York,Gold,76197.97,68.15,5,sarah.smith0781@example.com,False,False,True,False
+C0782,Richard Miller,Female,28,2022-02-22,Phoenix,Silver,59219.04,121.32,3,richard.miller0782@example.com,False,False,False,False
+C0783,Robert Smith,Female,21,2023-01-04,Phoenix,Silver,57703.0,26.35,2,robert.smith0783@example.com,False,False,False,False
+C0784,Robert Walker,Female,49,2022-12-15,Phoenix,Silver,55206.5,57.13,3,robert.walker0784@example.com,False,True,False,False
+C0785,Elizabeth Anderson,Female,44,2021-11-26,Chicago,Silver,66654.0,48.47,5,elizabeth.anderson0785@example.com,False,False,False,False
+C0786,Barbara Jones,Male,31,2023-12-01,Unknown,Silver,62729.97,60.51,3,barbara.jones0786@example.com,False,False,False,True
+C0787,James Brown,Male,19,2022-10-15,Los Angeles,Silver,55588.0,68.15,3,james.brown0787@example.com,False,False,True,False
+C0788,Susan Johnson,Male,29,2021-03-05,Los Angeles,Gold,61817.72,98.29,3,susan.johnson0788@example.com,False,False,False,False
+C0789,William Martinez,Male,37,2022-03-25,Phoenix,Platinum,100100.0,1486.92,5,william.martinez0789@example.com,False,False,False,False
+C0790,James Moore,Female,52,2023-10-13,Chicago,Basic,38682.21,73.38,3,james.moore0790@example.com,False,False,False,False
+C0791,Mary Lopez,Female,26,2022-03-09,Houston,Basic,40423.54,189.3,4,mary.lopez0791@example.com,False,True,False,False
+C0792,Elizabeth Martin,Unknown,37,2022-09-17,New York,Basic,37130.0,37.26,4,elizabeth.martin0792@example.com,False,False,False,False
+C0793,Joseph Miller,Female,46,2022-11-05,Houston,Silver,47280.0,73.82,5,joseph.miller0793@example.com,False,False,False,False
+C0794,Thomas Garcia,Female,18,2023-02-14,Houston,Basic,32870.81,58.25,2,thomas.garcia0794@example.com,False,False,False,False
+C0795,David Martinez,Male,50,2023-08-18,Phoenix,Platinum,82755.57,63.81,3,david.martinez0795@example.com,False,False,False,True
+C0796,Jennifer Jones,Female,24,2021-06-14,New York,Silver,53061.66,21.3,2,,False,False,False,False
+C0797,Karen Walker,Female,42,2022-07-23,Chicago,Silver,42875.26,179.03,5,karen.walker0797@example.com,False,False,False,False
+C0798,Elizabeth Brown,Female,41,2022-08-10,Chicago,Gold,74657.44,38.78,5,elizabeth.brown0798@example.com,False,True,False,False
+C0799,Michael Martinez,Female,38,2021-06-17,Chicago,Basic,40423.54,136.76,2,,True,True,False,False
+C0800,David Hernandez,Unknown,45,2023-01-11,New York,Gold,59971.0,43.17,3,,False,False,False,False
+C0801,James Johnson,Female,18,2021-05-10,Chicago,Basic,42279.0,43.04,5,james.johnson0801@example.com,False,False,False,False
+C0802,Michael Martinez,Male,29,2022-05-17,Los Angeles,Silver,61107.0,155.9,3,michael.martinez0802@example.com,False,False,False,True
+C0803,William Martinez,Female,40,2021-12-30,Houston,Platinum,100934.45,68.15,4,william.martinez0803@example.com,False,False,True,False
+C0804,Charles Garcia,Male,36,2021-06-20,Los Angeles,Gold,70083.44,77.17,5,charles.garcia0804@example.com,False,False,False,False
+C0805,Joseph Williams,Male,44,2023-06-24,Chicago,Gold,81046.0,113.61,5,joseph.williams0805@example.com,False,False,False,False
+C0806,Jessica Smith,Female,47,2021-09-26,Houston,Basic,35716.0,54.49,1,jessica.smith0806@example.com,False,False,False,False
+C0807,William Smith,Male,45,2021-10-08,New York,Gold,66194.0,66.3,4,william.smith0807@example.com,False,False,False,False
+C0808,Robert Martinez,Male,35,2023-07-29,Houston,Silver,64871.0,41.97,4,,False,False,False,False
+C0809,Linda Johnson,Female,18,2023-08-24,Houston,Silver,62294.55,125.57,1,linda.johnson0809@example.com,False,False,False,False
+C0810,Karen Walker,Unknown,33,2021-02-07,New York,Basic,43609.3,41.04,4,karen.walker0810@example.com,False,False,False,False
+C0811,James Jones,Female,43,2021-11-02,New York,Basic,45553.87,188.6,4,james.jones0811@example.com,False,False,False,False
+C0812,Sarah Wilson,Male,25,2023-02-19,Phoenix,Silver,38687.0,53.46,5,sarah.wilson0812@example.com,False,False,False,False
+C0813,Susan Wilson,Male,46,2023-05-06,Unknown,Basic,48123.0,67.65,1,susan.wilson0813@example.com,False,False,False,False
+C0814,Jennifer Martinez,Female,49,2024-01-05,Unknown,Gold,79411.0,113.42,5,jennifer.martinez0814@example.com,False,False,False,False
+C0815,Jessica Martin,Male,38,2022-09-03,Chicago,Gold,86371.29,67.81,3,jessica.martin0815@example.com,True,False,False,False
+C0816,Thomas Williams,Male,18,2021-01-09,Los Angeles,Platinum,116388.0,54.13,2,thomas.williams0816@example.com,False,False,False,False
+C0817,James Jones,Female,23,2023-08-19,Los Angeles,Basic,40293.55,65.3,2,james.jones0817@example.com,False,False,False,False
+C0818,Robert Garcia,Unknown,61,2021-06-27,Houston,Platinum,105457.0,124.67,4,robert.garcia0818@example.com,False,False,False,False
+C0819,Susan Williams,Male,31,2021-05-13,New York,Basic,42203.0,41.93,5,susan.williams0819@example.com,False,False,False,False
+C0820,Karen Garcia,Female,18,2023-01-12,Chicago,Silver,52428.08,61.05,2,karen.garcia0820@example.com,False,False,False,False
+C0821,James Miller,Female,53,2022-10-27,Los Angeles,Gold,84764.0,67.17,5,james.miller0821@example.com,False,False,False,False
+C0822,Susan Moore,Female,38,2021-03-07,New York,Basic,30481.26,122.15,4,susan.moore0822@example.com,False,False,False,False
+C0823,Robert Miller,Male,51,2021-07-06,Los Angeles,Basic,36751.0,62.18,1,robert.miller0823@example.com,False,False,False,False
+C0824,Susan Martin,Female,41,2022-10-11,Chicago,Basic,52269.0,236.47,3,susan.martin0824@example.com,False,False,False,False
+C0825,Richard Moore,Unknown,44,2021-10-08,Houston,Silver,49835.0,59.77,5,richard.moore0825@example.com,False,False,False,False
+C0826,Mary Lee,Female,42,,New York,Gold,72314.81,56.47,1,mary.lee0826@example.com,False,False,False,False
+C0827,Susan Williams,Male,38,2022-03-29,Phoenix,Basic,34705.0,59.16,1,susan.williams0827@example.com,True,False,False,False
+C0828,Sarah Walker,Female,65,,Phoenix,Basic,42015.0,26.53,1,sarah.walker0828@example.com,False,False,False,False
+C0829,Sarah Gonzalez,Female,50,2022-06-07,Houston,Silver,48926.0,32.27,3,sarah.gonzalez0829@example.com,False,False,False,False
+C0830,James Walker,Male,19,2022-02-06,Phoenix,Basic,38886.0,46.0,1,james.walker0830@example.com,False,False,False,False
+C0831,John Davis,Female,43,2022-01-12,Unknown,Gold,84550.0,147.68,5,john.davis0831@example.com,False,False,False,False
+C0832,John Walker,Female,52,2023-02-07,Phoenix,Platinum,98470.4,65.16,1,john.walker0832@example.com,False,False,False,False
+C0833,Elizabeth Lopez,Male,52,2022-07-20,Houston,Basic,83872.0,47.5,1,elizabeth.lopez0833@example.com,False,False,False,False
+C0834,Robert Johnson,Female,33,2022-10-16,Chicago,Gold,74657.44,157.37,2,robert.johnson0834@example.com,False,True,False,False
+C0835,Sarah Rodriguez,Male,52,2022-09-28,New York,Silver,63703.0,197.52,4,sarah.rodriguez0835@example.com,False,False,False,False
+C0836,Jessica Williams,Female,49,2021-08-17,Chicago,Basic,76581.0,160.58,5,jessica.williams0836@example.com,False,False,False,False
+C0837,Thomas Lee,Female,69,2023-10-02,Phoenix,Basic,59448.0,36.7,2,thomas.lee0837@example.com,False,False,False,False
+C0838,Patricia Miller,Female,29,2022-09-12,Phoenix,Basic,46327.0,47.15,3,patricia.miller0838@example.com,False,False,False,False
+C0839,James Jones,Male,38,2023-03-01,Chicago,Basic,57680.0,237.37,4,james.jones0839@example.com,True,False,False,False
+C0840,Charles Lopez,Female,34,2023-08-29,Los Angeles,Basic,34744.0,78.95,4,charles.lopez0840@example.com,False,False,False,False
+C0841,Jennifer Rodriguez,Male,32,2023-10-15,Houston,Gold,73908.08,55.29,1,jennifer.rodriguez0841@example.com,False,False,False,False
+C0842,Susan Johnson,Unknown,27,2023-01-04,New York,Silver,66767.2,110.26,5,susan.johnson0842@example.com,False,False,False,False
+C0843,Charles Jackson,Female,18,2023-05-16,New York,Platinum,138207.0,134.98,5,charles.jackson0843@example.com,False,False,False,False
+C0844,James Jackson,Male,33,2022-06-03,Chicago,Basic,48870.0,44.7,4,james.jackson0844@example.com,False,False,False,False
+C0845,James Anderson,Male,42,2023-03-23,Phoenix,Silver,61478.0,77.76,3,james.anderson0845@example.com,False,False,False,False
+C0846,James Gonzalez,Male,32,2021-12-20,Los Angeles,Gold,60874.0,127.56,2,,False,False,False,False
+C0847,Patricia Rodriguez,Female,61,2023-02-22,Chicago,Basic,42922.97,29.6,5,patricia.rodriguez0847@example.com,False,False,False,False
+C0848,Mary Hernandez,Male,38,2021-04-05,Los Angeles,Silver,44758.0,67.27,5,mary.hernandez0848@example.com,False,False,False,False
+C0849,Thomas Hernandez,Male,53,2023-10-03,Chicago,Silver,42728.36,30.57,3,thomas.hernandez0849@example.com,False,False,False,False
+C0850,Richard Brown,Male,38,2021-09-27,New York,Platinum,113946.0,33.5,4,richard.brown0850@example.com,True,False,False,False
+C0851,Karen Johnson,Male,48,,Chicago,Gold,80886.0,68.15,2,karen.johnson0851@example.com,False,False,True,False
+C0852,Thomas Garcia,Male,41,2021-01-13,Chicago,Basic,45420.0,93.13,4,thomas.garcia0852@example.com,False,False,False,False
+C0853,Karen Martinez,Male,54,2021-06-21,Los Angeles,Silver,59101.0,53.23,1,karen.martinez0853@example.com,False,False,False,False
+C0854,John Brown,Male,39,2023-12-22,Los Angeles,Silver,59386.0,42.36,5,john.brown0854@example.com,False,False,False,False
+C0855,Jennifer Williams,Female,44,2023-07-06,Houston,Basic,34092.0,69.14,3,jennifer.williams0855@example.com,False,False,False,False
+C0856,Thomas Martin,Male,42,2021-09-02,New York,Silver,55206.5,29.88,3,thomas.martin0856@example.com,False,True,False,False
+C0857,John Davis,Female,35,2021-05-24,New York,Basic,30957.0,90.03,1,,False,False,False,False
+C0858,Mary Lopez,Female,43,2023-06-16,New York,Basic,27980.0,147.23,3,mary.lopez0858@example.com,False,False,False,False
+C0859,Susan Hernandez,Female,65,2023-12-26,Phoenix,Silver,61110.3,63.09,1,susan.hernandez0859@example.com,False,False,False,False
+C0860,Thomas Anderson,Male,35,2021-07-05,Los Angeles,Basic,40423.54,57.87,5,thomas.anderson0860@example.com,False,True,False,False
+C0861,Karen Anderson,Male,43,2023-01-01,New York,Silver,62198.11,86.61,4,karen.anderson0861@example.com,False,False,False,False
+C0862,Charles Garcia,Female,53,2021-11-08,Phoenix,Basic,46650.0,16.12,3,charles.garcia0862@example.com,False,False,False,False
+C0863,Robert Jackson,Female,52,2023-03-30,New York,Gold,68033.0,97.1,5,robert.jackson0863@example.com,False,False,False,False
+C0864,Jessica Davis,Unknown,38,2022-04-06,Los Angeles,Basic,43542.0,68.15,5,jessica.davis0864@example.com,False,False,True,False
+C0865,Thomas Jackson,Male,18,2021-05-18,Unknown,Gold,67561.99,61.2,1,thomas.jackson0865@example.com,False,False,False,False
+C0866,Susan Rodriguez,Male,44,2021-12-23,Houston,Basic,28924.73,61.35,1,,False,False,False,False
+C0867,Thomas Williams,Male,18,2022-08-16,Houston,Silver,56017.0,112.23,2,thomas.williams0867@example.com,False,False,False,False
+C0868,Thomas Moore,Male,56,2023-05-29,Houston,Basic,37175.0,210.97,1,thomas.moore0868@example.com,False,False,False,False
+C0869,David Smith,Female,40,2021-01-24,Los Angeles,Basic,37359.47,131.96,3,david.smith0869@example.com,False,False,False,False
+C0870,James Moore,Male,50,2023-11-20,Los Angeles,Silver,71297.0,14.75,3,james.moore0870@example.com,False,False,False,False
+C0871,Elizabeth Smith,Unknown,27,2022-12-16,Phoenix,Gold,57834.0,98.93,3,elizabeth.smith0871@example.com,False,False,False,False
+C0872,John Jones,Female,19,2023-08-21,Phoenix,Platinum,116317.37,403.57,1,john.jones0872@example.com,False,False,False,False
+C0873,Robert Gonzalez,Female,41,2023-10-21,New York,Basic,34031.0,103.1,5,robert.gonzalez0873@example.com,False,False,False,False
+C0874,Robert Lee,Male,38,2021-06-18,Houston,Basic,45450.0,29.72,5,robert.lee0874@example.com,False,False,False,False
+C0875,Susan Rodriguez,Male,32,2021-04-14,Phoenix,Gold,78357.35,81.23,3,susan.rodriguez0875@example.com,False,False,False,False
+C0876,William Williams,Female,39,2023-05-05,Chicago,Silver,58130.0,68.15,1,william.williams0876@example.com,False,False,True,False
+C0877,William Jones,Female,71,2021-07-26,Houston,Basic,34331.0,158.06,2,william.jones0877@example.com,False,False,False,False
+C0878,Joseph Martin,Female,48,2021-06-12,New York,Gold,66387.0,34.15,4,joseph.martin0878@example.com,False,False,False,False
+C0879,William Anderson,Female,51,2022-05-31,New York,Silver,62650.0,70.24,4,william.anderson0879@example.com,False,False,False,False
+C0880,Richard Williams,Unknown,48,2023-10-02,New York,Silver,69609.0,36.58,2,richard.williams0880@example.com,False,False,False,False
+C0881,Mary Davis,Male,56,2023-05-26,New York,Basic,42881.85,45.49,5,mary.davis0881@example.com,False,False,False,False
+C0882,Sarah Garcia,Male,36,2022-07-24,Phoenix,Silver,47596.0,188.73,5,sarah.garcia0882@example.com,False,False,False,False
+C0883,David Brown,Female,18,,Houston,Basic,42034.0,71.69,3,david.brown0883@example.com,False,False,False,False
+C0884,Patricia Jackson,Male,36,2022-01-06,Houston,Gold,102309.0,45.09,2,patricia.jackson0884@example.com,False,False,False,False
+C0885,Thomas Gonzalez,Male,48,2023-01-28,Los Angeles,Basic,40615.0,29.91,3,thomas.gonzalez0885@example.com,False,False,False,False
+C0886,Joseph Brown,Male,26,2021-06-22,Phoenix,Gold,74657.44,17.99,1,joseph.brown0886@example.com,False,True,False,False
+C0887,Mary Wilson,Female,36,2022-07-31,New York,Gold,66671.0,27.77,3,mary.wilson0887@example.com,False,False,False,False
+C0888,Patricia Rodriguez,Male,30,2021-01-13,Phoenix,Gold,74527.0,72.12,1,patricia.rodriguez0888@example.com,False,False,False,False
+C0889,James Johnson,Male,56,2021-12-24,New York,Basic,43717.0,132.44,1,james.johnson0889@example.com,False,False,False,False
+C0890,Jennifer Rodriguez,Unknown,47,,New York,Basic,42384.0,45.05,3,jennifer.rodriguez0890@example.com,False,False,False,False
+C0891,Mary Brown,Male,46,2023-01-20,New York,Silver,48677.0,200.21,3,mary.brown0891@example.com,False,False,False,False
+C0892,Joseph Jones,Female,45,2023-10-03,Houston,Silver,48321.48,40.36,5,joseph.jones0892@example.com,False,False,False,False
+C0893,William Martin,Male,38,,Los Angeles,Platinum,126306.69,56.45,3,william.martin0893@example.com,False,False,False,False
+C0894,Karen Anderson,Female,38,2023-05-27,Chicago,Basic,47149.0,31.32,5,karen.anderson0894@example.com,True,False,False,False
+C0895,Joseph Williams,Male,24,2022-12-23,Chicago,Gold,92011.62,133.42,5,joseph.williams0895@example.com,False,False,False,False
+C0896,Richard Martin,Female,18,2023-12-03,Houston,Basic,50823.58,289.53,2,richard.martin0896@example.com,False,False,False,False
+C0897,William Lopez,Female,40,2023-09-30,Los Angeles,Basic,40808.0,19.43,5,william.lopez0897@example.com,False,False,False,False
+C0898,Mary Martin,Female,42,2021-04-21,New York,Basic,38133.0,52.34,3,mary.martin0898@example.com,False,False,False,False
+C0899,Mary Anderson,Female,38,2023-03-29,Los Angeles,Gold,90199.0,161.64,3,mary.anderson0899@example.com,True,False,False,False
+C0900,Richard Miller,Male,57,2022-10-14,Los Angeles,Basic,44278.42,68.15,1,richard.miller0900@example.com,False,False,True,False
+C0901,James Hernandez,Unknown,57,2021-05-05,Houston,Basic,34105.0,99.15,2,james.hernandez0901@example.com,False,False,False,False
+C0902,James Hernandez,Female,26,2021-10-10,Houston,Gold,63372.0,156.81,3,james.hernandez0902@example.com,False,False,False,False
+C0903,John Anderson,Female,34,2023-10-17,New York,Silver,59058.42,70.44,2,john.anderson0903@example.com,False,False,False,False
+C0904,Sarah Jones,Female,44,2022-08-21,Houston,Basic,38936.0,98.02,3,sarah.jones0904@example.com,False,False,False,False
+C0905,Elizabeth Miller,Female,68,2022-01-08,New York,Basic,39841.0,228.75,1,elizabeth.miller0905@example.com,False,False,False,False
+C0906,Joseph Jones,Female,56,2021-12-19,Houston,Silver,63848.0,260.84,2,joseph.jones0906@example.com,False,False,False,False
+C0907,David Garcia,Female,51,2023-07-11,Unknown,Basic,44554.0,63.86,4,david.garcia0907@example.com,False,False,False,False
+C0908,Patricia Brown,Female,33,2021-11-08,Los Angeles,Basic,47979.0,45.94,4,patricia.brown0908@example.com,False,False,False,False
+C0909,Linda Smith,Male,27,2021-06-24,Chicago,Silver,55206.5,35.02,5,linda.smith0909@example.com,False,True,False,False
+C0910,Mary Lee,Male,47,2022-09-24,Los Angeles,Basic,41520.39,132.14,5,mary.lee0910@example.com,False,False,False,False
+C0911,Jessica Johnson,Male,25,2023-12-28,Houston,Silver,60731.0,25.53,5,,False,False,False,False
+C0912,Patricia Martin,Male,35,2021-07-21,Phoenix,Basic,30840.48,55.88,1,patricia.martin0912@example.com,False,False,False,False
+C0913,Linda Smith,Male,37,2021-10-08,Phoenix,Basic,36071.0,71.66,4,linda.smith0913@example.com,False,False,False,False
+C0914,Karen Moore,Male,57,,Chicago,Basic,34957.0,46.89,2,karen.moore0914@example.com,False,False,False,False
+C0915,Barbara Miller,Male,34,2021-08-08,Chicago,Basic,40130.19,81.12,2,,False,False,False,False
+C0916,Elizabeth Hernandez,Male,18,2022-12-17,Chicago,Basic,40423.54,401.48,2,elizabeth.hernandez0916@example.com,False,True,False,False
+C0917,William Garcia,Female,44,2021-10-06,Houston,Basic,52136.0,61.24,3,william.garcia0917@example.com,False,False,False,False
+C0918,Jessica Martinez,Unknown,30,2021-05-22,Chicago,Platinum,111122.0,49.17,1,jessica.martinez0918@example.com,False,True,False,False
+C0919,Jennifer Martinez,Female,38,2021-10-15,Chicago,Gold,80923.77,135.74,3,jennifer.martinez0919@example.com,True,False,False,False
+C0920,Richard Hernandez,Male,37,,Chicago,Basic,43353.0,78.86,1,richard.hernandez0920@example.com,False,False,False,False
+C0921,Sarah Davis,Male,35,2023-10-26,Los Angeles,Silver,58198.0,182.64,3,sarah.davis0921@example.com,False,False,False,False
+C0922,Barbara Hernandez,Female,47,2022-07-11,Chicago,Basic,58292.0,74.83,3,barbara.hernandez0922@example.com,False,False,False,True
+C0923,David Jackson,Male,20,2022-03-17,Houston,Gold,78417.1,56.04,1,david.jackson0923@example.com,False,False,False,False
+C0924,Robert Rodriguez,Female,32,2023-06-21,Chicago,Basic,50125.0,19.13,1,robert.rodriguez0924@example.com,False,False,False,False
+C0925,John Davis,Male,46,2021-08-02,Phoenix,Basic,46614.8,21.46,5,john.davis0925@example.com,False,False,False,False
+C0926,Charles Williams,Male,31,2022-12-21,Phoenix,Basic,33639.08,18.45,4,charles.williams0926@example.com,False,False,False,False
+C0927,William Davis,Female,19,2023-01-19,Chicago,Basic,44774.33,86.97,2,,False,False,False,False
+C0928,Michael Williams,Male,46,2023-02-21,Phoenix,Basic,45354.0,25.7,5,michael.williams0928@example.com,False,False,False,False
+C0929,David Brown,Male,51,2021-08-28,New York,Gold,78543.38,160.6,2,david.brown0929@example.com,False,False,False,False
+C0930,Barbara Walker,Female,37,2023-02-27,Phoenix,Platinum,128668.0,68.11,5,barbara.walker0930@example.com,False,False,False,False
+C0931,William Johnson,Male,18,2022-11-05,Los Angeles,Basic,40423.54,56.21,1,william.johnson0931@example.com,False,True,False,False
+C0932,Susan Martinez,Female,46,2023-08-21,Chicago,Silver,56653.86,36.94,4,susan.martinez0932@example.com,False,False,False,False
+C0933,Jennifer Jackson,Male,18,2021-07-11,Los Angeles,Basic,40727.0,103.09,1,jennifer.jackson0933@example.com,False,False,False,False
+C0934,Richard Walker,Male,42,2022-11-06,Chicago,Silver,38349.0,37.97,1,richard.walker0934@example.com,False,False,False,False
+C0935,David Williams,Female,27,2023-07-02,Los Angeles,Silver,54336.71,33.46,3,,False,False,False,False
+C0936,Charles Brown,Male,24,2021-11-03,Houston,Basic,35990.5,153.22,1,charles.brown0936@example.com,False,False,False,False
+C0937,Patricia Davis,Female,33,2023-03-30,New York,Gold,61652.46,85.48,3,patricia.davis0937@example.com,False,False,False,False
+C0938,Robert Lopez,Female,36,2021-04-20,Phoenix,Platinum,133661.0,56.57,2,robert.lopez0938@example.com,False,False,False,False
+C0939,Elizabeth Walker,Female,30,2023-03-01,Phoenix,Silver,55206.5,68.15,1,elizabeth.walker0939@example.com,False,True,True,False
+C0940,William Jones,Male,45,2022-10-29,Chicago,Silver,54753.89,67.1,5,,False,False,False,False
+C0941,Susan Brown,Female,33,2021-07-31,Chicago,Silver,50340.0,87.19,5,susan.brown0941@example.com,False,False,False,False
+C0942,David Garcia,Female,50,2021-03-14,Houston,Basic,41777.02,37.65,3,david.garcia0942@example.com,False,False,False,True
+C0943,Charles Martin,Female,41,2023-04-01,New York,Basic,45948.62,284.09,1,charles.martin0943@example.com,False,False,False,False
+C0944,Elizabeth Smith,Unknown,30,2021-09-23,Houston,Silver,48178.0,44.45,2,elizabeth.smith0944@example.com,False,False,False,False
+C0945,Robert Davis,Female,28,2022-07-02,Los Angeles,Basic,40423.54,198.19,2,robert.davis0945@example.com,False,True,False,False
+C0946,Robert Williams,Unknown,18,,Houston,Gold,84765.75,58.43,2,robert.williams0946@example.com,False,False,False,False
+C0947,Karen Brown,Female,41,2023-11-26,Los Angeles,Silver,39028.0,117.33,3,,False,False,False,True
+C0948,Robert Lee,Male,34,2022-08-27,Houston,Silver,54525.05,111.49,3,robert.lee0948@example.com,False,False,False,False
+C0949,Charles Smith,Female,18,2023-10-22,Houston,Basic,37424.0,148.83,3,charles.smith0949@example.com,False,False,False,False
+C0950,Jennifer Miller,Female,32,2021-06-26,Los Angeles,Platinum,107791.81,37.02,2,,False,False,False,False
+C0951,Mary Lee,Male,27,2021-08-15,Houston,Basic,36990.23,141.59,5,,False,False,False,False
+C0952,Michael Gonzalez,Female,57,2022-11-03,Chicago,Basic,40825.75,242.87,5,michael.gonzalez0952@example.com,False,False,False,False
+C0953,Richard Johnson,Female,18,2022-10-27,Los Angeles,Basic,51542.0,55.64,2,richard.johnson0953@example.com,False,False,False,False
+C0954,David Martinez,Male,21,2023-05-20,Unknown,Silver,52328.0,68.33,2,,False,False,False,False
+C0955,Jessica Walker,Male,51,2023-10-18,Phoenix,Platinum,114813.0,46.23,3,jessica.walker0955@example.com,False,False,False,False
+C0956,Richard Rodriguez,Female,54,2023-06-24,New York,Basic,51968.48,52.33,2,richard.rodriguez0956@example.com,False,False,False,False
+C0957,David Hernandez,Male,29,2021-06-04,Phoenix,Platinum,100924.74,220.96,5,david.hernandez0957@example.com,False,False,False,False
+C0958,Richard Hernandez,Male,30,2021-12-07,Phoenix,Basic,50888.05,33.02,3,richard.hernandez0958@example.com,False,False,False,True
+C0960,David Brown,Male,18,2022-08-27,Houston,Basic,50691.38,205.95,1,david.brown0960@example.com,False,False,False,False
+C0961,Patricia Jackson,Female,18,2023-08-12,Los Angeles,Silver,61189.0,103.25,1,,False,False,False,False
+C0962,David Walker,Male,35,,New York,Silver,57534.0,294.2,2,david.walker0962@example.com,False,False,False,False
+C0963,Thomas Williams,Female,38,2021-02-24,Chicago,Silver,54458.55,48.65,2,thomas.williams0963@example.com,True,False,False,False
+C0964,John Jackson,Male,33,2022-06-05,Phoenix,Basic,36256.0,72.85,5,john.jackson0964@example.com,False,False,False,False
+C0965,Charles Jackson,Female,39,2023-06-27,Los Angeles,Gold,75853.0,41.99,5,charles.jackson0965@example.com,False,False,False,False
+C0966,Barbara Anderson,Female,52,2022-12-22,Houston,Platinum,124806.0,73.72,1,barbara.anderson0966@example.com,False,False,False,False
+C0967,Richard Davis,Male,63,2021-05-27,Houston,Silver,54892.0,19.26,5,richard.davis0967@example.com,False,False,False,False
+C0968,Michael Martinez,Male,38,2021-08-20,Houston,Silver,52388.0,107.71,3,michael.martinez0968@example.com,True,False,False,False
+C0969,Charles Jackson,Female,38,2023-07-29,Los Angeles,Gold,72178.7,83.63,2,charles.jackson0969@example.com,False,False,False,False
+C0970,James Brown,Female,60,,Los Angeles,Basic,45955.0,64.05,3,james.brown0970@example.com,False,False,False,False
+C0971,Jennifer Jackson,Female,20,2023-04-09,Chicago,Gold,88783.0,50.74,3,jennifer.jackson0971@example.com,False,False,False,False
+C0972,David Lee,Male,38,2021-04-18,Phoenix,Basic,35997.0,35.65,1,david.lee0972@example.com,True,False,False,False
+C0973,Elizabeth Wilson,Female,26,2022-11-13,Phoenix,Gold,67478.39,110.99,5,elizabeth.wilson0973@example.com,False,False,False,False
+C0974,Elizabeth Miller,Female,39,2023-07-02,Chicago,Basic,42276.15,29.38,1,elizabeth.miller0974@example.com,False,False,False,False
+C0975,Robert Lopez,Male,35,2022-12-06,Phoenix,Basic,49165.19,95.42,1,,False,False,False,False
+C0976,John Johnson,Male,38,2022-10-16,Chicago,Silver,64454.0,284.89,2,john.johnson0976@example.com,True,False,False,False
+C0977,Mary Lee,Male,26,2022-05-30,Los Angeles,Silver,44672.22,188.64,1,mary.lee0977@example.com,False,False,False,False
+C0978,Barbara Miller,Female,41,2021-09-27,New York,Gold,72029.0,23.25,1,,False,False,False,False
+C0979,Linda Johnson,Male,50,2021-11-05,Houston,Platinum,94645.0,45.8,2,linda.johnson0979@example.com,False,False,False,False
+C0980,Barbara Moore,Male,36,2023-04-01,Houston,Basic,38394.92,89.57,3,barbara.moore0980@example.com,False,False,False,True
+C0981,Barbara Wilson,Female,39,2021-03-18,Phoenix,Basic,49626.0,63.48,1,barbara.wilson0981@example.com,False,False,False,False
+C0982,Joseph Gonzalez,Male,45,2021-04-03,Houston,Basic,31464.0,25.04,5,joseph.gonzalez0982@example.com,False,False,False,False
+C0983,William Johnson,Female,26,2022-03-13,New York,Silver,41644.0,68.15,5,william.johnson0983@example.com,False,False,True,False
+C0985,Barbara Gonzalez,Female,48,2022-12-24,Houston,Gold,78232.0,254.69,3,barbara.gonzalez0985@example.com,False,False,False,False
+C0986,Susan Moore,Female,69,2022-10-11,Chicago,Gold,81983.0,55.85,5,susan.moore0986@example.com,False,False,False,False
+C0987,Richard Jackson,Female,33,2022-08-11,Chicago,Basic,42625.0,151.05,2,richard.jackson0987@example.com,False,False,False,False
+C0988,Michael Jones,Female,33,2021-05-02,Phoenix,Silver,64699.0,27.47,3,michael.jones0988@example.com,False,False,False,True
+C0989,John Jones,Female,47,2021-12-31,Houston,Silver,40455.0,32.47,1,john.jones0989@example.com,False,False,False,False
+C0990,Jessica Lee,Male,48,2021-03-29,Houston,Silver,64803.78,110.52,4,,False,False,False,False
+C0991,Michael Hernandez,Male,32,2023-04-14,Chicago,Basic,38127.0,142.4,1,michael.hernandez0991@example.com,False,False,False,False
+C0992,William Rodriguez,Female,33,,Los Angeles,Basic,44389.0,34.12,4,william.rodriguez0992@example.com,False,False,False,False
+C0993,Patricia Garcia,Male,44,2021-10-11,Chicago,Silver,44081.74,67.82,4,patricia.garcia0993@example.com,False,False,False,False
+C0994,David Gonzalez,Female,28,2021-11-19,Phoenix,Basic,40030.0,25.35,2,david.gonzalez0994@example.com,False,False,False,False
+C0995,William Moore,Female,33,2021-12-16,Houston,Gold,77658.0,68.15,4,william.moore0995@example.com,False,False,True,False
+C0996,Richard Smith,Female,39,2023-09-06,Houston,Basic,46935.0,119.8,2,richard.smith0996@example.com,False,False,False,False
+C0997,William Lopez,Male,50,2022-06-22,New York,Silver,41922.0,49.18,2,william.lopez0997@example.com,False,False,False,False
+C0998,Linda Walker,Male,31,2023-04-19,Phoenix,Silver,55254.0,56.02,3,linda.walker0998@example.com,False,False,False,False
+C0999,Karen Garcia,Male,18,2022-05-09,Los Angeles,Gold,62791.0,30.24,2,karen.garcia0999@example.com,False,False,False,False
+C1000,William Garcia,Female,18,2023-02-08,Phoenix,Basic,43033.0,42.36,4,william.garcia1000@example.com,False,False,False,False
