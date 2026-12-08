@@ -1,0 +1,49 @@
+# OIBSIP Task 5 – Fraud Detection
+
+## Project Overview
+This project focuses on detecting fraudulent financial transactions using Machine Learning techniques.
+
+## Objective
+To build a machine learning model that identifies fraudulent transactions and distinguishes them from genuine transactions.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Imbalanced-learn
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Dataset
+Credit Card Fraud Detection Dataset.
+
+The dataset contains transaction details with a target column named `Class`:
+- 0 – Normal transaction
+- 1 – Fraudulent transaction
+
+**Dataset Download:**  
+https://zenodo.org/records/7395559
+
+## Project Workflow
+1. Load and understand the dataset.
+2. Perform data cleaning and exploratory data analysis.
+3. Analyze the class imbalance.
+4. Apply techniques to handle imbalanced data.
+5. Split the dataset using stratified sampling.
+6. Train machine learning models.
+7. Evaluate model performance.
+
+## Machine Learning Models
+- Logistic Regression
+- Random Forest
+
+## Evaluation Metrics
+- Precision
+- Recall
+- F1-Score
+- AUC-ROC
+
+## Conclusion
+This project demonstrates how machine learning can help identify fraudulent financial transactions. It focuses on handling imbalanced data and evaluating models using appropriate performance metrics.
